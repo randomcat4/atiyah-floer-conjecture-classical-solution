@@ -7,7 +7,7 @@
 
 > *Dedicated to the memory of Dietmar Salamon*
 
-**Project Euler — Bridge Program · Symplectic–Topology Bridge No. 07**  
+**Project Euler — Bridge Program  Symplectic–Topology Bridge No. 07**  
 Classical (ordinary) proof completed: **2026-10-30** · Public release: **2026-12-16** · Equivariant version (`[DF17, Conjecture 5.9]`, second assertion): in preparation
 
 ---
