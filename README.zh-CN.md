@@ -93,7 +93,7 @@ H_*\bigl(C_{\mathrm{symp}}(H, J')\bigr).
 - `[Sal95]` D. A. Salamon, *Lagrangian intersections, 3-manifolds with boundary, and the Atiyah–Floer conjecture*, ICM 1994, Vol. 1, 526–536.
 - `[SW08]` D. A. Salamon and K. Wehrheim, *Instanton Floer homology with Lagrangian boundary conditions*, Geom. Topol. **12** (2008), 747–918.
 - `[DF17]` A. Daemi and K. Fukaya, *Atiyah–Floer conjecture: a formulation, a strategy of proof and generalizations*, Proc. Sympos. Pure Math. **99** (2018), 23–57（[arXiv:1707.03924v1](https://arxiv.org/abs/1707.03924v1)）.
-- `[ME25]` M. Miller Eismeier, *Equivariant instanton homology*（[arXiv:1906.03190v4](https://arxiv.org/abs/1906.03190v4)）.
+- `[ME25]` M. Miller Eismeier, *Equivariant instanton homology*（[arXiv:1907.01091v3](https://arxiv.org/abs/1907.01091v3)）.
 - `[DME26]` A. Daemi and M. Miller Eismeier, *Instantons and rational homology spheres*（[arXiv:2210.14071v2](https://arxiv.org/abs/2210.14071v2)）.
 
 ## 致谢与责任声明
