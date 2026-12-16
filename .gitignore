@@ -1,0 +1,23 @@
+# Local caches and environments
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+
+# TeX build intermediates (keep archived PDFs under manuscript/)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Transient scratch
+*.tmp
+tmp/
+.local_sources/
+.source_cache/

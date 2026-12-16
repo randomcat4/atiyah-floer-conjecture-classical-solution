@@ -1,0 +1,250 @@
+\section{Introduction}\label{sec:01-introduction}
+
+Cut an integral homology three-sphere $\Closed$ along a Heegaard
+surface $\Surf$. Each handlebody determines the locus of flat $\SU$
+connections on $\Surf$ that extend flatly across it. The restriction
+of a flat connection on $\Closed$ belongs to both loci.
+Conversely, fix a frame at a point of $\Surf$. Two extensions of the
+same holonomy representation then give a representation of
+$\pi_1(\Closed)$ by van Kampen's theorem. This explains the
+generators in the Heegaard picture.
+What accounts for the differential? On $\Closed$ it counts instantons
+on a cylinder. On $\Surf$ one would like to count holomorphic strips
+with one edge on each extension locus. Atiyah proposed the comparison
+in \cite[pp.~292--293]{atiyah1988}. Floer described the relation to
+his Lagrangian intersection theory \cite{floer1988b} in
+\cite[p.~218]{floer1988a}.
+
+We consider the ordinary irreducible instanton group of $\Closed$
+with the trivial bundle. The corresponding symplectic object is the
+ordinary count proposed by Daemi and Fukaya \cite[\S5]{daemi2017}. We keep the
+frame on the surface while solving the strip equation. Each free
+orbit of intersections gives one generator, and we divide the space
+of strips by a \emph{single} rotation group acting on the whole strip.
+The trivial representation $\Triv$ is a fixed point. It enters the
+index and compactness arguments and contributes no generator.
+
+Salamon \cite[Conjectures~3.2 and~4.1]{salamon1995} proposed to compare
+the two differentials through an instanton problem on a three-manifold
+with boundary. Salamon and Wehrheim developed its Floer theory
+in \cite{salamon2008}. Here the intermediate three-manifold is the
+product $\Slab=[0,1]\times\Surf$. A Hamiltonian displacement $H$ of
+the two extension loci changes the allowed flat boundary values on
+$\Slab$. We will reach the same complex $\Copen(H,0)$ from both sides.
+The zero means that the interior equation on $\RR\times\Slab$ is
+anti-self-duality for the fixed product metric. The boundary values
+already incorporate $H$.
+
+\subsection{The ordinary comparison}
+
+Write $\IrrHF(\Closed;\QQ)$ for Floer's ordinary irreducible instanton
+homology with rational coefficients, in homological grading
+\cite[Theorem~2, (1c.9)]{floer1988a}. Section~\ref{sec:16-comparison}
+specifies the descending cylinder convention. It uses the group
+assertion at fixed signature of \cite[Corollary~7.2]{daemi2026}
+and the identification of the irreducible complex at regular data
+in \cite[\S7.2 and Example~7.11]{miller2025}.
+
+Order the handlebodies $H_0,H_1$ so that the interval in $\Slab$
+runs from $H_0$ to $H_1$ and comes first in the orientation of $\Closed$.
+Give $\Surf$ a complex structure and compatible metric and mark
+a point $o$. Keeping a frame at the puncture leads to the
+extended moduli space of Jeffrey and Huebschmann
+\cite{jeffrey1994,huebschmann1995}. A symplectic cut
+\cite{lerman1995,woodward1996} compactifies a neighborhood of the
+flat locus. Manolescu and Woodward \cite{manolescu2012} used the
+extended space and a divisor to construct symplectic instanton homology.
+
+For the strict cut of \cite[(2.3)--(2.5), (5.3)]{daemi2017} we use
+the effective normalization of Definition~\ref{def:cut}. In an angular
+coordinate of period one the residue is $2\pi\mathrm i T$, where $T$
+is Hermitian with eigenvalues $\pm r$. On the cutting collar
+conjugation by $\exp(\mathrm i\tau T/(2r))$ gives a circle of
+period $2\pi$ with Hamiltonian $2\pi r$ for the pairing $-\trc$.
+Let it act on $z=x+\mathrm i y$ by multiplication by $e^{\mathrm i\tau}$.
+For $0<\theta<1/2$ reduce at
+\[
+  2\pi r+|z|^2/2=2\pi\theta
+  \qquad\text{using the product form}\qquad
+  \Omega-dx\wedge dy ,
+\]
+where $\Omega$ is the integrated wedge pairing. Write $\Kform$ for
+the reduced form divided by $4\pi^2$. Theorem~\ref{thm:cut} identifies
+all these cuts with one compact manifold $\Target$ carrying a fixed
+integrable complex structure $\Jcut$ and a smooth divisor $\Divi$.
+Each $\Kform$ is Kähler for $\Jcut$.
+A point of $\Full=\Target\setminus\Divi$ is
+represented by a semistable holomorphic rank-two bundle with
+trivialized determinant and a determinant-one frame at $o$. Changing
+the frame on the right gives the action of $\Rot=\PU$.
+
+Displace the two extension loci by smooth time-dependent Hamiltonians
+of compact support on the quotient of the nonabelian flat locus.
+Take full inverse images and retain the original nonfree points,
+as in Notation~\ref{not:surfaces}. This gives Lagrangians $L_0(H)$
+and $L_1(H)$ in $\Full$. For a regular displacement the reduced
+intersections are transverse and the intersection upstairs is clean,
+with finitely many free orbits $\Orbit a$ and the isolated transverse
+point $\Triv$. We call the components \emph{labels} and put
+$\Orbit\Triv=\{\Triv\}$. Regularity also requires surjectivity
+of the linearization at every exponentially convergent
+$\Jcut$-holomorphic strip in $\Full$ between distinct labels,
+allowing both limits to move independently in their orbits.
+
+Let $J'$ be $\Jcut$ or one of the specified relative structures
+$\Jrel$, which agree with $\Jcut$ outside a shrinking tube about
+$\Divi$. Put $\Band=\RR_s\times[0,1]_t$ and consider finite-area
+strips $u\colon\Band\to\Full$ satisfying
+\[
+  u_s+J'(u)u_t=0,\qquad u(s,l)\in L_l(H),\qquad
+  u(-\infty)\in\Orbit a,\quad u(+\infty)\in\Orbit b .
+\]
+Write $\istr$ for the parametrized real index with both ends moving
+and $\jstr=\istr-\dim\Orbit a$. The negative end is the input,
+as in \cite[(5.6)]{daemi2017}. The dimensions in
+\cite[(5.7)--(5.8)]{daemi2017} are measured after translation.
+For two free ends we read the dimension condition for the ordinary
+count in \cite[(5.11)--(5.13)]{daemi2017} on the indicated rotation
+quotient. Thus a rigid strip has $\istr=4$, dimension three
+after translation and dimension zero after rotation.
+With the framed orientations of Definition~\ref{def:coherent},
+take the signed count at $\jstr=1$ from $a$ to $b$ as the
+coefficient of $[b]$ in $\partial[a]$. The chain space is
+\[
+             \Cstrip(H,J')=\bigoplus_{a\ \mathrm{free}}\QQ[a].
+\]
+We give the grading and sign conventions in Section~\ref{sec:02-notation}.
+
+\begin{theorem}\label{thm:main}
+For every smooth closed connected oriented integral homology
+three-sphere $\Closed$, take any marked Heegaard splitting of genus
+$g\ge2$, a complex structure and a compatible metric on the splitting
+surface, a strict radius $0<\theta<1/2$, and any regular displacement
+$H$ of Definition~\ref{def:regular}. Take $J'=\Jcut$ or any of the
+sufficiently small relative modifications $\Jrel$ of
+Theorem~\ref{thm:exclusion} for these data.
+
+The signed strip count defines a complex and there is an isomorphism
+of relatively $\ZZ/8$-graded rational vector spaces
+\[
+          \IrrHF(\Closed;\QQ)\ \cong\
+          H_*(\Cstrip(H,J'),\partial).
+\]
+The isomorphism class on the right is independent of the marked
+splitting and of all these choices. Such data exist on every $\Closed$,
+with regular displacements arbitrarily close to zero.
+\end{theorem}
+
+This realizes the first assertion of
+\cite[Conjecture~5.9]{daemi2017} for the classical data above.
+The identification of the ordinary counts is class by class in
+quotient dimensions zero and one. In those dimensions the unmarked
+moduli spaces and their boundary strata are cut out by regular
+equations.
+
+\subsection{Two ways to reach the product}
+
+The proof proceeds through a common intermediate complex.
+Suppressing the auxiliary data, the comparison takes the form
+\[
+  \IrrHF(\Closed;\QQ)
+  \ \cong\ H_*(\Cclosed)
+  \ \xrightarrow[\cong]{F_*}\ H_*(\Copen)
+  \ \cong\ H_*(\Cstrip).
+\]
+The central object is the instanton Floer complex on the product
+$[0,1]\times\Surf$ with displaced Lagrangian boundary conditions
+and zero interior potential.
+
+For mapping tori with a nontrivial $\mathrm{SO}(3)$ bundle on the
+fiber, Dostoglou and Salamon proved an adiabatic comparison
+\cite[Theorem~10.1]{dostoglou1994}, \cite{dostoglou2007}.
+Lee and Li \cite[Theorem~6.2.31]{lee1995} formulated a comparison
+on a stratified representation space for homology spheres in genus
+at least three. Another approach couples instantons to holomorphic
+curves. For mixed compactness see \cite{lipyanskiy2014,daemi2024}.
+Daemi, Fukaya and Lipyanskiy \cite[Theorems~2 and~3]{daemi2021}
+give comparisons for admissible splittings with embedded Lagrangians
+and for framed homology. See also \cite[Theorem~A]{wuebben2026} for
+framed cobordism maps.
+
+With the trivial bundle the surface representation space contains
+orbits of different dimensions in a single smooth family. For example,
+in a standard presentation put the holonomies of two $a$-cycles equal
+to $\exp(tX)$ and $\exp(tY)$ for noncommuting $X,Y\in\lieg$ and set
+all other holonomies equal to the identity. The surface relation holds
+since every $b$-cycle has trivial holonomy. For small $t\ne0$ the two
+noncentral elements have distinct centralizer tori, so the effective
+stabilizer is trivial. At $t=0$ it is all of $\Rot$. Keeping the frame
+places this family in a smooth target. A change of stabilizer also
+occurs on an index-eight instanton with irreducible limits
+(Remark~\ref{rem:abc-sign}).
+
+\paragraph{Which strips describe instantons?}
+For the given regular displacement take a finite-energy instanton
+on $\Band\times\Surf$ with the displaced boundary conditions and
+zero interior potential. In end gauges it converges exponentially
+to flat pullbacks by Theorem~\ref{thm:sw-linear} and parallel
+transport along the interval. Anti-self-duality on this Kähler
+surface defines a holomorphic bundle. The point case of
+Theorem~\ref{thm:dirichlet} supplies a bounded holomorphic
+determinant-one frame along $\Band\times\{o\}$, unitary on both
+edges and unique up to constant unitary rotation. If all surface
+restrictions are semistable, Theorem~\ref{thm:families} gives a
+strip in $\Full$. Solving the metric problem on the product recovers
+the instanton up to gauge by uniqueness among metrics uniformly
+equivalent to the reference metric.
+
+Two operations on a family explain why this correspondence suffices.
+At a contact of a limiting $\Jcut$-strip with $\Divi$ one can divide
+the projective frame in its kernel line. Each division lowers the
+area by $\theta$ and the real index by four, preserving the relative
+surface charge of Lemma~\ref{lem:surface-charge}. For configurations
+of total intersection zero, compare their area with the sum over
+the entire chain of limiting strips after division. By
+\eqref{eq:strip-loss} the difference is a nonnegative integer,
+and any positive loss costs at least eight in index. This keeps the
+strips of the ordinary count away from the divisor.
+
+On the instanton side an unstable restriction contains a line of
+degree $k>0$. Elementary modification along that line changes the
+bundle, lowering the charge by $k$ and the energy by $4\pi^2 k$.
+For a trajectory with an irreducible end the adjusted index drops
+by $8k$. Starting at index at most seven, iteration would give
+a trajectory of negative index with every restriction semistable.
+Regularity for $\Jcut$ and the index formula for returns rule this out.
+
+\paragraph{How do the displaced traces arise from the closed manifold?}
+To keep the product equation unchanged while prescribing its two
+traces, we use the cobordism with handlebody ends of Salamon and
+Wehrheim \cite[pp.~3--4, \S3.1]{salamon2025}. They explain its relation
+to Donaldson's triangle product and credit Matthias Schwarz with the
+idea of leaving an auxiliary limit free and proving invertibility
+by triangularity. Here each handlebody carries a holonomy potential
+whose critical connections have exactly the prescribed boundary
+traces. The construction realizes the displaced \emph{image} by
+Hamiltonian flow on a surface collar. For a related correspondence
+of critical orbits see Bai \cite[Proposition~5.3]{bai2021}.
+
+At the closed input the two handlebodies flank the surface product.
+Each continues into a separate cylindrical end where the critical
+limit can vary. A relative elliptic estimate controls the linear
+problem as the stabilizers of these limits change. The main output
+is the original product with its metric and zero interior potential.
+The signed count from the closed input to this output has unit
+diagonal for transported orientations. Every other contribution
+strictly increases a real function of the label.
+
+Subsection~\ref{sec:proof} proves Theorem~\ref{thm:main}
+from four results. Sections~\ref{sec:03-cut}--\ref{sec:06-counts}
+construct the cut, establish regularity and exclusion, and give the
+ordinary strip count. Section~\ref{sec:08-cylinder} proves the signed
+correspondence on the product. Sections~\ref{sec:11-return}
+and~\ref{sec:14-regularity} construct the fillings and the cobordism
+map. Section~\ref{sec:16-comparison} identifies the closed group.
+Appendix~\ref{app:linear} collects linear tools. At fixed $\Jcut$
+and strict radius, Appendix~\ref{sec:07-motion} gives a direct strip
+continuation theorem for regular motions with compatible framed
+orientations. Appendix~\ref{app:examples} gives geometric examples.
+Appendix~\ref{app:scope} compares conventions for the cut, the
+ordinary count and the instanton complexes.

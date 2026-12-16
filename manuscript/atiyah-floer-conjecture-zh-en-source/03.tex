@@ -1,0 +1,788 @@
+\section{The strict cut and its periods}\label{sec:03-cut}
+
+The cuts of the marked surface in Set-up~\ref{setup:standing} have a
+common description by holomorphic bundles with a projective frame.
+The full frames give the open stratum. When the frame loses rank,
+its kernel records a direction in the source, while its image imposes
+a condition on degree-zero subbundles. We use this description to
+put all the cut forms on one complex manifold and to distinguish
+the two integral periods that enter the strip index.
+
+\subsection{The framed complex manifold}
+
+\begin{theorem}[Chern--Weil]\label{thm:chern-weil}
+For a complex vector bundle with unitary connection of curvature $F$
+the real image of its total Chern class is represented by
+$\det(1+iF/(2\pi))$. In particular for a trace-free connection
+the second Chern form is $\trc(F\wedge F)/(8\pi^2)$.
+\end{theorem}
+
+\begin{proof}
+With $D=d+A$ our convention for a Hermitian line is
+$c_1=[iF_D/(2\pi)]$ by \cite[Ch.~V, Theorem~9.5]{demailly2012}.
+For a path of connections the Bianchi identity gives
+\[
+ \partial_t\trc(F_t^j)=j\,d\trc(\dot A_t\wedge F_t^{j-1}).
+\]
+Thus the cohomology classes of the determinant coefficients are
+independent of the connection by the Newton identities. Pull back
+to the bundle of lines, split off the tautological line orthogonally
+and iterate. Each pullback is injective, since integrating against
+the top fiber power of the dual tautological class inverts it.
+For the split connection the formula follows from the line case
+and the product rule for Chern classes. In degree four it gives
+\[
+ c_2=\left[\frac{\trc(F\wedge F)-\trc F\wedge\trc F}{8\pi^2}\right].
+\]
+\end{proof}
+
+The extended moduli space goes back to Jeffrey \cite{jeffrey1994}
+and the cut to Lerman \cite{lerman1995}. For related constructions see
+\cite{manolescu2012,bhosle2013}.
+
+\begin{definition}\label{def:cut}
+Choose a holomorphic disk coordinate $\zeta=\rho e^{i\varphi}$ at $o$
+defined past the closed unit disk, with $\varphi$ of period $2\pi$.
+On $M=\Surf\setminus\{\rho<1\}$ use flat connections
+in the form $iT\,d\varphi$ in a fixed collar of the boundary, modulo
+gauges equal to the identity there. Here $T$ is a constant traceless
+Hermitian matrix with eigenvalues $\pm r$, $0\le r<1/2$.
+Use based holonomy coordinates and the form
+$\Omega(\alpha,\beta)=\int_M\langle\alpha\wedge\beta\rangle$.
+For $0<\theta<1/2$ the \emph{strict cut} retains $r<\theta$ and uses
+near $r=\theta$ the quotient of
+\[
+       2\pi r+|z|^2/2=2\pi\theta,\qquad
+       \Omega-d\Re z\wedge d\Im z
+\]
+by simultaneous conjugation by $\exp(i\tau T/(2r))$ and multiplication
+of $z$ by $e^{i\tau}$. Use $z>0$ on the overlap. Denote the cut form
+divided by $4\pi^2$ by $\Kform$.
+
+A \emph{projective frame} is the line of a nonzero linear map
+$F:\CC^2\to E_o$. Write $\Target$ for the determinant-one isomorphism
+classes of holomorphic rank-two bundles $E$ with trivialized determinant
+and projective frame $[F]$ such that every line subbundle has degree at
+most zero and no degree-zero line subbundle contains $\operatorname{im}F$
+in its fiber at $o$. Write $\Divi$ for the rank-one locus and
+$\Full=\Target\setminus\Divi$.
+\end{definition}
+
+Call the degree bound \emph{semistability} and the condition on
+$\operatorname{im}F$ the incidence condition. We use the quotient
+topology on pairs consisting of a smooth Dolbeault operator with
+fixed determinant and a projective frame. The underlying smooth
+bundle with determinant trivialization can always be taken trivial
+since $\SU$ is simply connected.
+
+\begin{lemma}\label{lem:cut-slices}
+For the pairs of Definition~\ref{def:cut} put
+$\mathfrak s_E=\operatorname{End}_0 E$. Then $\Target$ is Hausdorff,
+$\Full$ is connected and dense, and each pair $(\bar\partial_E,[F])$
+has a holomorphic slice of dimension $3g$ for the determinant-one complex
+gauges, with stabilizer $\{\pm I\}$. For any representative $F$ the
+quotient tangent is the cokernel of the injection
+\[
+ u\longmapsto(-\bar\partial_{\mathfrak s_E}u,\ u(o)F\bmod\CC F)
+ \quad\text{into}\quad
+ \Omega^{0,1}(\mathfrak s_E)\oplus
+ \big(\operatorname{Hom}(\CC^2,E_o)/\CC F\big)
+\]
+on smooth sections of $\mathfrak s_E$.
+\end{lemma}
+
+\begin{proof}
+We first construct enough families to control sublines. We then
+use the incidence condition to control the isomorphisms of pairs.
+
+\smallskip\noindent\emph{Curve operators with parameters.}
+Write $H^{0,1}(V)$ and $\chi(V)$ for the cokernel and complex index
+of $\bar\partial_V$ on a bundle $V$ over $\Surf$.
+Local holomorphic frames for $\bar\partial+a$ follow by solving
+$P=I-(\pi\zeta)^{-1}*(\chi_0 a_{\bar\zeta}P)$ in a coordinate disk,
+with cutoff $\chi_0$ supported in radius $\epsilon$ and one near the
+center. The Cauchy kernel has integral norm $O(\epsilon)$ there, so
+iteration gives an invertible solution for small $\epsilon$.
+For holomorphically varying smooth coefficients the contraction
+is uniform locally in the parameters and its iterates are holomorphic
+in them. The equation improves regularity in the disk variable at
+each order by interior elliptic estimates. Thus these families give
+holomorphic bundles on the product of the curve with the parameter
+domain.
+
+On the compact Hermitian curve the operator on sections and
+$(0,1)$-forms with off-diagonal entries $\bar\partial_V$ and
+$\bar\partial_V^*$ is elliptic. The estimates and Hodge and Serre
+dualities of \cite[Ch.~VI, (2.3)--(2.4), (7.1)--(7.3)]{demailly2012}
+give closed range, smooth kernel, and dual cokernel
+$H^0(K_\Surf\otimes V^\vee)$ for $\bar\partial_V:H^{j+1}\to H^j$
+at every integral $j\ge0$. Here $K_\Surf$ is the canonical line.
+We use $\deg K_\Surf=2g-2$, $\chi(L)=1-g+\deg L$ for lines and
+the length-$k$ quotient sequence of
+\cite[Ch.~VI, (10.8)--(10.10)]{demailly2012}.
+For a line $L$ and an effective divisor $\Delta$ of length $k$,
+\begin{equation}\label{eq:cut-poles}
+ H^{0,1}(L)\twoheadrightarrow H^{0,1}(L(\Delta)),\qquad
+ \chi(L(\Delta))=\chi(L)+k .
+\end{equation}
+Indeed the quotient of $L(\Delta)$ by $L$ is the sheaf of the
+$k$ principal-part coordinates with no higher cohomology.
+A nonzero map of lines increases the degree by its total zero
+order. For a map from a line to a bundle, removing common zeros
+gives its saturated image line.
+
+\smallskip\noindent\emph{Openness and connectedness.}
+Take $N>\max(1,\deg K_\Surf+1)$ integral and $P_N=\mathcal O(No)$.
+For semistable $E$, both $E P_N$ and $E P_N(-x)$ have zero cokernel
+for every $x\in\Surf$ (juxtaposition means tensor product).
+Indeed $E$ has no nonzero map to a negative line, since its quotient
+lines have nonnegative degree. Apply the annihilator description.
+Thus $E P_N$ is generated by sections, correcting a cutoff holomorphic
+germ at $x$ by solving in $E P_N(-x)$. Sections vanishing at $x$ form
+a subspace of complex codimension two. As $x$ varies their union has
+measure zero by dimension. A nowhere vanishing section presents
+$E$ as an extension of $P_N$ by $P_N^{-1}$, using the determinant.
+In a smooth splitting the upper entry $\beta$ of the Dolbeault operator
+can be taken in a fixed smooth complement representing
+$V_N=H^{0,1}(P_N^{-2})$, since a shear adds a Dolbeault derivative.
+These presentations persist locally for smooth operators in the
+$H^m$ topology, $m\ge4$. Let $B$ be the operator on $E P_N$ and
+$Q:H^m\to H^{m+1}$ a bounded right inverse. For nearby $B'$ replace
+the nowhere zero section $s$ by
+\[
+                 s'=s-Q(B'Q)^{-1}B's .
+\]
+Then $B's'=0$, and $s'$ remains nowhere zero by Sobolev embedding.
+Use the determinant to identify the quotient and an orthogonal
+splitting to lift it. Solve for the shear by the bounded inverse of
+$\bar\partial_{P_N^{-2}}$ on a complement of its kernel. Thus the
+upper entry in $V_N$ and the transformed frame depend continuously
+on the pair.
+
+A nonnegative subline projects nontrivially to $P_N$, hence is
+$P_N(-\Delta)$ with $k\le N$. Its inclusion in $P_N$ lifts to the
+extension exactly for
+\[
+ \beta\in\ker\big(V_N\longrightarrow H^{0,1}(P_N^{-2}(\Delta))\big).
+\]
+Indeed its first component solves $\bar\partial v_\Delta=-\beta s_\Delta$
+for the canonical inclusion $s_\Delta$. The coefficient line has
+negative degree, so the lift is unique and the displayed kernel has
+dimension $k$ by \eqref{eq:cut-poles}. Both kernel and lift vary smoothly
+over ordered points of $\Delta$, including collisions.
+In disjoint disks about the clusters, products $\prod_j(\zeta-\zeta_j)$
+give the inclusions and the line transitions on outer annuli, also
+on the diagonals. Identify the underlying smooth lines locally in
+parameter space. Appending a fixed range complement makes
+$\bar\partial_{P_N^{-2}(\Delta)}$ an isomorphism from the enlarged
+domain, still invertible for nearby parameters. Its inverse gives
+both the obstruction coordinates and, when these vanish, the lift.
+The obstruction has constant rank on $V_N$ by \eqref{eq:cut-poles}.
+
+For a sequence violating one of the conditions, pass to fixed $k$ and
+convergent ordered divisors by compactness of $\Surf^k$. If the pairs
+converge to an admissible pair, the lifts converge, and the limiting
+projection is still the canonical inclusion. At a semistable limit,
+saturation forces $k=N$ and no zeros. The incidence violation then
+passes to the limit at $o$. This contradiction proves openness.
+
+By \eqref{eq:cut-poles}, $\dim V_N=2N+g-1$. Unstable parameters are
+exactly the union for $k<N$ above, by saturation. They are smooth images
+of spaces of real dimension $4k$. The rays through them from either
+of two semistable parameters add at most one real dimension. A third
+point off these rays thus joins the two by segments avoiding instability.
+The resulting connected parameter set times the invertible projective
+frames in the split fiber surjects onto $\Full$. Such frames are
+connected and dense.
+
+\smallskip\noindent\emph{Separation and slices.}
+A generically rank-one holomorphic map between semistable bundles here
+has constant rank and degree-zero kernel and image. Indeed removing
+common zeros of a row extends the kernel as a subline. The quotient
+maps to the saturated image, forcing equality of degrees and no zeros.
+An endomorphism acting by a scalar on $\operatorname{im}F$
+at $o$ is therefore scalar. Subtracting that scalar gives constant
+determinant zero, and a rank-one difference would have a degree-zero
+kernel containing the frame image at $o$. This proves the stabilizer
+and infinitesimal assertions.
+
+For two converging sequences of pairs with allowed limits, normalize
+intertwining determinant-one gauges by their sup norms. The equation
+$\bar\partial v=v a-a'v$ in smooth frames gives uniform $H^{m+1}$ bounds
+by iteration, using $H^m$ convergence of the coefficients and Sobolev
+multiplication. A subsequence converges in $H^m$, then by the equation
+in $H^{m+1}$, to a nonzero map. Unbounded norms would thus give a
+rank-one limit along a subsequence. It cannot kill the source frame,
+so its degree-zero image contains the target frame, a contradiction.
+Thus the original gauges subconverge to an isomorphism. This separates
+distinct orbits by saturating small neighborhoods.
+
+The action $(\bar\partial_E,[F])\mapsto(h\bar\partial_Eh^{-1},[h(o)F])$
+has the derivative in the statement. In $H^{m+1}\to H^m$ with the
+additional point target its index is $3(1-g)-3$ by deformation to three
+scalar operators and zero evaluation. A smooth complement to its range has
+dimension $3g$. In affine and projective coordinates take this complement
+as slice. The action in exponential gauge coordinates is holomorphic
+by Sobolev multiplication, with invertible derivative on gauges times
+slice. The holomorphic inverse function theorem gives the local product.
+Further identifications arbitrarily close to the center would have gauges
+converging up to sign to identity by separation, contradicting uniqueness.
+The product inverse gives holomorphic transitions and aligning
+gauges up to sign. Their dependence in $H^{m+1}$ improves to every
+order on the same parameter domain. Indeed a fixed inverse on the
+range of the ordinary matrix $\bar\partial$ recovers the gauge $h$
+from $ha-a'h$ and its constant projection, gaining one order at a
+time for smooth input families. This also proves smooth dependence
+for smooth parameters. The slices restricted to smooth inputs are
+continuous for the $H^m$ subspace topology and have representatives
+continuous in every order. The two quotient topologies therefore
+agree, and the open quotient of the second countable smooth-input
+subspace of $H^m$ is second countable.
+
+At rank one the differential of the frame determinant is nonzero
+and kills the scaling and gauge directions. This gives a smooth
+divisor with local equation $\det F=0$. Over $\Full$ normalize the
+determinant by a local square root. Between actual determinant-one
+frames precisely one sign of the aligning gauge preserves the frames.
+\end{proof}
+
+\subsection{The identification with the cut}
+
+\begin{theorem}\label{thm:cut}
+For every strict radius $\theta$, $\Target$ is a compact complex manifold
+of dimension $3g$ with smooth divisor $\Divi$. It admits local holomorphic
+representatives and local holomorphic aligning gauges modulo sign.
+On $\Full$ one can use actual determinant-one frames, with unique
+frame-preserving changes of representative. For $r>0$ the circle of
+Definition~\ref{def:cut} has Hamiltonian $2\pi r$ on the
+connection factor. Extension in the disk frame
+$\rho^T$ and the projective frame
+\[
+ \left[\exp\left(\frac{1}{4r}\log\frac{\theta+r}{\theta-r}\,T\right)\right],
+ \qquad\text{with scalar coefficient }1/(2\theta)\text{ at }r=0,
+\]
+give an equivariant diffeomorphism of the strict cut onto $\Target$.
+The cut divisor maps to $\Divi$ and the zero level to the unitary
+flat locus $\Rep$. In this identification $\Kform$ is Kähler for the
+complex structure $\Jcut$ of $\Target$. The identifications and
+forms vary smoothly over the strict interval, and the identification
+at zero residue is independent of $\theta$.
+\end{theorem}
+
+\begin{proof}
+We first work in based holonomy coordinates and use
+Lemma~\ref{lem:cut-slices} to differentiate the map to the framed
+manifold. The inequality $2\theta<1$ will control both the subline
+degrees and the Fourier modes in the positivity calculation.
+
+\smallskip\noindent\emph{The free circle and its Hamiltonian.}
+Base $M$ at $\zeta=1$. Holonomies on free generators
+identify the uncut space with the open set of $\SU^{2g}$ where the
+boundary word for increasing $\varphi$ differs from $-I$. Indeed the
+word is $\exp(-2\pi iT)$ and the principal logarithm recovers $T$.
+In the flat bundle of a tuple, transport the base frame around the circle,
+multiply on the right by $\exp(i\varphi T)$ and transport radially.
+The periodic collar frame extends over $M$ since $\SU$ is simply
+connected. The flat bundles vary smoothly since their transitions are
+words in the tuple. For local representatives extend one frame along
+parameter rays by a unitary determinant-one connection making the
+prescribed collar frame parallel along the rays. Comparing transports
+from the basepoint gives the unique gauge between representatives of
+the same tuple, equal to the identity on the collar.
+In particular $r\le\theta$ is compact in tuple coordinates.
+
+Tangent representatives $\alpha$ satisfy $d_A\alpha=0$ and equal
+$a\,d\varphi$ on the collar, with $a=i\dot T$. Stokes' theorem
+annihilates gauge directions fixed there. Thus the closed two-form
+on the affine connection space descends to $\Omega$. For left
+conjugation by $\exp(\tau\xi)$, $\xi\in\lieg$, the clockwise
+boundary gives
+\begin{equation}\label{eq:cut-moment}
+ \Omega(-d_A\xi,\alpha)
+ =-\int_{\partial M}\langle\xi,\alpha\rangle
+ =2\pi\langle\xi,a\rangle .
+\end{equation}
+Taking $\xi=iT/(2r)$ gives $d(2\pi r)$ since
+$2r^2=\langle iT,iT\rangle$. The flow fixes $T$. The boundary word
+is a product of commutators and takes every value. Indeed a diagonal
+element is the commutator of a diagonal square root with a matrix
+interchanging the axes. For $r>0$ the tuple cannot commute and hence
+has centralizer $\{\pm I\}$, as any noncentral element has abelian
+centralizer. The flow is free with effective period $2\pi$.
+
+\smallskip\noindent\emph{Admissibility of the extension.}
+The punctured disk coefficient $-T\,d\bar\zeta/(2\bar\zeta)$ makes
+$\rho^T$ holomorphic. Equivalently, for $f(\rho)$ zero near zero and
+$\log\rho$ near one, fill the disk with the smooth connection and
+holomorphic frame
+\[
+ \widehat A=iT\rho f'(\rho)\,d\varphi,\qquad P=e^{fT}.
+\]
+Use $A$ elsewhere. Indeed $\widehat A^{0,1}=-T\bar\partial f$.
+Give the disk frame $P$ the metric matrix $\rho^{2T}$ off $o$.
+It matches the exterior metric near the unit circle and has flat
+Chern connection, with coefficient $iT\,d\varphi$ in the unitary
+frame $P\rho^{-T}$.
+
+A holomorphic generator of a subline $L$ in the extending eigenframe
+has squared norm
+\[
+ \rho^{2r}|v_+|^2+\rho^{-2r}|v_-|^2
+   =\rho^{2b}(C+o(1)),\qquad C>0 .
+\]
+If $r>0$ and $L_o$ is the positive eigenline, then $v_-=O(\rho)$.
+We have $b=r$, with error $O(\rho)+O(\rho^{2-4r})$ after factoring
+out the power. Otherwise $b=-r$, including at $r=0$.
+In both cases the remainder still tends to zero after
+$\rho\partial_\rho$ or $\partial_\varphi$. Relative to a smooth
+metric on $L$, curvature changes by $d\partial$ of the log ratio.
+Thus the limiting change in the integral of the first Chern form
+is $i\int_{\rm clockwise} b\,d\zeta/(2\pi\zeta)=b$.
+In an adapted unitary frame off $o$ the lower left entry $\gamma$
+has type $(1,0)$. The upper right entry is $-\gamma^\dagger$, so
+flatness gives induced curvature $\gamma^\dagger\wedge\gamma$.
+By Theorem~\ref{thm:chern-weil},
+\[
+ \deg L+b=\frac{i}{2\pi}\int_{\Surf\setminus\{o\}}
+                    \gamma^\dagger\wedge\gamma\le0 .
+\]
+Integrality gives semistability. For $r>0$ it also excludes a
+degree-zero subline through the positive eigenline. At $r=0$ a
+degree-zero subline is parallel by equality.
+
+On the interior $r<\theta$ take the frame in $P(o)$ to be
+\[
+ F=e^{q(r)T},\qquad
+ q(r)=\frac{\operatorname{arctanh}(r/\theta)}{2r}.
+\]
+The coefficient $q$ is analytic in $r^2$ at zero. Conjugating
+the connection by $k\in\SU$ and identifying back by $k^{-1}$
+sends $F$ to $Fk^{-1}$. This proves smoothness and equivariance
+on the interior.
+
+\smallskip\noindent\emph{The open differential and the boundary modes.}
+Write $\mathcal K$ for the kernel of the complexified differential
+of the map to $\Target$ followed by projection to $T^{1,0}\Target$. Use compact conjugation $\bar v=-v^\dagger$
+on complexified Lie algebra coefficients. By Lemma~\ref{lem:cut-slices},
+for $\alpha\in\mathcal K$ there is a smooth traceless $u$ with
+\[
+ \dot{\widehat A}^{0,1}=\bar\partial_{\widehat A}u,\qquad
+ u(o)=-\dot F F^{-1}.
+\]
+Here $\det F=1$ fixes the scalar in the second equation.
+Differentiating $\bar\partial_{\widehat A}P=0$ shows that
+$P^{-1}(uP+\dot P)$ is holomorphic on the disk. Since $P=I$ at
+the center and on the unit circle for all $T$, the boundary
+value of $u$ has only modes $e^{in\varphi}$ with $n\ge0$ and
+mean $u(o)$. On $M$ the form $\eta=\alpha-d_Au$ is covariantly
+closed of type $(1,0)$.
+
+Decompose in weights $[T,v]=\lambda v$, $\lambda=0,\pm2r$.
+Differentiating $F$ on the right gives
+\[
+ \dot F F^{-1}
+ =\int_0^1 e^{tqT}\big(q\dot T+\dot q T\big)e^{-tqT}\,dt .
+\]
+At $r>0$ the diagonal variation is the only one changing $r$.
+Using $a=i\dot T$, we obtain the following entries for the
+boundary calculation. The last column is the coefficient of
+$d\varphi$ in $\eta$.
+\[
+\begin{array}{c|c|c|c}
+ (n,\lambda)&c_\lambda&u_{n,\lambda}&\eta_{n,\lambda}(\partial_\varphi)\\ \hline
+ (0,0)&(rq)'=\dfrac{\theta}{2(\theta^2-r^2)}
+        &i c_0 a_0&a_0\\[5pt]
+ (0,\pm2r),\ r>0&\dfrac{e^{q\lambda}-1}{\lambda}
+        &i c_\lambda a_\lambda&e^{q\lambda}a_\lambda\\[5pt]
+ n>0,\ \text{all }\lambda &\text{--}&u_{n,\lambda}
+        &-i(n+\lambda)u_{n,\lambda}
+\end{array}
+\]
+At $r=0$ the first row applies to the entire mean with
+$c_0=1/(2\theta)$. The last column follows from
+$d_Au(\partial_\varphi)=\partial_\varphi u+i[T,u]$ and
+$1+\lambda c_\lambda=e^{q\lambda}$.
+
+\smallskip\noindent\emph{Type and positivity of the two-form.}
+For another such variation $\beta=\psi+d_Av$, or its conjugate,
+Stokes gives
+\begin{equation}\label{eq:cut-boundary}
+ \Omega(\alpha,\beta)=\int_M\langle\eta\wedge\psi\rangle+
+ \int_{\partial M}(\langle u,\beta\rangle-\langle\eta,v\rangle).
+\end{equation}
+For two kernel elements the interior term vanishes by type.
+On the boundary only means of opposite weights pair.
+Writing $\beta=b\,d\varphi$ on the collar, the coefficient of
+$\langle a_\lambda,b_{-\lambda}\rangle$ in the boundary integrand is
+$i(c_\lambda-e^{q\lambda}c_{-\lambda})=0$.
+For $\beta=\bar\alpha$, conjugation reverses both mode and weight.
+Writing $|v|^2=\langle v,\bar v\rangle$ for the complex bilinear
+extension of the pairing, the two mean contributions before
+integration are $ic_\lambda |a_\lambda|^2$ and
+$ie^{q\lambda}c_\lambda|a_\lambda|^2$. Thus, with the clockwise
+orientation,
+\[
+\begin{aligned}
+ i\Omega(\alpha,\bar\alpha)
+ &= i\int_M\langle\eta\wedge\bar\eta\rangle
+   +2\pi\sum_{n>0,\lambda}(n+\lambda)|u_{n,\lambda}|^2\\
+ &\quad+2\pi\sum_\lambda c_\lambda(1+e^{q\lambda})|a_\lambda|^2 .
+\end{aligned}
+\]
+The integral measures the squared norm of $\eta$ since
+$i\,d\zeta\wedge d\bar\zeta$ is positive. The coefficients are positive since
+$2r<1$, $c_\lambda>0$ and $1+\lambda c_\lambda=e^{q\lambda}$.
+Equality forces $\eta=a=0$ and $u=0$ on the circle, hence throughout
+the collar by $d_Au=\alpha$. This is a based gauge variation.
+A real kernel vector has zero pairing, so the real differential is an
+isomorphism by dimension $6g$. For the pulled-back structure,
+$\mathcal K$ consists of $x+i\Jcut x$. Isotropy gives invariance of
+$\Omega$ under $\Jcut$, and the positive pairing gives
+$2\Omega(x,\Jcut x)>0$ for $x\ne0$. Varying $\theta$ above $r$ also
+proves nondegeneracy everywhere before cutting.
+
+\smallskip\noindent\emph{The cutting circle and the normal coordinate.}
+Freeness and \eqref{eq:cut-moment} now give $dr\ne0$ for $r>0$.
+With $z=x+iy$, contraction of $-dx\wedge dy$ with
+$-y\partial_x+x\partial_y$ gives $d(|z|^2/2)$. Thus the level
+in Definition~\ref{def:cut} is regular and the kernel of the
+restricted form is the circle direction. The free quotient is
+symplectic and agrees with $\Omega$ on the positive real section.
+
+Let $\Pi_\pm$ be the spectral projections of $T$ on the cutting
+collar. On the level use the projective class of
+\[
+              F_z=\Pi_++\frac{\bar z}{\sqrt{4\pi(\theta+r)}}\Pi_- .
+\]
+On $z>0$ the eigenvalue ratio is
+$\sqrt{(\theta-r)/(\theta+r)}=e^{-2rq}$. To check descent,
+identify the conjugated bundle back by $\exp(-i\tau T/(2r))$.
+The multiplier of each row is the product in the last column.
+\[
+\begin{array}{c|ccc}
+ \text{row}&\text{bundle identification}&z\mapsto e^{i\tau}z
+       &\text{product}\\ \hline
+ +& e^{-i\tau/2}&1&e^{-i\tau/2}\\
+ -& e^{i\tau/2}&e^{-i\tau}&e^{-i\tau/2}
+\end{array}
+\]
+At $z=0$ the image is the positive line, allowed by the degree
+estimate, and the kernel is the negative line.
+
+\smallskip\noindent\emph{The differential at rank one.}
+A real tangent $(\alpha,\dot z)$ to the level at $z=0$ has
+$\dot r=0$. If its image vanishes, the slice equations are now
+\[
+ \dot{\widehat A}^{0,1}=\bar\partial_{\widehat A}u,\qquad
+                 \dot F_z+u(o)\Pi_+\in\CC\Pi_+ .
+\]
+On the negative column the second equation reads
+\[
+        \dot\Pi_+\Pi_-+\frac{\dot{\bar z}}{\sqrt{8\pi\theta}}\Pi_-=0 .
+\]
+The two terms have images in orthogonal lines, so both vanish.
+In particular $\dot z=0$. The derivative of a Hermitian projection
+is Hermitian and off diagonal, as follows by differentiating
+$\Pi_+^\dagger=\Pi_+=\Pi_+^2$. Hence $\dot\Pi_+=0$. Since
+$T=r(2\Pi_+-I)$, we get $a=0$. On the positive column we obtain
+$\Pi_-u(o)\Pi_+=0$. Apply the disk argument again to $u$.
+Now $\alpha$ is real and its boundary value is zero, so
+\eqref{eq:cut-boundary} gives
+\[
+ 0=i\Omega(\alpha,\bar\alpha)=i\int_M\langle\eta\wedge\bar\eta\rangle+
+ 2\pi\sum_{n\ge0,\lambda}(n+\lambda)|u_{n,\lambda}|^2 .
+\]
+The upper triangular mean gives $u_{0,-2\theta}=0$, removing
+the sole negative coefficient. Only the constant diagonal
+boundary mode remains and $\alpha=d_Au$. On the collar $u$ is
+this same constant by radial transport. Taking its compact real
+part and subtracting the collar value on all of $M$ leaves a based
+infinitesimal gauge. The subtracted constant generates a multiple
+of the cutting circle at $z=0$. This proves injectivity on the
+quotient, hence local invertibility there by dimension. The pulled
+back complex structure is smooth across the divisor. Compatibility
+follows by continuity, since the limiting symmetric form is
+nonnegative and the quotient symplectic form is nondegenerate.
+
+\smallskip\noindent\emph{Properness and the number of sheets.}
+The cut is compact. It is the continuous image of the compact
+tuple region $r\le\theta$ using $z=\sqrt{4\pi(\theta-r)}$ on
+the collar and taking the circle quotient up to $z=0$.
+By Lemma~\ref{lem:cut-slices} the target is connected and Hausdorff.
+Our local diffeomorphism has open and closed image and is proper,
+so it is onto and a finite covering. The trivial bundle with identity
+frame cannot come from $r>0$, since every fiber line extends in
+degree zero. At $r=0$ its holomorphic sections are parallel by
+subharmonicity of squared norms in flat frames. They span the
+fibers, so the tuple is trivial. This preimage gives a single sheet.
+
+Frame rank distinguishes the two strata. At zero residue the
+extending disk frame is parallel. Conversely a based unitary flat
+bundle on $\Surf$ restricts in its parallel disk frame to such a
+tuple. Thus this locus identifies with $\Rep$ for every $\theta$.
+Finally, let $\theta$ vary in the level equation. On the collar
+$dr\ne0$, so the total level modulo the free circle is submersive
+over the interval. The formulas for the frame agree on the overlap
+and give a smooth map over the interval to its product with $\Target$.
+The fiber derivatives are invertible, hence this bijection is a
+diffeomorphism. Local sections of the circle bundle show smooth
+dependence of the reduced forms. Division by $4\pi^2$ preserves
+compatibility.
+\end{proof}
+
+\subsection{Modification and the two periods}
+
+The first calculation measures the change of the second Chern
+number when a subline is retained on one fiber. It will produce
+a primitive sphere in $\Full$ and will also apply to a change of
+the surface bundle over a strip.
+
+\begin{lemma}[Modification on a product]\label{lem:product-mod}
+Let $R$ be a rank-two complex bundle over the product of a closed
+oriented surface $Y_2$ and a closed Riemann surface $C$, holomorphic near
+$Z_0=\{p\}\times C$ in a positive complex chart at $p$.
+Retain a holomorphic line $P\subset R|_{Z_0}$, put $M=R|_{Z_0}/P$
+and let $R'$ be the sheaf kernel of the restriction to $M$,
+with the old bundle used off $Z_0$. Then $R'$ is a bundle. The map
+$G:R'\to R$ has image $P$ at $Z_0$, its determinant has a simple zero
+there, and with $x=\operatorname{PD}[Z_0]$,
+\[
+ c_1(R')=c_1(R)-x,\qquad
+ c_2(R)-c_2(R')=x(c_1(R)-c_1(M)),\qquad
+ \int(c_2(R)-c_2(R'))=\deg P .
+\]
+Here $M$ in the product formula is pulled back from $C$.
+\end{lemma}
+
+\begin{proof}
+In a holomorphic frame adapted on $Z_0$ to $P$ and with base
+coordinate $w$, the local generators are $e_1,we_2$. This proves
+the assertions about the map and determinant. A local holomorphic section lifts
+precisely when its value along $Z_0$ belongs to $P$. The kernel of
+$G|_{Z_0}$ is $M\otimes T_p^*Y_2$ by the same coordinates.
+Take the fiber product of $R$ and $M$ over the sheaf supported on
+$Z_0$ with value $M$. Its local sections are pairs with second
+coordinate in $R$ equal to the $M$ entry modulo $w$. Both projections
+are onto on sheaves, with locally free kernels $M(-Z_0)$ and $R'$,
+respectively. The sequences extend smoothly away from the chart,
+where the product is the direct sum. Splitting gives
+$R'\oplus M\simeq R\oplus M(-Z_0)$. In degree four this yields
+\[
+ c_2(R')+(c_1(R)-x)c_1(M)
+    = c_2(R)+c_1(R)(c_1(M)-x).
+\]
+Restricting $c_1(R)-c_1(M)$ to $Z_0$ gives $c_1(P)$, proving
+the integral formula. For data on a base disk take the same exterior
+cap via $G$, using a radial identification of $R$ with a pullback.
+\end{proof}
+
+\begin{proposition}\label{prop:periods}
+For an integral two-cycle in $\Target$ let $c$ be its tangent
+Chern number and $d$ its intersection with $\Divi$. There is an
+integer $n$, the second Chern number of the family constructed
+below, such that
+\[
+       c=4n+2d,\qquad
+       \int\Kform=n+\theta d=c/4+(\theta-1/2)d,\qquad
+       c\equiv 2d\pmod 4 .
+\]
+The same formulas hold with $c=\mu/2$ for disks of Maslov index $\mu$
+on a simply connected Lagrangian in $\Full$. In $\Full$ the minimal Chern number is four
+and the minimal Maslov number of any such Lagrangian is eight.
+A nonconstant $\Jcut$-sphere has $c\ge0$, with equality only inside
+$\Divi$ and then with strictly negative even $d$. A nonconstant
+$\Jcut$-disk on a simply connected submanifold of $\Full$ Lagrangian
+for every $\Kform$ has $\mu\ge4$, and $\mu\ge8$ if it avoids $\Divi$.
+\end{proposition}
+
+\begin{proof}
+We will compute the two periods first on the open locus, then
+on a line in the divisor. To define the integer $n$ on all of
+$\Target$ we must keep track of the scalar in the projective
+frame, including at points of rank one.
+
+\smallskip\noindent\emph{The corrected bundle.}
+Use the local representatives of Theorem~\ref{thm:cut} and choose
+nonvanishing matrix lifts $F_j$. If $u_{kj}$ is a determinant-one
+change of representative, set
+\[
+     u_{kj}(o)F_j=a_{kj}F_k,\qquad
+     g_{kj}=a_{kj}^{-1}u_{kj}.
+\]
+By Lemma~\ref{lem:cut-slices}, a change of sign affects both
+$u_{kj}$ and $a_{kj}$, and their cocycle defects are the same
+sign on triple overlaps. Thus $g_{kj}$ glue a bundle on
+$\Target\times\Surf$. On $\Target\times\{o\}$ the $F_j$ glue
+an actual matrix $\widehat F$ which is nowhere zero. The
+determinants of the changes are $a_{kj}^{-2}$, pulled back from
+$\Target$, and $\det F_k=a_{kj}^{-2}\det F_j$. This section
+of the determinant line on $\Target$ vanishes simply along $\Divi$.
+On $\Full$ we recover the family with actual determinant-one
+frames by normalizing the $F_j$.
+
+Represent an integral two-cycle by maps of closed oriented surfaces,
+pairing opposite triangle edges, separating vertex links into circles
+and smoothing. For one connected surface $f:C\to\Target$ pull the
+bundle back to $V$ on $C\times\Surf$. Then
+\[
+ \det V=\operatorname{pr}_C^* f^*\mathcal O(\Divi),\qquad
+ d=\deg\det V_o,\qquad n=\int_{C\times\Surf}c_2(V).
+\]
+The determinant identification holds even if $f(C)\subset\Divi$.
+
+\smallskip\noindent\emph{The tangent Chern number.}
+For a complex Fredholm family on $C$ write $I$ for the degree of its
+index. Append finitely many columns from a trivial bundle to obtain
+surjections, using local supplements, openness of surjectivity and
+cutoffs on a finite cover. The kernels form a bundle by local right
+inverses, and $I$ is its degree. Further columns add a trivial quotient,
+so common enlargement proves independence. This is additive and invariant
+under homotopy by the same construction over an interval. For kernel and
+cokernel bundles it gives their degree difference by exactness. For
+vertical Dolbeault operators $I$ depends only on the smooth bundle by
+affine interpolation.
+
+For $\mathfrak s_V=\operatorname{End}_0 V$ use the injection
+of Lemma~\ref{lem:cut-slices} in orders $m+1,m$. Its cokernel
+bundle is $f^*T\Target$. The additional point target is
+\[
+             \operatorname{Hom}(\CC^2,V_o)/\CC\widehat F .
+\]
+Indeed the linear changes of the matrix variations are those of
+$V_o$. Differentiating the changes themselves adds a multiple of the
+matrix from the scalar and a gauge pair from $u_{kj}$, with its
+Dolbeault and point components as in the slice injection. Both
+disappear in the cokernel. The point target has degree $2d$ since
+$\widehat F$ trivializes the frame line. Turning off evaluation
+in this family gives
+\[
+          -c=I(\mathfrak s_V)-2d .
+\]
+This homotopy uses no constancy of the dimensions of the unframed
+cohomology groups. The roots $\lambda_1,\lambda_2$ of $V$ give
+$0,\pm(\lambda_1-\lambda_2)$ on $\mathfrak s_V$, whence
+\[
+ \int_{C\times\Surf} c_2(\mathfrak s_V)
+      =\int_{C\times\Surf}(4c_2(V)-c_1(V)^2)=4n
+\]
+since $c_1(V)$ comes from $C$.
+
+For a line $L$ of degree $-4n$ on $C$ and $N=\mathcal O(o)$ on $\Surf$,
+we have a smooth splitting
+\[
+ \mathfrak s_V\simeq (L\otimes N)\oplus L^{-1}\oplus N^{-1}.
+\]
+Indeed the right hand side has trivial determinant and
+second class $-c_1(L)c_1(N)$, giving the same number $4n$.
+These two invariants suffice since a unit section exists in rank three by extending
+over cells with fiber $S^5$. Its rank-two complement with fixed
+determinant is trivial over the three-skeleton since $\SU=S^3$ as a
+space. In the product polygon decomposition just one four-cell remains.
+The clutching map on its boundary is determined up to homotopy by the
+degree of its first column, the obstruction to a unit section, hence
+the top Chern number of the complement by counting zeros.
+Using split operators, kernels and cokernels of the line operators
+tensor with the indicated base lines. Thus \eqref{eq:cut-poles} gives
+$I(\mathfrak s_V)=\deg L\,(\chi(N)-\chi(\mathcal O))=-4n$,
+proving $c=4n+2d$.
+
+\smallskip\noindent\emph{The open period.}
+Construct a connection on the entire corrected bundle over
+$\Full\times\Surf$ using the smooth tuple charts of
+Theorem~\ref{thm:cut}. Use their filled connections $\widehat A$
+and the actual frames $e^{qT}$ of determinant one. At a common tuple
+the based changes of representative equal the identity on the collar
+and extend by identity over the disk. They preserve these actual
+frames, hence coincide with the family changes by uniqueness.
+Consequently we can use the original unitary metric of the smooth
+fill and patch connections with zero local base parts by a base
+partition of unity.
+
+On the disk every term of the curvature $\mathcal F$ contains $d\varphi$
+off $o$, so its square vanishes. On $M$ write the pulled-back connection over $f:C\to\Full$
+as $A+\Phi\,dx+\Psi\,dy$ in positive base coordinates, with $\Phi,\Psi$
+zero on the collar. Surface flatness leaves only mixed products,
+\[
+ \tfrac12\trc(\mathcal F\wedge\mathcal F)
+ =-dx\wedge dy\wedge
+ \trc\big((\partial_x A-d_A\Phi)\wedge(\partial_y A-d_A\Psi)\big).
+\]
+The subtractions are based gauge directions. Thus integration
+over $\Surf$ of the second Chern form gives $\Kform$ as a form on
+$\Full$, by Definition~\ref{def:cut} and Theorem~\ref{thm:chern-weil}.
+In particular $\int_C f^*\Kform=n=c/4$.
+
+\smallskip\noindent\emph{The correction along the divisor.}
+By excision, $H_2(\Target,\Full;\ZZ)$ is free on normal disks, one per
+component of $\Divi$. Indeed the normal disk relative to its punctured
+disk shifts cellular degrees up by two, and paths identify generators
+by complex orientation. The relative map records intersections componentwise.
+
+In each component choose $(E,[F])$ and vary $\ker F$, fixing
+$\operatorname{im}F$ and $E$. This stays in the component by the
+incidence condition and connectedness. A bundle change preserves
+the kernel, so the different kernels give different pairs.
+The tautological line of matrices
+tensored with its dual gives the frame map into $E\otimes\mathcal O(1)$
+on this projective line times $\Surf$. Thus $d=2$, $n=0$ and $c=4$.
+Right frame changes act transitively on this line. At
+$T=\operatorname{diag}(\theta,-\theta)$ the frame has kernel $[0:1]$.
+The conjugation generators
+$\xi_b=\left(\begin{smallmatrix}0&b\\-\bar b&0\end{smallmatrix}\right)$
+and $\xi_{ib}$ move the kernel by $b,ib$ in $[w:1]$.
+With zero plane components, \eqref{eq:cut-moment} pairs them before
+normalization by
+$2\pi\langle\xi_b,[\xi_{ib},iT]\rangle=8\pi\theta |b|^2$.
+Unitary fractional linear transformations thus give the form
+$8\pi\theta\,d\Re w\wedge d\Im w/(1+|w|^2)^2$ on this orbit.
+The integral of $(1+|w|^2)^{-2}$ against plane area is $\pi$,
+so the normalized area of the line is $2\theta$.
+From twice the given class subtract one such line per unit of signed
+intersection in the corresponding component. The result has zero
+intersection with each component, hence comes from $\Full$ by
+exactness. Since $n=0$ on these lines, the area of the original class
+is $n+\theta d$ as claimed.
+
+\smallskip\noindent\emph{A primitive open sphere.}
+For $p\ne o$ choose a nonsplit extension
+$0\to\mathcal O\to E'\to\mathcal O(p)\to0$, using an upper entry
+nonzero in $H^{0,1}(\mathcal O(-p))$, which surjects onto
+$H^{0,1}(\mathcal O)$ by \eqref{eq:cut-poles}. A positive subline
+would project isomorphically to $\mathcal O(p)$ and split the extension.
+On $\mathbb P(E'_p)$ take the quotient line $Q$ of degree one.
+Pull $E',Q$ to the product with $\Surf$ and take the sheaf kernel $V'$
+of $E'\to Q|_{\mathbb P(E'_p)\times\{p\}}$. Locally one coefficient
+must be divisible by a coordinate at $p$, so this is a bundle with
+determinant $(\det E')\otimes\mathcal O(-p)=\mathcal O$.
+Each slice is semistable by saturation in
+$E'$, and the constant fiber at $o$ admits a fixed determinant-one
+frame. This gives a sphere in $\Full$ with corrected family $V'$,
+since its local presentations preserve the actual frame.
+To see the smooth dependence, identify nearby bundles with the
+central bundle using local trivializations and a partition of unity
+on $\Surf$ only. The resulting maps are the identity at the central
+parameter and invertible nearby. Normalizing their determinants by
+a local square root gives smooth determinant-one charts for the
+vertical pairs and hence smooth slice coordinates.
+Apply Lemma~\ref{lem:product-mod} with the two factors exchanged,
+base $\Surf$, retained tautological line of degree $-1$ and old
+second Chern number zero. Thus $\int c_2(V')=1$,
+realizing $c=4$.
+
+\smallskip\noindent\emph{Disks and positivity.}
+Cap the boundary in the simply connected Lagrangian. The cap adds
+neither area nor intersection. A real tangent frame on the cap gives a
+complex frame by total reality. Its determinant winding in a disk frame
+is the capped Chern number, and the squared determinant winding is
+$\mu$. Conversely the primitive sphere can be based on the Lagrangian
+by a path in $\Full$ and gives a disk with constant boundary.
+Thus the open minima are four and eight.
+
+By Theorem~\ref{thm:cut}, nonconstant holomorphic spheres and disks
+with the stated common boundary condition have positive area at every
+strict radius. Taking $\theta\uparrow1/2$ gives $c\ge0$. Equality requires
+$d<0$, even by the congruence. This forces containment in $\Divi$ since
+isolated intersections count positive zero orders. A disk cannot be
+contained there, so its $c$ is positive and even, divisible by four
+if $d=0$. This gives both Maslov bounds.
+\end{proof}

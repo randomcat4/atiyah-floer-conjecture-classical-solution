@@ -1,0 +1,187 @@
+\section{比较的约定与证明}\label{sec:02-notation}
+
+\subsection{曲面与乘积}
+
+\begin{setup}\label{setup:standing}
+设 $\Closed$ 是光滑、闭、连通且带定向的整同调三维球面。给一个 Heegaard 分解的两个柄体排序，记作 $H_0,H_1$。在亏格为 $g\ge2$ 的分解曲面 $\Surf$ 上指定标记点 $o$、复结构及相容的度量。在两个柄体之间插入乘积 $\Slab=[0,1]\times\Surf$，使 $H_l$ 与 $\{l\}\times\Surf$ 相邻。给 $\Closed$ 定向时，区间方向排在首位。因此 $\partial H_0=\Surf$，$\partial H_1=-\Surf$。在 $\Slab$ 上取度量 $dt^2+g_\Surf$，借助领圈将度量延拓到 $\Closed$。记 $\Band=\RR\times[0,1]$，赋予复坐标 $s+\mathrm i t$。将 $\RR\times\Slab$ 与 $\Band\times\Surf$ 等距地识别。所有圆柱型四维流形的定向均将 $ds$ 排在首位。输入端位于 $-\infty$。
+正向平移指随 $\tau$ 增大按 $s\mapsto s+\tau$ 所作的拉回。
+\end{setup}
+
+取平凡 $\SU$ 丛，在 $\lieg$ 上用配对 $\langle u,v\rangle=-\trc(uv)$，在微分形式上用楔积配对。记联络空间为 $\calA$，所有行列式为一的酉规范变换组成的群为 $\calG$。于是对联络 $d+A$ 有 $u^*A=u^{-1}Au+u^{-1}du$。保基点的规范变换在指定点处为恒等变换。不可约是指不存在非零的平行伴随丛截面。零联络、它的类及对应的标签均记为 $\Triv$。在右侧变换酉标架，得到有效作用群 $\Rot=\PU\simeq\mathrm{SO}(3)$，其定向由有序的四元数三元组给定。对于类为 $a$ 的极限联络，平行伴随丛截面的空间维数为 $\Stab a$，因而带标架轨道 $\Orbit a$ 的维数为 $d_a=3-\Stab a$。所以在自由标签处 $d_a=3$，而 $d_\Triv=0$。
+
+\begin{notation}\label{not:surfaces}
+记 $\Rep=\operatorname{Hom}(\pi_1(\Surf,o),\SU)$，以 $\Rep^*$ 表示其中的非阿贝尔部分，并令 $\Red=\Rep^*/\Rot$。在 $\Red$ 上，对模去规范变换后的平坦联络变分使用二形式 $\omega(\alpha,\beta)=\int_\Surf\langle \alpha\wedge\beta\rangle$。哈密顿向量场的符号约定为 $\iota_{X_f}\omega=df$。所谓两个柄体所对应集合的位移，是指 $[0,1]\times\Red$ 上的一对光滑含时哈密顿函数 $H=(H_0^{\rm ham},H_1^{\rm ham})$，其支集包含于 $[0,1]\times K$，其中 $K\subset\Red$ 为某个紧集。将各自的时间一映射作用在两个可延拓表示集的约化空间上。在 $\Rep^*$ 中取所得两集合的全逆像，并保留原有的非自由点。记这样得到的带标架集合为 $L_l(H)$，具有相应保基点和乐的光滑平坦曲面联络所成的集合为 $\Lb_l(H)$。固定 $H$ 后将它从记号中省略，这一对边界条件记为 $\Lb(H)$。
+\end{notation}
+
+对商映射 $\pi_{\Red}\colon\Rep^*\to\Red$，由命题~\ref{prop:lift} 得 $4\pi^2\Kform|_{\Rep^*}=\pi_{\Red}^*\omega$。因此可以选取相对于 $\Kform$ 的提升哈密顿函数，使其在此集合上的限制为 $\pi_{\Red}^*H_l^{\rm ham}/(4\pi^2)$。特别地，无论严格半径如何选取，同一 $H$ 都给出相同的 $L_l(H)$。空间 $\Lb_l(H)$ 含有相应平坦边界值的所有代表元。
+
+\begin{notation}\label{not:operators}
+在向外坐标为 $r$ 的端上，$W^{k,p}_\delta$ 的范数定义为乘以光滑正权 $w$ 之后的通常范数，其中该权在充分远处等于 $e^{\delta r}$。记 $H^k_\delta=W^{k,2}_\delta$。若允许极限移动，就通过截断延拓把极限所在空间的切空间加入原来的衰减定义域。除非另有一致性说明，小正权指对指定的算子、阶数和指数而言，每个充分小的 $\delta>0$。指数收敛要求各阶导数也指数收敛，对联络则在端部规范下作此要求。实 Fredholm 算子 $P$ 的行列式线定义为 $\detl P=\detl\ker P\otimes(\detl\cokerop P)^*$，其中行列式指最高次外幂。粘合因子依从输入到输出的次序排列。相对分次采用模八的同调分次。带符号的孤立点贡献其定向符号。除非指明取整数系数，所有 Floer 群均以 $\QQ$ 为系数。
+\end{notation}
+
+\subsection{输入纤维与分次}
+
+固定正则位移 $H$。对非常值条带，以 $D_{\rm tr}$ 表示模去平移后的期望维数。两端标签均自由时，以 $D_{\rm ord}$ 表示再模去 $\Rot$ 后的维数。按定义~\ref{def:regular} 的记号，有
+\[
+  D_{\rm tr}=\istr-1=\jstr+d_a-1,\qquad
+  D_{\rm ord}=D_{\rm tr}-3=\jstr-1\quad(a,b\text{ 自由}).
+\]
+事实上，输入端的取值映射等变，且对自由标签 $a$，$\Rot$ 在 $\Orbit a$ 上的作用单传递。因此，一旦选定输入点，每个旋转轨道在该点上方的纤维内恰有一个代表元，输出端仍可移动。由于有极限的周期条带必为常值条带，平移在这条纤维上自由作用。在自由标签处发生折断时，同样恰有一个旋转使第二段的输入与第一段的输出对齐。为确定符号，按照定义~\ref{def:coherent}，使用由 $\SU^g$ 上左不变标架传递而来的边界标架。
+先排输入端的右作用轨道，再排固定输入所得的行列式线。在这条纤维中，把正向平移排在首位。这样，在刚性条带上，向量 $u_s$ 在已定向的核线中具有符号 $\epsilon(u)$。这正是该轨道贡献的系数，重数为一（命题~\ref{prop:strip-signs}）。等价地，也可以先排平移，再用左共轭作用。把平移移过三个轨道方向和将标架作用取逆各产生一个符号 $(-1)^3$，故商空间上的符号不变。
+
+在 $\Full$ 中选取从 $\Triv$ 到 $\Orbit a$ 的光滑参照条带 $\gamma_a$，要求两端的尾部恒定，并取 $\gamma_\Triv$ 为常值条带。由于各 $L_l(H)$ 连通而 $\Full$ 单连通，这样的条带存在。具体地，如命题~\ref{prop:classes} 所述，在每个边界面内连接两点，再填充所得的闭路。令
+\[
+  r_a=\jstr(\gamma_a),\qquad
+  e_a=\int_{\gamma_a}\Kform,\qquad
+  |[a]|=-r_a\bmod 8\quad(a\text{ 自由}).
+\]
+特别地，由引理~\ref{lem:regular-index} 对常值条带的计算可知 $r_\Triv=e_\Triv=0$。这里的指标定义在满足切向边界条件且两端极限可移动的光滑构型上。对于 $\Full$ 中从 $a$ 到 $b$ 的光滑指数收敛条带，命题~\ref{prop:classes} 对每个 $n\in\ZZ$ 给出一个类，且
+\[
+  \jstr=r_b-r_a+8n,\qquad
+  A=\int_{\Band}u^*\Kform=e_b-e_a+n .
+\]
+事实上，$\Full$ 中球面类的生成元对应的切丛陈数为四，面积为一。插入一个球面使实指标改变该陈数的两倍（命题~\ref{prop:periods} 和引理~\ref{lem:regular-index}）。
+因此，每个生成元的次数和实数 $8e_a-r_a$ 均与参照条带的选取无关。特别地，$\jstr$ 模八等于输入次数减去输出次数。输入自由时，$D_{\rm tr}$ 与 $r_b-r_a+2$ 同余；输入为 $\Triv$ 时，它与 $r_b-1$ 同余。这正是~\cite[(5.7)--(5.8)]{daemi2017} 中的两个余数。
+
+\subsection{圆柱上的指标与作用量}
+
+在 $M=\Slab$ 或 $\Closed$ 上，取定义~\ref{def:cylinder} 中的和乐势 $p$，满足 $dp(A)b=\int_M\langle b\wedge\tau_p(A)\rangle$。联络 $\Xi=A(s)+\Phi\,ds$ 的圆柱方程为
+\[
+  (F_\Xi+\tau_p(A))^+=0,\qquad
+  \partial_s A-d_A\Phi=-*_M(F_A+\tau_p(A)).
+\]
+第二式是按~\cite[(4.1)]{miller2025} 的下降流约定对第一式的改写。临界方程为 $F_A+\tau_p(A)=0$。在 $\Slab$ 上令 $p=0$，并要求对每个 $s$ 均有 $A(s)|_{\{l\}\times\Surf}\in\Lb_l(H)$。分别以 $\Copen(H,0)$ 和 $\Cclosed(p)$ 表示由 $\Slab$ 和 $\Closed$ 上不可约临界类生成的有理向量空间。对于下文的正则数据，$d_{\rm op}$ 和 $d_{\rm cl}$ 按相容的行列式线定向，计数模去规范变换和平移后的刚性有限能量轨线。
+
+对于指数收敛于非退化临界极限 $a,b$ 且 $\Phi$ 衰减的光滑构型，令 $I_w=\indop\asdl_{\Xi,w}$。这是两端均取小正权时，带加权规范行的增广算子作用在衰减变分上所得的指标。对圆柱，我们使用下列两个指标
+\[
+  k=\iad=I_w-\Stab a-\Stab b,\qquad
+  \widetilde k=k+\Stab a=I_w-\Stab b .
+\]
+在 $k$ 中作两次扣除，是为了允许两端有相互独立的平行规范极限。在解处，这就是形变复形的指标，其中间上同调取正号。保留一个伴随标架增加三个维数，固定输入轨道上的点则减去 $d_a$ 个维数。由此得到模去平移前的输入纤维指标 $\widetilde k$。它具有可加性，因为在 $c$ 处拼接时，要在两个调整后指标之和上再加 $\Stab c$（定理~\ref{thm:free-ends}）。特别地，两端均不可约时，普通计数取 $k=\widetilde k=1$。
+
+在开侧乘积上，用一条从临界点的边界迹到零的路径给该临界点加帽。按照定理~\ref{thm:sw-index}，在一形式和函数上分别施加小偏移 $(\varepsilon,-\varepsilon)$，其中 $\varepsilon>0$，并使用通往零点的向上谱流 $\mu_a$ 及 Chern–Simons 泛函的相应提升 $\CSf_0(a)$。对开侧构型，取边界路径与输出帽依次拼接所得的路径作为输入帽。由推论~\ref{cor:open-path} 及路径公式~\cite[Theorem~6.11(i), (76)--(77)]{salamon2008} 得
+\[
+  I_w-\Stab b=\mu_a-\mu_b,\qquad
+  \mathfrak a_{\rm op}
+   =-\tfrac12\int_{\RR\times\Slab}\langle F_\Xi\wedge F_\Xi\rangle
+   =\CSf_0(a)-\CSf_0(b).
+\]
+在这里，衰减的时间分量只会给路径算子增加一个紧算子项，指标公式中输出端的一形式核则因非退化性而为零。在轨线上，由反自对偶性可知这一作用量等于 $\tfrac12\|F_\Xi\|_2^2$。
+
+对 $\Full$ 中条带的光滑提升，\eqref{eq:actual-columns} 中的标记点标架计算先固定输入，再记录输出端的全部三个旋转参数，即便在不动点处也是如此。因此，恢复两端轨道的实际切空间后就得到
+\[
+  \istr=I_w-3+d_a+d_b=k+3,\qquad
+  \jstr=I_w-\Stab b=\widetilde k .
+\]
+这是构型层面上的指标比较。解处的核与余核比较见定理~\ref{thm:linearization}。例如，在常值解 $\Triv$ 处有 $(I_w,k,\widetilde k)=(3,-3,0)$，稳定子为三维。
+
+将这些公式用于 $\gamma_a$ 的一个提升，取反向边界迹作为输出帽。输入端取零代表元，此处的帽可缩为一点。由推论~\ref{cor:charge-lift}，该提升的作用量为 $4\pi^2 e_a$。因此在这些提升下，$\mu_a=-r_a$ 且 $\CSf_0(a)=-4\pi^2 e_a$。特别地，\eqref{eq:common-height} 中的标签不变量为
+\[
+   \mu_a\equiv-r_a\pmod8,\qquad
+   \heightf_a=\mu_a-2\CSf_0(a)/\pi^2=8e_a-r_a .
+\]
+第一式给出瞬子侧的相对同调分次，第二式用于给比较矩阵排序。
+
+\subsection{主定理的证明}\label{sec:proof}
+
+我们将用到定理~\ref{thm:ordinary} 的条带复形、定理~\ref{thm:signed-open} 在乘积上给出的带符号对应、定理~\ref{thm:triangular} 的配边映射和命题~\ref{prop:closed-identification} 的闭侧同调群识别。填充势 $h$ 和进一步施加的定常扰动 $q$ 均依赖于给定的位移。省略微分的记号后，同调层面上的比较为
+\[
+  \IrrHF(\Closed;\QQ)
+  \ \cong\ H_*(\Cclosed(h+q))
+  \ \xrightarrow[\cong]{F_*}\ H_*(\Copen(H,0))
+  \ \cong\ H_*(\Cstrip(H,J')) .
+\]
+
+\begin{proof}[定理~\ref{thm:main} 的证明]
+我们从右向左依次建立这三个同构。固定带标记的分解及定理陈述中的所有数据。将 $\Slab$ 上的度量以乘积度量的形式延拓到每个接合处的另一侧，再与各柄体内部的度量插值。以下固定这一延拓。
+
+\smallskip\noindent
+\emph{条带微分。}
+由命题~\ref{prop:lift}，交集是紧的，正则性又保证其各连通分支彼此孤立，故标签集有限。按命题~\ref{prop:strip-signs} 选取带标架的行列式线定向规则。由定理~\ref{thm:ordinary}，定义~\ref{def:symplectic} 中的计数有限，次数为 $-1$。在连接自由标签且满足 $\jstr=2$ 的每个开类中，商空间的边界由在自由中间标签处衔接的刚性轨道对组成，符号为 $-\epsilon_1\epsilon_2$。因此，对边界求和便得到 $\partial^2=0$，此时尚未将系数扩张到 $\QQ$。由命题~\ref{prop:strip-signs}，改变标架定向规则只会改变各标签的符号。
+
+由定理~\ref{thm:strip-collar}，这些条带在两端指数收敛。它们在 $\Full$ 中的类与 $\Divi$ 的交数为零。因此，定理~\ref{thm:exclusion} 保证在 $\jstr=1,2$ 时用到的条带，包括折断处附近粘合所得的条带，都落在这样一个区域内，其中方程及其线性化与 $\Jcut$ 对应的方程及线性化相同。采用同一套标架定向规则，就能把 $J'$ 与 $\Jcut$ 的计数等同起来。定理~\ref{thm:ordinary} 还表明，若保持位移后的集合不变，改变严格半径所得的计数也相同。$\eta$ 的界针对选定的半径和边界数据而取。
+
+\smallskip\noindent
+\emph{乘积上的瞬子。}
+取连通的乘积区域 $\Slab$，在两侧施加边界条件 $\Lb(H)$，并在单个和乐元组上取零函数。命题~\ref{prop:traces} 给出由平坦联络组成的规范不变拉格朗日子流形、它们的 Banach 闭包，以及模去保基点规范变换所得的商 $(S^3)^{2g}$。该商紧且单连通，并满足 $\pi_2=0$。将平坦联络的区间分量置零，就能将其规范等价类与带标架交点的旋转轨道对应起来。在自由轨道处，约化后的横截性给出非退化性。由于非自由点集保持不变，落在两侧交集中的可约联络可延拓到两个柄体。它的和乐表示经过 $H_1(\Closed;\ZZ)=0$ 分解，故只能为 $\Triv$。由 $H^1(\Closed;\lieg)=0$，该点处两切空间的交为零，而零势的所有倍数构成的射线是常值的。
+
+对这一度量和给定的 $H$，定理~\ref{thm:linearization} 给出定义~\ref{def:open} 所要求的正则性。在 $\iad\le7$ 且至少有一端不可约时，对\emph{每个}阶数 $m\ge1$ 和指数 $1<p<\infty$，只要正权充分小，线性化就是满射。这里，$H$ 对连接不同标签的所有 $\Jcut$-全纯条带均正则这一点至关重要。从 $\Triv$ 到自由标签作比较时，用到的指标为 $\jstr=\iad+3$，可能超出除子论证适用的范围。
+
+这些边界迹满足~\cite[pp.~748, 753--754]{salamon2008} 中的\textup{(L1--3)}。为应用~\cite[Theorem~10.3]{salamon2008}，选取不可约类的代表元，用构型依次连接相邻代表元，并给相应的行列式线定向。将参照条带的反向提升与正向提升拼接，再沿规范变换的路径调整代表元，就能得到这样的构型。事实上，$\Slab$ 可收缩到 $\Surf$，又有 $\pi_1(\SU)=\pi_2(\SU)=0$，所以其规范群连通。按照定理~\ref{thm:sw-homology}，固定开侧的相容定向。
+
+定理~\ref{thm:families} 和~\ref{thm:linearization} 将刚性轨线与刚性条带轨道一一对应。两侧均采用正向平移后，定理~\ref{thm:signed-open} 给出与 $\Cstrip(H,\Jcut)$ 之间的有理系数分次链同构。特别地，$\Copen(H,0)$ 上的计数有限，且 $d_{\rm op}^2=0$。
+
+下面说明一个周期上可能出现的符号如何影响这一推论。若存在自由标签，选定其中一个 $a_0$，并用 $0\le m_a\le7$ 表示 $r_a-r_{a_0}$ 模八的剩余类。构型上的定向之比在拼接下具有乘法性。由引理~\ref{lem:period-sign}，当指标为一时，这个比值为
+\[
+       s_a^{-1}s_b\,\chi^{(m_a+1-m_b)/8},
+       \qquad s_a,\chi\in\{1,-1\}.
+\]
+调整各标签的符号后，只有从 $m=7$ 到 $m=0$ 的矩阵块可能相差一个因子 $\chi$。选取该块的核在有理数域上的一个补空间，在补空间上乘以 $\chi$，在核及所有其他次数上保持恒等。由 $\partial^2=0$，前一个映射的像包含在此核中，故这样得到的变换交织两种计数。
+
+\smallskip\noindent
+\emph{实现给定边界迹的填充。}
+对已经固定的位移，分别对 $H_0,H_1$ 应用定理~\ref{thm:filling}。该定理使用支集位于柄体内部的分离型和乐项的有限和 $h_{H_l}$，实现时间一映射的像，其中包括约化像上方的每个标架。引理~\ref{lem:image-steps} 中的有限细分允许原位移任意大。固定这些势及其取样环面，将各势零延拓到 $\Closed$ 上，得到 $h=h_{H_0}+h_{H_1}$。构造这两个和时，可以选用不同的初始圆盘。开侧圆柱上只使用零函数。
+
+由命题~\ref{prop:diagonal}，限制到 $\Slab$ 给出了 $h$ 的临界类与开侧临界类之间的对应。该对应还识别了稳定子以及模去规范变换后的无穷小临界空间。因此，模去规范变换后，$h$ 的临界集有限且非退化，唯一的可约类为 $\Triv$。取构造~\ref{constr:cobordism} 中的 $\Cob$。借助该构造中的领圈，开侧输出端恢复了长度为一的完整区间，度量为 $dt^2+g_\Surf$。两侧的边界条件恰为 $\Lb(H)$。
+
+两个辅助端的极限均可取任意临界填充。其保基点和乐共贡献 $6g$ 个参数。每个端的规范参数都包括全部三个无穷小标架旋转，即使其中有些旋转固定极限元组，也要计入。因此，由~\eqref{eq:frame-spaces} 和定理~\ref{thm:free-ends}，调整后的比较指标为
+\[
+            \iad=I_w-\Stab a-\Stab b+6g-6 .
+\]
+这里 $I_w$ 是 $\Cob$ 上的衰减指标。这六个辅助方向只进入填充问题。条带空间取商时只模去同一个旋转群的作用。
+
+\smallskip\noindent
+\emph{闭侧输入端的扰动。}
+固定 $0<c<1$、光滑截断函数 $0\le\beta\le1$ 和闭侧输入端上的一个非空有界开时间区间。截断函数在闭侧输入端的充分远处等于一，在到达核心区域之前已降为零。在核心区域与定义~\ref{def:comparison} 中附加项的支集之间，留出一段开乘积区域。先取 $N=8$，依定理~\ref{thm:stationary} 选取 $q$。于是对 $0\le t\le1$，$h+tq$ 与 $h$ 具有相同的临界点及其附近相同的芽，且对应于 $h+q$ 的每条有限能量闭侧轨线都在两端指数收敛。对于任意一对端点，包括两端均平凡的情形，直到 $\iad=8$ 为止，其线性化都是满射。为确定这一选择所需的能量范围，应用定理~\ref{thm:action-index}。对于定常方程的闭侧解，作用量等于能量，故当 $\iad\le8$ 时有
+\[
+       2E/\pi^2=\iad+\Stab a-\heightf_a+\heightf_b
+            \le 11+\operatorname{osc}\heightf .
+\]
+各标签的高度已由开侧问题确定。
+因此，定理~\ref{thm:finite-cylinder} 中只需选取一个能量截断值，就可涵盖所需的全部指标和端点。
+
+此后固定 $q$。选取它时已要求 $\|q\|_\infty\int|\beta'|<4\pi^2$，并要求在 $p_s=0$ 时满足严格估计~\eqref{eq:strict-action}。现在用定理~\ref{thm:window} 得到支集位于所选时间区间内的 $p_s$。这两个附加项均避开所有 $h$-临界点的和乐图像及其共轭。所得各势为
+\[
+\begin{array}{ll}
+ \text{闭侧圆柱} & h+q\\
+ \text{闭侧输入端，配边为 }\Cob & h+\beta(s)q+p_s\\
+ \text{辅助端，所在侧为 }l & h_{H_l}\text{ 作零延拓}\\
+ \text{开侧输出端与开侧圆柱} & 0\text{，边界迹取 }\Lb(H).
+\end{array}
+\]
+当至少有一个主端不可约时，直至指标零，比较问题均正则；当两个主端都不可约时，指标为一的比较问题也正则。在 $\Cob$ 上，令 $\mathfrak a$ 为只用填充项计算的作用量，令 $E$ 为加入全部扰动二形式后曲率的 $L^2$ 范数平方的一半。对任意主端标签和任意正能量解，定理~\ref{thm:action-index} 和~\ref{thm:window} 给出
+\[
+  |E-\mathfrak a|
+   =\left|\int\bigl(\partial_s(\beta q+p_s)\bigr)(A(s))\,ds\right|
+   <cE ,
+\]
+其中导数只作用于显含时间的部分。若 $E=0$，则输入端的混合曲率为零，所以在时间规范下，该端的联络不随时间变化。
+在附加项已消失的带状区域上，它是 $h$ 的临界点。由于附加项避开了和乐图像，它们在整个输入端上均为零。因此，两种情形下都有 $\mathfrak a\ge(1-c)E$。
+
+\smallskip\noindent
+\emph{带符号的映射。}
+按命题~\ref{prop:transport} 将选定的开侧定向传递到比较问题和闭侧圆柱上，并给匹配对角线取正定向。计数不可约类之间指标为零的比较解，得到 $F$。由定理~\ref{thm:comparison-collar}，这些计数有限，且指标为一时两类端的乘积符号相反。先有闭侧轨线、后有比较解的端对 $Fd_{\rm cl}$ 作出贡献；先有比较解、后有开侧轨线的端对 $-d_{\rm op}F$ 作出贡献。因此 $Fd_{\rm cl}=d_{\rm op}F$。
+
+通过限制来识别生成元后，在上述定向下，定理~\ref{thm:triangular} 给出 $F=1+N_F$。事实上，当指标为零且主端标签自由时，定理~\ref{thm:action-index} 的实指标公式给出
+\[
+   \heightf_b-\heightf_a=2\mathfrak a/\pi^2
+                   \ge 2(1-c)E/\pi^2 .
+\]
+高度相等迫使能量为零。根据命题~\ref{prop:diagonal}，这时只剩匹配对角线。由于扰动避开和乐图像，其线性化保持不变。因此，即使同一高度有多个标签，$(N_F)_{ba}\ne0$ 仍蕴含 $\heightf_b>\heightf_a$。标签集有限，故 $N_F$ 幂零，而以 $-N_F$ 为公比的有限几何级数给出 $F$ 的逆。特别地，
+\[
+            d_{\rm cl}^2=F^{-1}d_{\rm op}^2F=0 .
+\]
+定理~\ref{thm:action-index} 中的同余式 $\iad+\Stab a\equiv\mu_a-\mu_b\pmod8$ 对两个圆柱和 $\Cob$ 都适用。在主端自由时，由此可知 $F$ 的次数为零，两个微分的次数均为 $-1$。
+
+\smallskip\noindent
+\emph{普通同调群。}
+输入尾部的定常势正是取 $\beta$ 和 $N=8$ 时选定的 $h+q$。因此，命题~\ref{prop:closed-identification} 在保持相对分次的意义下将 $H_*(\Cclosed(h+q))$ 与 $\IrrHF(\Closed;\QQ)$ 等同起来。在闭侧圆柱上，\cite[Definition~3.10]{daemi2026} 中的指标 $i(z),\widetilde i(z)$ 分别为 $k=\iad$ 和 $\widetilde k=k+\Stab a$。对任意端点，正则性所要求的界均施加在 $k$ 上。\cite[\S7.1]{daemi2026} 中的普通计数是在不可约类之间、满足 $\widetilde k=1$ 时，固定一个输入标架，在它上方的纤维内模去平移后进行的。平移的正方向按设定~\ref{setup:standing} 选取。定向匹配时，该计数与无标架计数相同。若闭侧定向系统有别于传递所得的定向系统，则在取同调之前，应用定理~\ref{thm:triangular} 的最后一项结论作保持分次的换基。上文的三角公式使用传递所得的基。
+
+由此得到全部三个同构。若无自由标签，由临界点之间的对应以及 $q$ 对这一对应的保持性，三个链空间都为零。闭侧同调群的识别仍然有效，因而此时无需选取参照自由标签。取 $S^3$ 和 $H=0$ 就会出现这种情形。由 van Kampen 定理只剩 $\Triv$，由 $H^1(S^3;\lieg)=0$ 可知该交点横截。此时对不同标签所要求的条件自动满足。
+
+对每组允许的数据分别应用上述比较，就把各条带同调都识别为 $\Closed$ 上同一个带相对分次的普通同调群。这证明了分次同构类不依赖于各项选择，其中也包括带标记分解的改变。
+
+\smallskip\noindent
+\emph{存在性。}
+选取 $\Closed$ 的一个 Heegaard 分解，其存在性见~\cite[Proposition~1.1]{birman2008}。选取与分解曲面交于圆盘的球，在这些球处与 $S^3$ 的亏格一分解作连通和，就可将亏格增加一而不改变三维流形~\cite[\S1.2]{birman2008}。因此一开始就可以取亏格至少为二的分解。选取标记并给分解排序，使乘积具有指定的定向。在曲面上选取复结构和相容度量，并任取 $0<\theta<1/2$。定理~\ref{thm:cut} 和~\ref{thm:regular} 给出切割空间和任意接近零的正则位移。允许的相对结构变化则由定理~\ref{thm:exclusion} 给出。
+\end{proof}

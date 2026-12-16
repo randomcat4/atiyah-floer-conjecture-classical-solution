@@ -1,0 +1,1015 @@
+\section{Continuation of the strip count}\label{sec:07-motion}
+
+We construct continuation maps between the complexes of
+Theorem~\ref{thm:ordinary} by varying the displacement in the
+longitudinal coordinate $s$ of $\Band$. The strict radius and
+$\Jcut$ stay fixed. Only the two limiting pairs are required
+to meet cleanly.
+
+\begin{definition}\label{def:motion-data}
+Choose an invariant open set $V$ relatively compact in the free
+part of $\Full$, containing the supports of the chosen invariant
+Hamiltonian lifts and the free orbits at both ends.
+A \emph{motion} consists of smooth invariant Hamiltonians
+$\mathcal H_l(s,\tau,\cdot)$ for $\Kform$, $l=0,1$, $0\le\tau\le1$,
+converging exponentially with all derivatives to the prescribed lifts
+of regular displacements as $s\to\pm\infty$. We require vanishing to
+all orders off $V$. This is the support condition for interpolations,
+whose closed supports may meet $\partial V$. Let $\Phi_l(s)$ be
+the time-one map in $\tau$. We use the problem
+\[
+ u_s+\Jcut(u)u_t=0,\qquad u(s,l)\in L_l^s=\Phi_l(s)L_l(0),
+\]
+where $L_l(0)$ denotes the original handlebody locus.
+The indices $\istr,\jstr$ are those of Definition~\ref{def:regular}
+with these tangent traces.
+
+A motion is \emph{regular} if the linearization with both ends
+moving is onto at every exponential solution in $\Full$ with some
+trace value in $V$. For a smooth interval of motions with fixed
+end lifts require uniform exponential rates for all mixed derivatives.
+Regularity then uses the parameter in the interior linearization
+and the two individual problems at the endpoints.
+\emph{Compatible} orientations use the boundary frames transported
+by $\Phi_l(s)$ and one framed rule for all end models.
+\end{definition}
+
+\begin{theorem}\label{thm:motion}
+Fix the marked splitting and geometric data of
+Set-up~\ref{setup:standing}, a strict radius $0<\theta<1/2$ and
+$\Jcut$ of Theorem~\ref{thm:cut}.
+For any finite list of regular displacements choose invariant lifts
+on the cut with supports and free labels in a common invariant
+open set $V$ relatively compact in the free part of $\Full$.
+Use the same lift at each occurrence of an entry. There are regular
+invariant interpolating Hamiltonians supported in $V$ and
+exponentially asymptotic with all derivatives to the prescribed
+lifts. For the moving images of the two Lagrangians, signed
+$\Jcut$-strip counts with $\jstr=0$, fixed input
+point and no translation quotient give degree-zero chain maps over
+$\QQ$. With compatible framed orientations their chain homotopy
+classes are independent of the regular motions for the fixed lifts
+and open set, compose under concatenation and give the identity
+for equal entries.
+In particular the complexes are chain homotopy equivalent with
+their relative $\ZZ/8$ gradings.
+\end{theorem}
+
+We first compute the correction to area and prove regularity.
+Compactness will use the resulting integer for the entire chain
+of limits. The two gluing problems have different centers. A
+stationary level can move out along either end of one motion,
+whereas in a composition the two motions have prescribed positions.
+
+\subsection{The moving boundary term}
+
+By Proposition~\ref{prop:lift} and finiteness, a common $V$ exists
+with closure in any prescribed free neighborhood of the supports
+and free orbits in $\Full$. Each invariant flow preserves $\Rep$.
+Indeed for a flat variation $\alpha$ and $\xi$ constant on the
+collar in Definition~\ref{def:cut} we have
+\[
+ \Omega(d_A\xi,\alpha)=
+       \int_{\partial\{\rho\ge1\}}\langle\xi,\alpha\rangle .
+\]
+Invariance makes this zero for $\alpha$ the velocity, so the collar
+coefficient is constant along the flow. The flow fixes the complement
+of $V$, including a neighborhood of $\Triv$, and carries $V$ onto
+itself. It descends on $\Rep^*$ to Hamiltonian motion for the reduced
+form scaled by $1/(4\pi^2)$. Thus the frozen loci are full inverse
+images on the free part, Lagrangian at every strict radius as in
+Proposition~\ref{prop:lift}.
+
+Write $\varphi_l^{\tau,\tau'}$ for the flow from $\tau'$ to $\tau$
+at fixed $s$. Differentiation in $s$ gives
+\[
+ \partial_s\Phi_l=X_{F_l}\circ\Phi_l,\qquad
+ F_l(s,q)=\int_0^1(\partial_s\mathcal H_l)
+                  (s,\tau,\varphi_l^{\tau,1}q)\,d\tau .
+\]
+Indeed the infinitesimal change at time $\tau$ is pushed to time
+one, which composes its Hamiltonian with the inverse flow. Each
+$F_l$ is invariant and zero off $V$. For a strip $u$ set
+\[
+ E(u)=\int_{\Band}u^*\Kform,\qquad
+ Q(u)=\int_\RR\big(F_0(s,u(s,0))-F_1(s,u(s,1))\big)\,ds .
+\]
+The integrals defining $Q$ converge absolutely by the exponential
+estimates. We call $E$ the area, signed on smooth configurations.
+
+\begin{lemma}\label{lem:abc-periods}
+For a smooth exponential strip in $\Target$ from $a$ to $b$ use
+the references of Proposition~\ref{prop:classes} for the respective
+end displacements. With $d=\Divi\cdot u$ there is an $n\in\ZZ$ such
+that
+\begin{equation}\label{eq:motion-periods}
+ \jstr(u)=r_b-r_a+8n+4d,\qquad E(u)+Q(u)=e_b-e_a+n+\theta d .
+\end{equation}
+For a holomorphic strip, division of the frame at all contacts
+preserves the labels and $Q$, lowers $E$ by $\theta d$ and lowers
+$\jstr$ by $4d$.
+\end{lemma}
+
+\begin{proof}
+We give the end calculation to specify how the winding in
+Lemma~\ref{lem:regular-index} is used for moving faces.
+Diagonalizing the product of the two end-plane conjugations
+in a basis real on the bottom gives paths $e^{it(\alpha_q+\pi k_q)}$
+between oriented bases, $0\le\alpha_q<\pi$, with $k_q\in\ZZ$ adjusted
+for orientation. Transport along orbits, making one choice at $\Triv$.
+Write $K_a=\sum_q k_q$ at $a$, $m_a=\dim\Orbit a$.
+The determinant winding $w_{\partial}(u)$ of these paths and positive
+real face frames around the rectangle in an extending trivialization gives
+\[
+ \jstr=2w_{\partial}(u)+K_a-K_b+m_b-m_a .
+\]
+Indeed project the limiting bases to the actual totally real planes
+on each tail, orthonormalize and extend the small corrections in
+disjoint face collars. Subtract $2w_\partial(u)$ from one outgoing
+integer, since the outgoing edge runs upwards. The new frame
+extends by contraction of successive unitary columns down to the
+determinant. In these frames the conjugated operator differs from
+a diagonal interpolation by zeroth order terms decaying on the
+tails, compact from $H^1$ to $L^2$. On the real modes
+$e^{-\mathrm i\pi m t}$ its end models are
+\[
+ \partial_s+\pi m-\alpha_q-\pi k_q\pm\delta
+\]
+with the plus sign at the input, using the corrected integers.
+For $\delta$ below the decay rates and nonzero frequency gap,
+each decaying half-line mode leaves one free value, for negative
+coefficient on the left or positive on the right. There is one
+matching equation per mode. The inverse bound on large modes is
+$O(1/|m|)$ in $L^2$ by exponential convolution. The negative
+coefficient test is $m\le k_q$ at each end, strict at a zero
+angle on the left. Taking the difference of these counts gives
+$2w_\partial+K_a-K_b-m_a$.
+Adding $m_a+m_b$ end variables and then subtracting $m_a$ proves
+the formula. In particular the end terms telescope under joining.
+
+Prepend $\gamma_a$ and append the reverse of $\gamma_b$, extending
+the motions constantly on the references and inserting paths in
+the orbits independent of $t$ to align the points. Compactification
+by inverse end distance gives smooth joins flat at the ends. Pull
+each edge loop back by $\Phi_l^{-1}$, contract it to $\Triv$ in
+the simply connected original locus and push the contraction
+forward. The left-invariant frames on the original loci transport
+over these caps. Any adjustment to positive orthonormal frames
+on the edges preserves their determinant phase. The end intervals
+cancel in the winding, so the closed surface
+has twice its tangent Chern number equal to $r_a+\jstr-r_b$.
+Its divisor intersection is $d$.
+
+On each cap $f(s,y)$ with $\Triv$ at $y=0$ and the trace at $y=1$,
+both $f_s-X_{F_l}$ and $f_y$ are tangent to the frozen Lagrangian.
+Hence $\Kform(f_s,f_y)=\partial_y F_l(s,f)$. At $y=1$ the orientation
+$ds\wedge dy$ induces decreasing $s$, so this cap attaches at the
+bottom and its negative at the top. Since $F_l(s,\Triv)=0$, the
+closed area is $e_a+E-e_b+Q$. Proposition~\ref{prop:periods} gives
+$c=4n+2d$ and area $n+\theta d$, proving \eqref{eq:motion-periods}.
+
+The moving faces are rotation-invariant and lie in $\Rep$. Apply
+the moving-boundary division of Lemma~\ref{lem:contact}. Its changes
+on the faces are pointwise right rotations, preserving the integrands
+of $Q$. The relative surface charge stays fixed and $E$ drops by
+$\theta$ at each step. Thus $n$ stays fixed in
+\eqref{eq:motion-periods}, which gives the index change.
+\end{proof}
+
+\subsection{Transversality for motions}
+
+\begin{lemma}\label{lem:abc-motion-reg}
+Any motion between prescribed lifts admits a perturbation to a
+regular motion. For an interval one can achieve interior regularity
+with both endpoint motions prescribed. In either case the perturbations
+may be arbitrarily small in any finite list of smooth seminorms
+with exponential weights.
+\end{lemma}
+
+\begin{proof}
+Initial motions exist by cutoff interpolation in $s$ for a pair
+of lifts, and intervals by affine interpolation in $\lambda\in[0,1]$
+between two motions. To the given motion or interval add smooth
+invariant perturbations flat off $V$ and at parameter endpoints,
+bounded with all derivatives in every weight $e^{m|s|}$,
+$m\in\mathbb N$.
+
+\smallskip\noindent\emph{Detecting the cokernel.}
+Suppose $u(s,l)$ lies in $V$ on a short interval. For
+$g_\theta=\Kform(\cdot,\Jcut\cdot)$ prescribe a smooth field
+$v(s)\in T_{u(s,l)}L_l^s$ perpendicular to the orbits and
+compactly supported in this interval. A cutoff linear function
+on a free slice varying with $s$ extends invariantly to $h_s$
+in $V$ with differential $-g_\theta(v,\cdot)$ at the trace.
+This covector kills the orbit directions. Vary $\mathcal H_l$
+by $h_s\circ\varphi_l^{1,\tau}$ times a time bump of integral
+one and, for a family, an interior parameter cutoff equal to one
+locally. The flow variation formula gives the required normal
+variation $X_{h_s}=\Jcut v$ at the trace. Dependence on $s$
+allows the prescription separately at different visits.
+
+For the three remaining directions let $W$ be an infinitesimal
+rotation along $u$. On the bottom face use a real test function
+$\chi$ supported in the interval and the multiplier
+\[
+ H_\chi(z)=\frac1\pi\int_0^\infty
+          \frac{\chi(\log r/\pi)}{r-e^{\pi z}}\,dr .
+\]
+The Poisson formula gives imaginary traces $\chi,0$. For smooth
+boundary values integrate derivatives onto the compactly supported
+numerator and subtract its value at the singularity on a symmetric
+interval in the principal value integral. Expansion at zero and
+infinity gives real limits with
+errors $O(e^{-\pi|s|})$ in all orders. For the top face replace $z$
+by $\mathrm i-z$ and $\chi(a)$ by $\chi(-a)$. Holomorphicity of
+the rotation action makes $H_\chi W$ a homogeneous solution with
+normal class $\chi\Jcut W$ on the chosen face and zero on the other.
+The independent real end limits are allowed in the domain.
+
+Consequently the enlarged range contains the linearized image of
+every unconstrained smooth test supported in a small half disk on
+this arc. Decompose its normal trace into the part $\Jcut v$ above
+and three rotation components, then subtract the corresponding
+homogeneous fields to obtain a section with the varied traces.
+In local holomorphic coordinates the equation on variations is
+$\partial_s+\mathrm i\partial_t$. A dual annihilator in the
+$L^2_\delta$ pairing, with density absorbed and extended by zero
+across this face, is distributionally antiholomorphic. Mollification
+and the mean value property give interior regularity, and uniqueness
+from the zero half disk gives vanishing throughout the strip.
+The original range is closed of finite codimension by the end
+calculation, so finitely many variations suffice.
+
+\smallskip\noindent\emph{Simultaneous regularity.}
+Use $H^4_\delta\to H^3_\delta$ charts with cutoff end rotations,
+taking $\delta$ also below $\pi$ and the decay rates. The order-one kernel and
+cokernel calculation applies in these orders. In frames real at
+the faces apply the reflected estimate
+$\|\nabla v\|_2=\|(\partial_s+\mathrm i\partial_t)v\|_2$ to localized
+longitudinal differences and recover transverse derivatives by the
+equation, as in Lemma~\ref{lem:regular-index}. The new columns have
+smooth decaying images. Thus the higher range is the lower range
+intersected with the higher target, and density identifies cokernels.
+Inclusion from a larger small weight injects kernels and surjects on
+cokernels. Equality of indices identifies both.
+
+Use exponential charts for metrics making the faces totally geodesic
+by tubular reflection. Extend relative changes of the time-one maps
+in disjoint face collars by cutting off their short logarithmic
+displacements in an invariant metric. This identifies nearby
+boundary conditions. Multiplication on unit boxes, using
+$H^2\subset C^0$ and putting the weight on a decaying factor after
+subtracting limits, gives smooth dependence on the map and on
+finite-dimensional parameters with derivatives continuous in the
+data. Include the interval coordinate as an unknown in the interior.
+
+Solve the range equation on a complement of the kernel.
+The residual map on kernel coordinates to the cokernel remains
+submersive in the selected perturbations on a smaller neighborhood,
+by the inverse on the complement. On a smaller closed kernel ball
+surjectivity at all zeros for fixed data is open by compactness.
+It is dense by finite-dimensional Sard applied to the projection
+of the zero manifold onto the selected perturbations through any
+nearby data, as in the proof of Theorem~\ref{thm:regular}. Indeed
+regularity of the projection is equivalent to surjectivity in the
+unknowns by the submersion just obtained.
+
+The perturbation space is complete in its weighted jet seminorms.
+It is second countable by recording the weighted jets in countably
+many spaces of continuous functions vanishing at infinity, using
+the next weight for vanishing. Weighted map charts with end variables
+are separable, and one can record all maps by an ambient embedding
+with cutoff limits subtracted. For each rational small weight take
+a countable subcover of the zeros under consideration by the
+smaller chart interiors. The exceptional sets just obtained are
+nowhere dense in the data space,
+since they are relatively closed with empty interior on the chart
+neighborhoods. The Baire theorem and independence of the small
+weight prove the lemma.
+\end{proof}
+
+\subsection{Compactness with moving traces}
+
+Fix free exterior labels and an input point. Count one parameter
+($p=1$) for an interval of motions and put $p=0$ for a single
+motion. We use regular data in the sense of
+Definition~\ref{def:motion-data}. For the identity we also allow one
+endpoint of an interval to be the stationary motion at a regular
+displacement, imposing interior regularity as before. We regard the
+motion as centered at zero, including when its limit is stationary.
+
+For composition we use a sequence of motions with two prescribed
+centers $-T,T$, $T\to\infty$, converging smoothly on recentered
+compact sets to two regular motions. Their common end has the same
+lift on both sides. On each intervening or exterior interval the
+Hamiltonians differ from the corresponding stationary lifts by
+$O(e^{-\rho d_*})$ in every fixed order, where $\rho>0$ and $d_*$
+is distance to the nearer prescribed center. These bounds apply
+also with one center, uniformly over an interval of motions with
+all mixed derivatives. Differentiating the flow equations gives
+the same estimates for the relative time-one maps with respect
+to the identity and for $F_l$ with respect to zero.
+
+\begin{lemma}\label{lem:abc-compact}
+For one prescribed center the spaces in $\Full$ of dimension
+$\jstr+p=0,1$ are regular with input fixed. The zero-dimensional
+spaces are finite. In dimension one every sequence has a
+subsequence converging either to an unbroken strip, possibly at a
+parameter endpoint, or to an ordered pair consisting of a stationary
+strip of index $\jstr=1$ and a moving strip of index $\jstr=-p$.
+In the latter case an interval parameter limits to the interior.
+For two separating centers and $\jstr=0$ the only limits are pairs
+of rigid strips for the two prescribed motions. All joints are free
+and the limiting points match. The convergence is smooth on compact
+windows with exponential estimates between them and on the tails.
+\end{lemma}
+
+\begin{proof}
+\emph{Index bounds.}
+For a moving strip in $\Full$ use $p_v=1$ at an interior interval
+parameter and $p_v=0$ for an individual regular motion. A trace
+point in $V$ makes the three infinitesimal rotations independent.
+Regularity gives $\istr+p_v\ge3$. Thus $\jstr+p_v\ge0$, and
+$\jstr+p_v\ge3$ from $\Triv$. If both traces miss $V$, both
+labels are $\Triv$ and $Q=0$, giving $\jstr=8E\ge0$. Fixing a
+free input preserves surjectivity by subtraction of rotations and
+leaves dimension $\jstr+p_v$.
+
+For a stationary strip with equal labels,
+$\jstr=8E\in8\ZZ$ by Proposition~\ref{prop:classes}. At distinct
+labels Definition~\ref{def:regular} gives surjectivity and translation
+is independent of rotations since it vanishes at the free end.
+Thus $\jstr\ge1$, and $\jstr\ge4$ from $\Triv$. These stationary
+bounds apply also at the designated identity endpoint. At that
+endpoint $\jstr=0$ between free labels allows only constants, whose
+fixed-input operators are invertible. Indeed no nonzero homogeneous
+mode decays on the left and remains bounded on the right, and the
+index is zero. Thus at either endpoint of an interval, where the
+fixed-parameter operator is onto in the required range, the parameter
+is a boundary coordinate. This proves the regularity assertion.
+Also, for any of these regular or stationary problems a single
+exponential strip in $\Target$ with $\jstr+p_v\le1$ misses $\Divi$.
+Otherwise the divided strip would violate the bounds just proved
+by Lemma~\ref{lem:abc-periods}, taking $p_v=0$ for a stationary
+problem.
+
+\smallskip\noindent\emph{Uniform area and local estimates.}
+Fix the index $\jstr_*$ of the original strips in $\Full$. From
+\eqref{eq:motion-periods},
+\[
+ E\le e_b-e_a+\frac{\jstr_*-r_b+r_a}{8}
+       +\sum_{l=0}^1\int_\RR\int_0^1
+            \|\partial_s\mathcal H_l(s,\tau,\cdot)\|_\infty\,d\tau\,ds .
+\]
+The last term is bounded uniformly. The part outside radius-$R$
+windows about the prescribed centers is $O(e^{-\rho R})$, since
+at most four half intervals contribute at a given distance from
+the nearest center.
+
+For the local argument use the form $\tau$ of
+Lemma~\ref{lem:surface-charge}, which vanishes
+near $\Rep$. Write $E(r)$ for the area of a disk or a face half
+disk of radius $r$ and $\ell$ for the image length of its circular
+arc. For $E(r)+r$ sufficiently small,
+\begin{equation}\label{eq:abc-power}
+ E(r)+r\le C(\ell^2+r)\le Cr\big(E'(r)+1\big) .
+\end{equation}
+The second bound is Cauchy--Schwarz and conformality. For the first
+suppose $\ell$ is small. In a half disk pull the ends of the arc
+back by their respective time-one maps, join by a short path on
+$L_l(0)$ and push forward along the diameter. Uniform bounds on
+the maps, their inverses and the embedded original locus give length
+$O(\ell+r)$. Cone the resulting loop in one chart at cost
+$O((\ell+r)^2)$ for both forms. Homotope the two pulled-back traces
+relative to their endpoints by simple connectivity and push forward
+again. On this homotopy $f(s,y)$ the $\tau$-integral vanishes and
+$\Kform(f_s,f_y)=\partial_y F_l(s,f)$. Integration first in $y$
+bounds the absolute value of the signed area by $4r\sup|F_l|$,
+independently of the original trace length.
+
+The integral of $\tau$ on the given map is bounded by $CE(r)$.
+Thus on the closed cycle both integrals have absolute value less
+than one. First its integer divisor intersection vanishes, then
+its area is integral by Proposition~\ref{prop:periods}, hence zero.
+This gives the first bound. For full circles the cone alone suffices,
+and long arcs are covered by increasing the constant. Integration
+of \eqref{eq:abc-power} gives
+\[
+ E(r)+r\le (r/R)^{1/C}\big(E(R)+R\big),\qquad 0<r\le R ,
+\]
+when the large disk satisfies the smallness assumption. Near a
+face use half disks down to the height above the face, then full
+disks inside. This yields power decay on all smaller disks, with
+uniform constants on a fixed smaller patch.
+
+As in Lemma~\ref{lem:concentration}, compare averages in successive
+dyadic squares. Their differences are bounded by a constant times
+the square root of the local area by integration along coordinate
+lines. Summation, also comparing adjacent squares of comparable
+size, gives uniform H\"older control. On any translate take weak
+limits of the area measures. Exclude the finitely many atoms of
+mass at least a fixed threshold strictly below the small-area
+bound. About each remaining point there is a disk satisfying the
+smallness condition uniformly along a subsequence. Thus there
+is local uniform convergence away from the excluded points,
+with holomorphic limit in the interior.
+
+\smallskip\noindent\emph{Smooth convergence and removal.}
+The graph $(z,u(z))$ is holomorphic. Its boundary lies in the
+totally real submanifold parametrized by
+$(s+\mathrm i l,\Phi_l(s)q)$ for $q\in L_l(0)$. A complex tangency
+would project to zero on the first coordinate and hence give a
+complex tangency to the frozen face. In holomorphic coordinates
+extend a local real parametrization $b$ of this submanifold by
+\[
+ \widetilde b(x+\mathrm i y)=\sum_{|\alpha|\le N}
+               \frac{(\mathrm i y)^\alpha}{\alpha!}\,
+                          \partial^\alpha b(x).
+\]
+It is locally invertible by total reality. Its antiholomorphic
+differential and that of its inverse vanish to order $N$ along
+the corresponding real loci. The constants on small patches are
+uniform by the smooth bounds on the moving data and their inverses.
+If $\beta>0$ is a common H\"older exponent, compose the graph with
+the inverse. Its trace is real. At boundary distance $a$ its
+$\bar\partial$ has derivatives of order $k$ bounded by
+$C_k a^{(N+1)\beta-1-k}$. Indeed the distance to the real locus
+is $O(a^\beta)$ and the interior Cauchy estimates on the original
+graph bound its positive derivatives of order $j$ by
+$O(a^{\beta-j})$. These bounds give the assertion by the chain
+rule, taking $N>k$. Reflect by conjugation. The real trace
+cancels the boundary term, and choosing $N$ large makes the
+reflected source bounded in every prescribed finite Sobolev order.
+The local Fourier estimate for $\bar\partial$ with cutoffs gives
+the next order for the map. This gives smooth convergence up to
+the faces off the exceptional set. The interior estimates follow
+directly in holomorphic coordinates.
+
+The finite-area limit extends across the exceptional points.
+Indeed choose inner circles or semicircles tending to the puncture
+with image lengths tending to zero, possible by integration of
+$\ell^2$ against $dr/r$. Fill the inner gap by the short moving
+path and cone just used, or by the cone in the interior. The
+filled trace can now be homotoped along the entire outer diameter.
+The extra integrals tend to zero, giving \eqref{eq:abc-power} for
+the punctured limit. The dyadic estimate applies through the
+point, since the bounded components in an ambient embedding
+have finite Dirichlet integral and extend weakly by logarithmic
+cutoffs. Apply the graph argument to this H\"older extension
+to obtain smoothness there as well.
+
+\smallskip\noindent\emph{Gaps and matching.}
+Keep all prescribed centers, even at zero area. Add a maximal
+$3$-separated set of centers of unit-radius strip windows having
+area at least a small threshold, away from the prescribed centers.
+Disjointness of these windows bounds their number by the total
+area divided by the threshold. After passage to a subsequence,
+group centers at bounded mutual distance, retaining one center per
+group and giving priority to prescribed ones. The groups separate
+to infinity. Extract on all of them. Each additional group yields
+a nonconstant stationary limit or positive atomic mass by the
+lower bound on area in a bounded window.
+
+Choose the threshold for uniform local higher derivative bounds
+first, then the smaller threshold for window selection. Outside
+large fixed windows the latter ensures small first derivatives.
+Indeed under the former bounds a derivative of size $a$ stays
+above $a/2$ on a relative disk of radius proportional to $a$,
+costing at least $c a^4$ in area. The small slices there lie near
+the clean intersection $C_*$ for the corresponding stationary
+pair, by compactness and closeness of the faces. Straighten this
+pair to bundle axes over $C_*$ by adding their intrinsic normal
+displacements in ambient exponential coordinates and completing
+by a complement. Cleanness makes the derivative invertible.
+Fiber contraction preserves each axis and gives a primitive
+$\alpha$ of $\Kform$ with zero pullback to both and norm bounded
+by a constant times distance to $C_*$.
+
+For any remaining interval let $x(s)$ be distance to its finite
+ends and write
+\[
+ e(s)=\int_0^1|u_s|^2\,dt,\qquad M(r)=\int_{x(s)\ge r} e(s)\,ds .
+\]
+Slice length bounds distance to both stationary axes up to
+$O(e^{-\rho x(s)})$, hence distance to $C_*$ is
+$O(\sqrt{e(s)}+e^{-\rho x(s)})$. Thus cut integrals of $\alpha$
+are bounded by $C(e(s)+e^{-2\rho x(s)})$. On a moving trace the
+velocity is the image of a bounded stationary tangent plus an
+$O(e^{-\rho x(s)})$ error under the relative face map. Its pairing
+with $\alpha$ is $O(e^{-\rho x(s)})$ by $C^1$ convergence to the
+stationary data. Stokes on the trimmed interval gives
+\[
+ M(r)\le -C M'(r)+C e^{-\rho r} .
+\]
+On infinite intervals use a sequence of far cuts with slice energy
+tending to zero. An integrating factor gives exponential decay of
+$M$, with a possibly smaller rate. The derivative cost above gives
+pointwise exponential decay of $du$. Interpolating between order
+zero and order $2k$ for $du$ gives decay in each order $k$ with
+a common smaller rate. These estimates hold also on the limiting
+tails by finite area.
+
+At a finite midpoint project one point of the slice onto $C_*$.
+The whole slice is exponentially close to it by the distance and
+length bounds. Integration of $du$ from there gives the same
+estimate with distance $x(s)$ to this single point on the gap.
+On an outer interval integrate from its limit. After extraction
+each gap point converges, and comparison at fixed distance from
+either center followed by increasing that distance gives the
+same limiting point on both tails. This also preserves the
+prescribed exterior points when fixed.
+
+\smallskip\noindent\emph{Loss for the entire chain.}
+Write $v$ for the limiting strips in $\Target$ and $w_v$ for
+their divisions in $\Full$. On fixed windows the integrands of
+$Q$ converge off finitely many exceptional times and are uniformly
+bounded. On extra stationary pieces they limit to zero. By the
+integral tail bound and rotation invariance,
+\[
+       Q(u_i)\longrightarrow\sum_v Q(v)=\sum_v Q(w_v).
+\]
+Only the labels need match after division. Since the end lifts and
+references agree at each joint, subtracting the summed open periods
+\eqref{eq:motion-periods} yields
+\begin{equation}\label{eq:abc-loss}
+ N=\frac{\jstr_*-\sum_v\jstr(w_v)}8
+    =\lim_i E(u_i)-\sum_v E(w_v)\in\ZZ .
+\end{equation}
+On disjoint windows the limiting measures dominate the respective
+strip areas. The smooth pullbacks have no atoms, so exhaustion
+and the contact formula give
+\[
+ N\ \ge\ \sum_q m_q+\theta\sum_v d(v)
+\]
+for the atomic masses $m_q$ of the translated limits.
+
+Apply the index bounds to the divided strips for the \emph{limiting}
+motions. Count $p_v=1$ only on the sole prescribed piece at an
+interior interval parameter. Count zero at either parameter
+endpoint, on every extra stationary level and on each of the two
+individually regular limits of a composition. This gives
+\[
+                      0\le 8N\le \jstr_*+\sum_v p_v .
+\]
+When the upper bound is less than eight, $N=0$. Every contact
+and atom disappears. The masses on all limiting windows sum to
+at most the limiting total area and each dominates the corresponding
+smooth area. Equality in \eqref{eq:abc-loss} now gives equality of
+measures and zero area lost outside enlarging windows. Thus
+convergence on compact windows is smooth, the original points
+match and all additional stationary levels are nonconstant.
+
+For free exterior labels and $\jstr_*+\sum p_v<3$ no chain can
+pass through $\Triv$, since it would have to leave it at cost
+at least three. With one prescribed center each extra stationary
+piece costs at least one, and reaching a parameter endpoint uses
+one of the available dimensions. This leaves exactly the cases
+in the statement. With two centers and $\jstr_*=0$ both prescribed
+pieces have index zero. Unbroken convergence is convergence in a
+smaller weighted chart by the uniform exponential estimates after
+subtracting the end limits. Inclusions identify the regular kernels
+at such weights and hence the local solution charts by the inverse
+function theorem. The zero-dimensional spaces are therefore compact
+and discrete, hence finite.
+\end{proof}
+
+Together with Theorem~\ref{thm:strip-collar} this gives finitely
+many possible pairs in both gluing problems. At a free joint the
+output of the first piece determines a unique rotation of the
+second piece after its input representative has been chosen.
+Fixing the outer input thus removes one common rotation.
+
+\subsection{Gluing at a free orbit}
+
+\begin{lemma}\label{lem:abc-glue}
+For a single prescribed center each broken pair of
+Lemma~\ref{lem:abc-compact} gives one end of the one-dimensional
+space. These ends exhaust its noncompact part. For two prescribed
+centers the index-zero solutions are in bijection with the rigid
+pairs for all sufficiently large separations in the sequence.
+\end{lemma}
+
+\begin{proof}
+\emph{Centers and norms.}
+Place the pieces at $c_1<c_2$. In the first problem the motion
+stays at zero and the stationary strip has center $c=-T$ or $T$.
+Choose a representative of its translation class. Choose a smooth
+integral test $P_0$ with compact interior support, of value zero
+there and derivative one on positive translation. Such a test
+exists by localizing where the translation field is nonzero and
+normalizing. Impose
+\[
+               P_c(u)=P_0\big(u(c+\cdot,\cdot)\big)=0 .
+\]
+In the second problem the given centers are $-T,T$ and there
+is no test. In both problems put
+\[
+ s_*=(c_1+c_2)/2,\qquad d_*(s)=\min_i |s-c_i|,\qquad
+ w_T=e^{\delta d_*}.
+\]
+Here the stationary center also enters the weight. Take $\rho$
+small enough for the motion bounds, the decay of the two pieces
+and the gap estimates of Lemma~\ref{lem:abc-compact}. Choose
+$0<4\delta<\rho$ also with $4\delta$ below every nonzero absolute
+end frequency. In $H^m(w_T)$ weight each derivative through order
+$m$ separately in $L^2$.
+
+\smallskip\noindent\emph{Pregluing with the actual traces.}
+Use the breaking parameter $\lambda_0$ if there is an interval.
+Let $B_l^T(s)$ be the actual time-one maps at that parameter and
+$B_l^i(s)$ those for piece $i$ in the coordinate $s-c_i$.
+Use the first piece up to $s_*+2$ and the second from $s_*-2$.
+On its part of the strip change piece $i$ along face $l$ by
+\[
+                   B_l^T(s)\big(B_l^i(s)\big)^{-1}.
+\]
+Extend these changes to disjoint face collars by cutting off the
+short logarithmic displacements in an invariant metric, using
+identity between the collars. They are equivariant diffeomorphisms
+for large $T$. Indeed on fixed recentered windows they tend smoothly
+to identity. Outside large windows the two sets of data approach
+the same stationary lifts, with the differences from identity
+bounded in each fixed order by $Ce^{-\rho d_*}$. In particular
+these estimates apply throughout the overlap.
+
+Write $x$ for the matching point. On the overlap let $C_T(s,t)$ be
+the analogous collar change from the stationary middle maps to the
+actual ones. Undo $C_T$ on the corrected pieces. Their traces now
+lie on the stationary axes used in Lemma~\ref{lem:abc-compact}.
+In these coordinates cut the first map to $x$ between $s_*-2$
+and $s_*-1$, and the second from $x$ between $s_*+1$ and $s_*+2$,
+using radial cutoffs centered at $x$. Set the map equal to $x$ in
+between and restore $C_T$. The resulting $u_*$ has the exact
+traces. On $|s-s_*|\le1$ it equals $C_T(s,t)x$.
+
+The winding adds by subdivision, since the small frame changes
+on the tails and seam contract to the common end data. With the
+input fixed the index is therefore the sum of the two indices $\jstr$.
+The equation error tends to zero on any fixed recentered windows,
+as does the test error. Off windows of radius $L$ its $H^3(w_T)$
+norm is at most
+\[
+ C\left(\int_{d_*>L} e^{-2(\rho-\delta)d_*}\,ds\right)^{1/2}
+       \le C' e^{-(\rho-\delta)L}.
+\]
+Here the uncut pieces have exponentially small derivatives and
+the cutoff bands are within two units of $s_*$. Thus the full
+residual tends to zero by first fixing large $L$ and then increasing
+the separation.
+
+\smallskip\noindent\emph{The common constant mode.}
+For the interval let $C_\lambda$ extend the actual relative face
+maps from parameter $\lambda_0$ to $\lambda$ by the same construction.
+Its positive parameter derivatives are $O(e^{-\rho |s|})$ in every
+fixed order because the end lifts are fixed. It is the identity
+without a parameter. Use exponential charts along $u_*$ at the
+base parameter, for invariant metrics making the faces totally
+geodesic at $t=l$. Such metrics with uniform bounds are obtained
+by pushing forward tubular reflection metrics and interpolating
+in $t$. Write $\Pi_x$ for orthogonal projection onto the common
+tangent $T_x(x\Rot)$ with respect to $g_\theta$. Use the chart
+\begin{equation}\label{eq:abc-neck-chart}
+ \begin{aligned}
+ u&=C_\lambda(s,t)\left(
+       \exp^{s,t}_{u_*}\xi\ \cdot\
+       \exp_{\Rot}(\chi P+\psi Q')\right),\qquad P,Q'\in\lieg,\\
+ A_T(t)&=d(C_T(s_*,t))_x,\qquad
+       \Pi_x\int_0^1 A_T(t)^{-1}\xi(s_*,t)\,dt=0 .
+ \end{aligned}
+\end{equation}
+The section $\xi$ has tangent traces. The cutoffs $\chi,\psi$
+are one on the middle and output regions respectively, zero
+elsewhere, with fixed transitions on the tails of the cores
+outside the test supports. The output point determines $Q'$ by
+freeness. Undo $C_\lambda$ and the rotations and take the inverse
+exponential. At the center of the chart the derivative of the
+displayed projection in $P$ is $P\mapsto-P^\#(x)$, since
+$A_T(t)P^\#(x)=P^\#(C_T(s_*,t)x)$ by equivariance. This is an
+isomorphism onto the common tangent. Uniform smooth bounds and
+the finite-dimensional inverse theorem recover $P$ for nearby
+maps. The norm on the unknowns is
+\[
+          \|\xi\|_{H^4(w_T)}+|P|+|Q'|+|\lambda-\lambda_0| ,
+\]
+omitting the last summand when appropriate.
+
+Identify targets by undoing rotations and using K\"ahler parallel
+transport along the small displacements. Put
+$D_*=\nabla_s+\Jcut\nabla_t$ along $u_*$ and, in the interval case,
+$Y_T=\partial_\lambda(C_\lambda(s,t)u_*)|_{\lambda_0}$.
+In the direction $(\xi,P,Q',a)$ the equation derivative is
+\[
+ D_*\xi+\chi' P^\#(u_*)+\psi' (Q')^\#(u_*)+a D_*Y_T ,
+\]
+omitting the last term without a parameter. Indeed the relative
+face changes commute with rotation, and undoing the rotation on
+the target cancels its action on the residual. The field $Y_T$
+and its derivatives are $O(e^{-\rho|s|})$. These finite columns
+are uniformly bounded in $H^3(w_T)$.
+
+The equation with the possible test has uniformly bounded second
+derivatives on a fixed small ball.
+Indeed constant rotations cancel by equivariance, and derivatives
+of their cutoffs have bounded weighted support near the cores.
+After differentiation a term away from those supports contains
+a derivative of $u_*$, a decaying derivative of the parameter
+change, or a field or variation carrying the weight. For the
+exponential charts this follows by expanding at $\xi=0$, where
+the exponential is the base point for every $s,t$. Apply the
+$H^3$ product estimate on unit rectangles, assigning the weight
+to that factor and summing squares. The weight ratios there
+are uniformly bounded. The test has a fixed recentered support
+and the same estimates.
+
+\smallskip\noindent\emph{Uniform inversion.}
+Let $D_T$ be the derivative of this system at the center of the
+chart. For finite $T$ the weights are equivalent to the two-ended
+weights. The three midpoint constraints are independent, as seen
+by interior bumps near $s_*$, and cancel the three middle variables.
+The output is already included in the fixed-input index. Thus the
+augmented index is $\jstr_*+p-1=0$ for a breaking with a test and
+$\jstr_*=0$ for composition.
+
+Suppose a sequence of unit vectors has image tending to zero.
+Extract converging finite coordinates and local weak $H^4$,
+strong $H^3$ limits at the two translated centers. Exhaustion
+gives weighted remainders on each piece. Restore the cutoff
+rotations in the fields. The two resulting limits solve the
+linearized problems with matching middle value $P^\#(x)$, where
+$P$ now denotes its limit. The interval column occurs only on
+the moving piece since its tails tend to zero. The stationary
+test vanishes on the corresponding limit field.
+
+For each rigid moving piece the fixed-input problem augmented
+by the interval parameter when present is an isomorphism by
+surjectivity and dimension. For the stationary piece the test
+is an isomorphism on its translation kernel. The first field
+therefore vanishes, as does the common value, so $P=0$ in the
+limit. The second field now has input fixed and vanishes as well. This gives convergence to zero of all finite coordinates,
+including the output rotation and any parameter variation.
+The local estimates with cutoffs improve convergence to strong
+$H^4$ on fixed windows, since the commutators use at most three
+derivatives and the recentered coefficients converge smoothly.
+
+Cut $\xi$ off to zero near the two cores. On the remaining intervals
+use frames from the constant tangent spaces taking the limiting
+trace planes to the actual ones. On the middle interval require
+these frames to equal $A_T(t)$ at $s_*$. Indeed use $dC_T$ along
+the middle part where the map before restoration equals $x$.
+Extend to the rest of the gap by transport with small basis
+corrections at the two faces, cut off in disjoint collars.
+One can interpolate the nearby frames in stationary coordinates,
+first matching the boundary bases and then the interiors. Real
+frames suffice. All errors relative to the constant operator,
+including first-order coefficient errors, are arbitrarily small
+in $C^3$ outside sufficiently large fixed windows. In these frames
+the midpoint projection of \eqref{eq:abc-neck-chart} is exactly
+the vanishing of the zero Fourier modes there.
+
+For clarity write $D_0=\partial_s+\Jcut(x)\partial_t$ for the
+middle constant operator and use the corresponding end point
+on either exterior interval. For the cutoff field $v$ in these
+frames we have
+\begin{equation}\label{eq:abc-gap}
+       \|v\|_{H^4(w_T)}\le C_\delta\|D_0v\|_{H^3(w_T)} .
+\end{equation}
+To prove this, decompose in the real modes of the two constant
+planes. For each nonzero frequency $\nu$ apply
+\[
+ \|h'+\nu h\|_2^2=\|h'\|_2^2+\nu^2\|h\|_2^2
+\]
+to the weighted component extended by zero across the cuts.
+Absorb the error $|w_T'/w_T|\le\delta$ almost everywhere by
+the choice of gap. For the middle zero component $b$ the weight
+is proportional to $e^{-\delta|s-s_*|}$. Since $b(s_*)=0$,
+\[
+ w_T(s)|b(s)|\le
+ \int_{\min(s,s_*)}^{\max(s,s_*)}
+       e^{-\delta|s-r|} w_T(r)|b'(r)|\,dr .
+\]
+On the exterior intervals integrate from the corresponding
+infinity. These convolutions cost at most $1/\delta$ in $L^2$.
+This proves the order-one estimate. Apply the nonzero-mode
+estimate also to longitudinal derivatives through order three.
+For differentiated zero modes use $b'$ directly from the equation.
+Only $b$ itself requires the midpoint condition. The equation
+recovers all remaining transverse derivatives, proving
+\eqref{eq:abc-gap}.
+
+Absorb the small coefficient errors in \eqref{eq:abc-gap}. All
+finite columns are uniformly bounded by the preceding estimates,
+their coefficients tend to zero and cutoff commutators tend to
+zero by local convergence. This contradicts unit norm. The
+index-zero derivative is consequently invertible with uniformly
+bounded inverse.
+
+\smallskip\noindent\emph{Existence and exhaustion.}
+Let $M$ bound the inverses and $C$ the second derivatives on the
+chart ball. On a smaller fixed ball of radius $r$ with $MCr<1/2$,
+subtracting the inverse at zero times the system is a contraction.
+It maps the ball to itself as soon as $M$ times the residual norm
+is less than $r/2$. Thus there is exactly one nearby solution,
+its chart norm tends to zero and its derivative with tests remains
+invertible by the inverse series. The solution is smooth by the
+graph estimates. It stays in $\Full$ by uniform closeness to the
+compact images of the pieces including their ends. Scaling the
+chart variables to zero preserves the index by homotopy. The
+exterior windows have uniformly small derivatives beyond large
+fixed recentered radii by the chart estimate. Applying the gap
+argument there gives decay at rate $\rho$ also for the glued
+solutions, after the same initial reduction of $\rho$.
+
+Conversely, take a sequence converging to the chosen pair as in
+Lemma~\ref{lem:abc-compact}. In the presence of a stationary piece,
+recenter it using the chosen representative. A unique further
+shift tending to zero imposes the test. Indeed the tests as
+functions of a small center shift converge in $C^1$ to the test
+on the translated limit, with derivative one at zero. Undo any
+parameter change. By the gap estimate the sequence on the neck
+is exponentially close to points $y_i\to x$ of the matching
+orbit, in distance from the nearer core. At $s_*$ the rotation
+taking $x$ to $y_i$ satisfies the midpoint equation up to
+$O(e^{-\rho d_*(s_*)})$ by the bounds for both maps. The uniform
+inverse in $P$ adjusts it by at most this amount. Thus after
+extracting that rotation the remainder has exponential decay
+also in order zero throughout the gap. Use the actual limit
+to extract the output rotation on the exterior tail. All
+parameters tend to the base values. On $d_*>L$ the remainder
+has $H^4(w_T)$ norm at most $Ce^{-(\rho-\delta)L}$, and on
+fixed windows it tends to zero by smooth convergence. This
+puts every such sequence in the uniqueness ball.
+
+For the first problem only the test depends on the stationary
+center in the original equation. Varying it in a fixed chart gives
+smooth dependence at each finite length by implicit inversion.
+Its partial center derivative tends to one, so the length is a
+local coordinate. If solutions coincided for diverging lengths,
+the stationary centers would be a bounded distance apart by
+nonconstancy and gap decay. The limiting pairs would then agree
+up to translation. For the chosen representative a limiting
+shift is a period, hence zero by the end limits. Local strict
+monotonicity of the test in the center forces eventual equality.
+There are finitely many pairs, so the resulting rays are eventually
+disjoint. They escape the unbroken space by the nonconstant window
+going out an end. Cutting them at large lengths leaves a compact
+one-manifold by extraction and exhaustion. For two prescribed
+centers the same exhaustion with no shift gives the asserted
+bijection, since recentered limits distinguish the pairs.
+\end{proof}
+
+\subsection{Orientations and the continuation identities}
+
+Use Definition~\ref{def:coherent} with all free end models in the
+list. If the list has no free labels all its complexes vanish.
+Otherwise Proposition~\ref{prop:strip-signs} gives a common framed
+rule as follows. Use one winding choice for
+$P_*=\partial_s+\mathrm i\partial_t+\delta$ with standard real
+traces. At each representative join the complexified boundary
+frames by complex bases over the end interval. In those bases
+interpolate the lower terms from $P_*$ to the shifted end operator
+and orient the resulting cap. Transport by rotation, correcting both
+frames by the same adjoint action on $g$ copies, which commutes with
+$P_*$. Orient reverse caps to cancel. The double path contracts by
+affine interpolation, and associativity gives cancellation in either
+order. Capping a moving problem at its ends now orients it by the
+common winding rule, multiplicatively under gluing. The transported
+frames along each motion have the prescribed limiting frames because
+the lifts agree. Continuous conjugation gives invariance under
+rotations and under translations of the data together with the map.
+
+\begin{lemma}\label{lem:abc-motion-sign}
+Let $\epsilon$ compare positive stationary translation with the
+oriented fixed-input kernel, and let $\kappa$ be the sign of the
+rigid moving solution, with increasing parameter last when present.
+In the one-dimensional space of Lemma~\ref{lem:abc-glue} the
+outward signs for the stationary piece first and last are respectively
+\[
+              \epsilon\kappa,\qquad (-1)^{p+1}\kappa\epsilon .
+\]
+For two prescribed centers the bijection of that lemma gives the
+product sign.
+\end{lemma}
+
+\begin{proof}
+\emph{Shifted full fields.}
+Compute the determinant in the original fixed-input fields. At
+each finite length inclusion from the decaying problem with
+output variable to the problem on full fields with weight
+$e^{-\delta s}$ identifies kernels and cokernels. Indeed the
+weights agree on the left. On the right straighten the traces,
+taking $\delta$ small enough that coefficient errors decay faster
+than $2\delta$. For a field in the latter domain with forcing
+in the original decaying target, these errors applied to the field
+lie in that target as well. Solve for the cutoff forcing of the
+constant model in the positive weight by exponential convolution.
+After subtracting this particular solution, the remaining homogeneous
+modes allowed on the right are constants and modes decaying in the
+positive weight on a further tail, by the frequency gap. The
+constants are precisely the output rotations. This proves kernel
+equality and cokernel injection. Density and finite dimension give
+cokernel equality. The argument includes compact stabilizations
+and the decaying parameter column. It gives the continuous
+identification of Appendix~\ref{app:linear} and
+Proposition~\ref{prop:strip-signs}. Thus signs can be computed
+without the temporary middle coordinate of
+\eqref{eq:abc-neck-chart}.
+
+\smallskip\noindent\emph{Comparison by ordered tests.}
+In the shifted $H^1\to L^2$ problems complete the stationary
+operator by its test and the moving operator by the interval
+column if present. These are isomorphisms. Now truncate their
+\emph{linear coefficients} to the constant models outside large
+windows of radius $L$, retaining the test and cutting off the
+decaying parameter column. The errors in operator norm tend to
+zero as $L$ increases. Thus for all large $L$ the inverses have
+a common bound. Over a long constant overlap rotate the source
+and target sums simultaneously by
+\[
+ (v_1,v_2)\longmapsto
+ (\cos\eta\,v_1+\sin\eta\,v_2,-\sin\eta\,v_1+\cos\eta\,v_2),
+ \qquad 0\le\eta\le\pi/2 ,
+\]
+with $\eta$ increasing from zero to $\pi/2$ across a length
+comparable to $T$. The first copy receives the two cores positively,
+and the spare copy is the invertible shifted middle model. The
+commutator is multiplication by the differentiated rotation,
+of norm $O(1/T)$. By Appendix~\ref{app:linear} this comparison
+preserves the ordered test frames.
+
+Compare with the actual glued solution by identifying nearby traces
+via their complexified real bases in disjoint face collars. In
+$H^1\to L^2$ the change of operator is bounded by a constant times
+the $C^1$ changes of maps and trace data in these frames. On fixed
+windows this tends to zero before truncation by smooth convergence.
+On the remaining intervals the limsup tends to zero as $L$ increases,
+by the gap decay and convergence of the gap points. The column from
+$C_\lambda$ is centered at zero and has uniformly small shifted tails.
+For a test at $c$ write a full field as $e^{\delta s}$ times its
+conjugate and multiply the row by $e^{-\delta c}>0$. This restores
+the centered test on the conjugated field. Its direct entry on the
+parameter extension is $O(e^{-(\rho-\delta)|c|})$, also at a negative
+center. Thus one can choose $L$ and then $T$ so that the straight
+interpolations of completed operators preserve invertibility and
+the ordered signs. The frame identifications here lie in the small
+neighborhoods of the transported data, so this is the orientation
+transport of the framed rule.
+
+\smallskip\noindent\emph{The outward direction.}
+On the glued path $u_T$ differentiation of $P_{c(T)}(u_T)=0$ gives
+\[
+        d_uP_c(\partial_T u_T)=-c'(T)(1+o(1)),
+\]
+since the partial derivative in the center tends to the normalized
+translation derivative one. Increasing length points outward.
+At $c=-T$ the translation line comes first and the test is
+positive on the outward vector, giving $\epsilon\kappa$.
+At $c=T$ it is negative. In addition the $p$ parameter columns
+of the first piece cross the stationary index one to place the
+parameter last, at cost $(-1)^p$ by Appendix~\ref{app:linear}.
+This gives $(-1)^{p+1}\kappa\epsilon$. For two rigid moving pieces
+there is neither a translation test nor a parameter, giving the
+product sign.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:motion}]
+Lemma~\ref{lem:abc-motion-reg} supplies the required motions and
+intervals. Write $F$ for the signed count with $\jstr=0$ for a
+single motion and $K$ for the interval count with $\jstr=-1$.
+They are finite by Lemma~\ref{lem:abc-compact}. Fixing the input
+chooses one representative for the common rotation, and changing
+that point acts by an orientation-preserving identification.
+The degrees are zero and one respectively in grading $-r$ modulo
+eight by \eqref{eq:motion-periods}.
+
+Write $\partial_-,\partial_+$ for the two differentials.
+At the interval endpoints the increasing parameter comes last
+after a fixed-input isomorphism of index zero, giving final minus
+initial. Sum the oriented boundary of the compact one-manifold
+obtained by cutting the rays of Lemma~\ref{lem:abc-glue}.
+Lemma~\ref{lem:abc-motion-sign} gives, for a single motion and
+an interval respectively,
+\[
+ F\partial_- -\partial_+ F=0,\qquad
+ F^1-F^0+K\partial_-+\partial_+ K=0 .
+\]
+These identities prove the chain map assertion and independence
+up to chain homotopy for the fixed lifts and $V$.
+
+For composition center the two motions at $\pm T$ for positive
+integers $T$ and blend the Hamiltonians by a fixed smooth cutoff
+on $[-1,1]$. The common middle lift gives all the required gap
+estimates. By Lemma~\ref{lem:abc-motion-reg} choose regular
+perturbations bounded through order $T$ by $e^{-T-|s|}$, imposing
+only finitely many seminorm bounds at each $T$. The estimates for
+every fixed order and both recentered limits persist. The signed
+bijection for all sufficiently large $T$ identifies the new count
+with the composite. Interval independence identifies its class.
+
+For equal entries interpolate to the stationary motion, imposing
+regularity in the interior and using the stationary endpoint of
+Lemma~\ref{lem:abc-compact}. Only the free constants occur there
+in index zero. Their invertible fixed-input models have positive
+sign by normalization. Hence the count is the identity. Composing
+with reverse motions in both orders proves the chain homotopy
+equivalences.
+\end{proof}

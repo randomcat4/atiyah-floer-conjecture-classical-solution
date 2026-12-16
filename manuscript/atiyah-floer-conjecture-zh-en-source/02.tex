@@ -1,0 +1,497 @@
+\section{Conventions and proof of the comparison}\label{sec:02-notation}
+
+\subsection{The surface and the product}
+
+\begin{setup}\label{setup:standing}
+Let $\Closed$ be a smooth closed connected oriented integral homology three-sphere.
+Order the handlebodies of a Heegaard splitting as $H_0,H_1$.
+Give the splitting surface $\Surf$ of genus $g\ge2$ a marked point $o$,
+a complex structure and a compatible metric.
+Insert the product $\Slab=[0,1]\times\Surf$ between the handlebodies,
+with $H_l$ adjacent to $\{l\}\times\Surf$. The interval comes first in the
+orientation of $\Closed$. Thus $\partial H_0=\Surf$ and
+$\partial H_1=-\Surf$. Use $dt^2+g_\Surf$ on $\Slab$ and extend
+this metric to $\Closed$ by collars. Write $\Band=\RR\times[0,1]$
+with complex coordinate $s+\mathrm i t$. We identify
+$\RR\times\Slab$ with $\Band\times\Surf$ isometrically.
+All cylindrical four-manifolds have $ds$ first. Inputs are at $-\infty$.
+Positive translation is pullback by $s\mapsto s+\tau$ for increasing $\tau$.
+\end{setup}
+
+We use the trivial $\SU$-bundle, $\langle u,v\rangle=-\trc(uv)$ on $\lieg$,
+and the wedge pairing on forms. Write $\calA$ for connections and $\calG$
+for all determinant-one unitary gauge transformations. Thus
+$u^*A=u^{-1}Au+u^{-1}du$ for the connection $d+A$.
+A based gauge transformation is the identity at the specified point.
+Irreducibility means that there are no nonzero parallel adjoint functions.
+We denote the zero connection, its class and its label by $\Triv$.
+Changing a unitary frame on the right gives the effective group
+$\Rot=\PU\simeq\mathrm{SO}(3)$. We give it the orientation of an ordered
+quaternionic triple. At a limiting connection of class $a$ the space of
+parallel adjoint functions has dimension $\Stab a$. The framed orbit
+$\Orbit a$ has dimension $d_a=3-\Stab a$. Thus $d_a=3$ at a
+free label and $d_\Triv=0$.
+
+\begin{notation}\label{not:surfaces}
+Write $\Rep=\operatorname{Hom}(\pi_1(\Surf,o),\SU)$, let $\Rep^*$ be its
+nonabelian part and put $\Red=\Rep^*/\Rot$. We use the two-form
+$\omega(\alpha,\beta)=\int_\Surf\langle \alpha\wedge\beta\rangle$
+on flat variations modulo gauge on $\Red$, and
+$\iota_{X_f}\omega=df$ for Hamiltonian vector fields.
+A displacement of the two handlebody loci means a pair
+$H=(H_0^{\rm ham},H_1^{\rm ham})$
+of smooth time-dependent Hamiltonians on $[0,1]\times\Red$ with
+support in $[0,1]\times K$ for some compact $K\subset\Red$.
+Apply the time-one maps to the two reduced loci of extending
+representations. Take the full inverse images on $\Rep^*$ and retain the
+original nonfree points. Write $L_l(H)$ for the resulting sets with frames
+and $\Lb_l(H)$ for the smooth flat surface connections with these based
+holonomies. We omit $H$ when fixed and write $\Lb(H)$ for the pair.
+\end{notation}
+
+For the quotient $\pi_{\Red}\colon\Rep^*\to\Red$,
+Proposition~\ref{prop:lift} gives
+$4\pi^2\Kform|_{\Rep^*}=\pi_{\Red}^*\omega$.
+Thus the lifted Hamiltonian for $\Kform$ can be taken to restrict
+to $\pi_{\Red}^*H_l^{\rm ham}/(4\pi^2)$ on this locus. In particular
+the same $H$ gives the same $L_l(H)$ for every strict radius. The
+space $\Lb_l(H)$ includes all representatives of the corresponding
+flat boundary values.
+
+\begin{notation}\label{not:operators}
+On an end with outward coordinate $r$, the norm of $W^{k,p}_\delta$ is the
+ordinary norm after multiplication by a smooth positive weight $w$ equal to
+$e^{\delta r}$ far out. Write $H^k_\delta=W^{k,2}_\delta$.
+A moving limit adds its tangent space by cutoff extension to the decaying
+domain. A small positive weight means every sufficiently small $\delta>0$
+for the specified operator, order and exponent, unless uniformity is stated.
+An exponential limit includes derivatives of every order, in end gauges
+for connections. The determinant of a real Fredholm operator $P$ is
+$\detl P=\detl\ker P\otimes(\detl\cokerop P)^*$, with the top exterior
+power convention. We order glued factors from input to output.
+Relative gradings are homological modulo eight. A signed isolated point
+contributes its orientation sign. All Floer groups are over $\QQ$
+unless integral coefficients are indicated.
+\end{notation}
+
+\subsection{The input fiber and the grading}
+
+Fix a regular $H$. For a nonconstant strip let $D_{\rm tr}$ denote
+the expected dimension after translation. With both labels free
+let $D_{\rm ord}$ denote the dimension after also dividing by $\Rot$.
+In the notation of Definition~\ref{def:regular},
+\[
+  D_{\rm tr}=\istr-1=\jstr+d_a-1,\qquad
+  D_{\rm ord}=D_{\rm tr}-3=\jstr-1\quad(a,b\text{ free}).
+\]
+Indeed, evaluation at the input is equivariant and $\Rot$ acts
+simply transitively on $\Orbit a$ for a free label $a$. Every
+rotation orbit therefore has exactly one representative in the
+fiber over a chosen input point. The output can still move.
+Translation acts freely there since a periodic strip with limits
+is constant. At a break over a free label there is likewise just
+one rotation aligning the second input with the first output.
+For signs use the boundary frames transported from left-invariant
+frames on $\SU^g$ as in Definition~\ref{def:coherent}. Order the
+right input orbit first, then the determinant with the input fixed.
+In this fiber take positive translation first.
+The vector $u_s$ on a rigid strip thus has sign $\epsilon(u)$ in
+the oriented kernel line. This is the coefficient contributed by
+the orbit, with multiplicity one (Proposition~\ref{prop:strip-signs}).
+Equivalently one can order translation first and then use left
+conjugation. Moving translation past three orbit directions and
+inverting the frame action each give the sign $(-1)^3$, so the
+quotient sign is unchanged.
+
+Choose a smooth reference strip $\gamma_a$ in $\Full$ from $\Triv$
+to $\Orbit a$ with constant tails, taking $\gamma_\Triv$ constant.
+Such strips exist since $L_l(H)$ are connected and $\Full$ is simply
+connected. Join the two points in each face and fill the resulting
+loop, as in Proposition~\ref{prop:classes}. Put
+\[
+  r_a=\jstr(\gamma_a),\qquad
+  e_a=\int_{\gamma_a}\Kform,\qquad
+  |[a]|=-r_a\bmod 8\quad(a\text{ free}).
+\]
+In particular $r_\Triv=e_\Triv=0$ by the constant strip calculation
+in Lemma~\ref{lem:regular-index}. The index here is defined for
+smooth configurations with the tangential boundary conditions and
+moving limits. For smooth exponential strips from $a$ to $b$
+in $\Full$, Proposition~\ref{prop:classes} gives one class for each
+$n\in\ZZ$, with
+\[
+  \jstr=r_b-r_a+8n,\qquad
+  A=\int_{\Band}u^*\Kform=e_b-e_a+n .
+\]
+In fact a generator of the sphere classes in $\Full$ has tangent
+Chern number four and area one, and insertion changes the real
+index by twice the Chern number
+(Proposition~\ref{prop:periods} and Lemma~\ref{lem:regular-index}).
+It follows that the degree of each generator and the real number
+$8e_a-r_a$ are independent of the reference. In particular $\jstr$ gives input
+minus output degree modulo eight. For free input $D_{\rm tr}$ is
+congruent to $r_b-r_a+2$, and for input $\Triv$ it is congruent
+to $r_b-1$. These are the two residues in
+\cite[(5.7)--(5.8)]{daemi2017}.
+
+\subsection{Cylinder indices and action}
+
+On $M=\Slab$ or $\Closed$ let $p$ be a holonomy potential as in
+Definition~\ref{def:cylinder}, with
+$dp(A)b=\int_M\langle b\wedge\tau_p(A)\rangle$.
+The cylinder equation for $\Xi=A(s)+\Phi\,ds$ is
+\[
+  (F_\Xi+\tau_p(A))^+=0,\qquad
+  \partial_s A-d_A\Phi=-*_M(F_A+\tau_p(A)).
+\]
+The second formula writes the first in the descending convention
+of \cite[(4.1)]{miller2025}. The critical equation is
+$F_A+\tau_p(A)=0$. On $\Slab$ take $p=0$ and require
+$A(s)|_{\{l\}\times\Surf}\in\Lb_l(H)$ at every $s$. We denote the
+rational spaces generated by irreducible critical classes on
+$\Slab$ and $\Closed$ by $\Copen(H,0)$ and $\Cclosed(p)$,
+respectively. For the regular data below, $d_{\rm op}$ and
+$d_{\rm cl}$ count
+rigid finite-energy trajectories modulo gauge and translation,
+with coherent determinant orientations.
+
+For a smooth configuration with exponential convergence to
+nondegenerate critical limits $a,b$ and decaying $\Phi$, put
+$I_w=\indop\asdl_{\Xi,w}$. This is the
+index of the augmented operator on decaying variations with the
+weighted gauge row, for small positive weights at both ends.
+On a cylinder the two indices we use are
+\[
+  k=\iad=I_w-\Stab a-\Stab b,\qquad
+  \widetilde k=k+\Stab a=I_w-\Stab b .
+\]
+The two subtractions in $k$ allow independent parallel gauge
+limits. On a solution this is the index of the deformation complex
+with middle cohomology positive. Keeping an adjoint frame adds
+three dimensions, and fixing its incoming orbit point removes
+$d_a$. This gives the input fiber index $\widetilde k$ before
+translation. It is additive because joining at $c$ adds $\Stab c$
+to the sum of the two adjusted indices
+(Theorem~\ref{thm:free-ends}). In particular at irreducible ends
+the ordinary count uses $k=\widetilde k=1$.
+
+On the open product, cap each critical by a path of its boundary
+trace to zero. Use the upward spectral flow $\mu_a$ to zero with
+the small shift $(\varepsilon,-\varepsilon)$, $\varepsilon>0$,
+on one-forms and functions, and the corresponding lift $\CSf_0(a)$
+of Chern--Simons
+as in Theorem~\ref{thm:sw-index}. For an open configuration take
+the incoming cap to be the boundary path followed by the outgoing
+cap. Corollary~\ref{cor:open-path}, using the path formula
+\cite[Theorem~6.11(i), (76)--(77)]{salamon2008}, gives
+\[
+  I_w-\Stab b=\mu_a-\mu_b,\qquad
+  \mathfrak a_{\rm op}
+   =-\tfrac12\int_{\RR\times\Slab}\langle F_\Xi\wedge F_\Xi\rangle
+   =\CSf_0(a)-\CSf_0(b).
+\]
+Here a decaying time component changes the path operator by a
+compact term, and the outgoing one-form kernel in the index formula
+vanishes by nondegeneracy. On a trajectory anti-self-duality identifies
+this action with $\tfrac12\|F_\Xi\|_2^2$.
+
+For a smooth lift of a strip in $\Full$ the marked frame calculation
+in \eqref{eq:actual-columns} first fixes the input and records all
+three outgoing rotation parameters, even at a fixed point. Restoring
+the actual two orbit tangents therefore gives
+\[
+  \istr=I_w-3+d_a+d_b=k+3,\qquad
+  \jstr=I_w-\Stab b=\widetilde k .
+\]
+This is an index comparison on configurations. At solutions the
+kernel and cokernel comparison is Theorem~\ref{thm:linearization}.
+For example, at the constant $\Triv$ one has
+$(I_w,k,\widetilde k)=(3,-3,0)$, with a three-dimensional stabilizer.
+
+Apply these formulas to a lift of $\gamma_a$ with the reverse trace
+as output cap. Use the zero representative at the input, where
+the cap contracts. The action of that lift
+is $4\pi^2 e_a$ by Corollary~\ref{cor:charge-lift}. Thus
+$\mu_a=-r_a$ and $\CSf_0(a)=-4\pi^2 e_a$ in these lifts. In particular
+the label invariants of \eqref{eq:common-height} are
+\[
+   \mu_a\equiv-r_a\pmod8,\qquad
+   \heightf_a=\mu_a-2\CSf_0(a)/\pi^2=8e_a-r_a .
+\]
+The first gives the relative homological grading on the instanton
+side. The second will order the comparison matrix.
+
+\subsection{Proof of the main theorem}\label{sec:proof}
+
+We use the strip complex of Theorem~\ref{thm:ordinary}, the signed
+product correspondence of Theorem~\ref{thm:signed-open}, the
+cobordism map of Theorem~\ref{thm:triangular} and the closed
+identification of Proposition~\ref{prop:closed-identification}.
+The filling potential $h$ and a further stationary perturbation $q$
+will depend on the given displacement. With the differentials
+understood, the comparison on homology is
+\[
+  \IrrHF(\Closed;\QQ)
+  \ \cong\ H_*(\Cclosed(h+q))
+  \ \xrightarrow[\cong]{F_*}\ H_*(\Copen(H,0))
+  \ \cong\ H_*(\Cstrip(H,J')) .
+\]
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+We establish the isomorphisms from right to left. Fix the marked
+splitting and all the data in the statement. Extend the metric on
+$\Slab$ as a product across each join and interpolate with an
+interior metric on each handlebody. Keep this extension fixed.
+
+\smallskip\noindent
+\emph{The strip differential.}
+The intersection is compact by Proposition~\ref{prop:lift} and
+its components are isolated by regularity, so the
+label set is finite. Choose a framed determinant rule by
+Proposition~\ref{prop:strip-signs}. By Theorem~\ref{thm:ordinary}
+the count in Definition~\ref{def:symplectic} is finite and has
+degree $-1$. In each open class of $\jstr=2$ between free labels,
+the quotient boundary consists of pairs of rigid orbits at free
+intermediate labels, with sign $-\epsilon_1\epsilon_2$. Thus the
+boundary sum gives $\partial^2=0$ before extension to $\QQ$.
+Changing the framed rule only changes label signs by
+Proposition~\ref{prop:strip-signs}.
+
+The strips have exponential ends by Theorem~\ref{thm:strip-collar}.
+Their classes in $\Full$ have intersection zero with $\Divi$.
+Theorem~\ref{thm:exclusion} therefore puts the strips used for
+$\jstr=1,2$, including the glued strips near a break, in the
+region where the equations and linearizations agree with those
+for $\Jcut$. With the same framed rule this identifies the counts
+for $J'$ and $\Jcut$.
+Theorem~\ref{thm:ordinary} also gives equality of the counts under
+change of strict radius with the same displaced loci. The bound
+on $\eta$ is taken for the chosen radius and boundary data.
+
+\smallskip\noindent
+\emph{Instantons on the product.}
+Use the connected slab $\Slab$ with both boundary conditions
+$\Lb(H)$ and the zero function on a single holonomy tuple.
+Proposition~\ref{prop:traces} gives the flat gauge invariant
+Lagrangians, their Banach closures and the based quotient
+$(S^3)^{2g}$, compact and simply connected with $\pi_2=0$.
+Setting the interval component of a flat connection to zero
+identifies its class with a common framed intersection up to
+rotation. At a free orbit reduced transversality gives
+nondegeneracy. A common reducible extends over both handlebodies
+since the nonfree loci were unchanged. Its holonomy factors through
+$H_1(\Closed;\ZZ)=0$, so it is $\Triv$. The infinitesimal
+intersection there vanishes by $H^1(\Closed;\lieg)=0$, and the
+ray of multiples of the zero potential is constant.
+
+For this metric and the given $H$, Theorem~\ref{thm:linearization}
+gives regularity in Definition~\ref{def:open}. The linearizations
+are onto at $\iad\le7$ with at least one irreducible end, in every
+order $m\ge1$ and exponent $1<p<\infty$ for sufficiently small
+positive weights. Here regularity of $H$ for \emph{all} distinct-label
+$\Jcut$-strips matters. From $\Triv$ to a free label the comparison
+uses $\jstr=\iad+3$, which can exceed the range of the divisor
+argument.
+
+These traces satisfy \textup{(L1--3)} of
+\cite[pp.~748, 753--754]{salamon2008}.
+For \cite[Theorem~10.3]{salamon2008}, choose representatives of
+the irreducible classes, join successive ones by configurations
+and orient the corresponding determinant lines. Such configurations
+are obtained by concatenating reversed and forward lifts of the
+reference strips and adjusting representatives by paths of gauges. Indeed $\Slab$
+retracts to $\Surf$ and $\pi_1(\SU)=\pi_2(\SU)=0$, so its gauge
+group is connected. Fix coherent open orientations as in
+Theorem~\ref{thm:sw-homology}.
+
+Theorems~\ref{thm:families} and~\ref{thm:linearization} identify the
+rigid trajectories with the rigid strip orbits. With positive
+translation on both sides, Theorem~\ref{thm:signed-open} gives a
+graded rational chain isomorphism with $\Cstrip(H,\Jcut)$. In
+particular the count on $\Copen(H,0)$ is finite and $d_{\rm op}^2=0$.
+
+We recall how a possible sign on the period enters this implication.
+If there are free labels, choose one $a_0$ and represent
+$r_a-r_{a_0}$ modulo eight by $0\le m_a\le7$. The orientation
+ratio on configurations is multiplicative for concatenation.
+By Lemma~\ref{lem:period-sign} its value at index one is
+\[
+       s_a^{-1}s_b\,\chi^{(m_a+1-m_b)/8},
+       \qquad s_a,\chi\in\{1,-1\}.
+\]
+After changing the label signs, only the block from $m=7$ to
+$m=0$ can differ, by $\chi$. Multiply a rational complement of the
+kernel of that block by $\chi$ and fix the kernel and all other
+degrees. This intertwines the counts since the preceding image lies
+in the kernel by $\partial^2=0$.
+
+\smallskip\noindent
+\emph{Filling the prescribed traces.}
+Apply Theorem~\ref{thm:filling} separately to $H_0,H_1$ with the
+displacements already fixed. It realizes the time-one images,
+including every frame over the reduced images, by finite sums of
+separated holonomy terms $h_{H_l}$ supported inside the handlebodies.
+The finite subdivision in Lemma~\ref{lem:image-steps} allows the
+original displacement to be arbitrarily large. Fix these potentials
+and their sampling tori, and extend them by zero to form
+$h=h_{H_0}+h_{H_1}$ on $\Closed$. The two sums may use different
+initial disks. Only the zero function occurs on the open cylinder.
+
+By Proposition~\ref{prop:diagonal}, restriction to $\Slab$
+identifies critical classes for $h$ with the open critical classes,
+including their stabilizers and infinitesimal critical spaces modulo
+gauge. Thus $h$ has a finite nondegenerate critical set modulo gauge,
+with sole reducible $\Triv$. Use $\Cob$ of
+Construction~\ref{constr:cobordism}. The collars in that construction
+restore the full interval of length one with metric $dt^2+g_\Surf$
+at the open output. The side conditions there are precisely
+$\Lb(H)$.
+
+At the two auxiliary ends allow arbitrary critical fillings as
+limits. Their based holonomies contribute $6g$ parameters. The gauge
+parameters include all three infinitesimal frame rotations at each
+end, including those fixing the limiting tuple. Thus by \eqref{eq:frame-spaces} and
+Theorem~\ref{thm:free-ends} the adjusted comparison index is
+\[
+            \iad=I_w-\Stab a-\Stab b+6g-6 .
+\]
+Here $I_w$ is the decaying index on $\Cob$. These six auxiliary
+directions enter only the filling problem. The strip quotient uses
+one common rotation.
+
+\smallskip\noindent
+\emph{Perturbations at the closed input.}
+Fix $0<c<1$, a smooth cutoff $0\le\beta\le1$ equal to one far down the closed
+input and zero before the core, and a nonempty bounded open time
+window on the closed input. Leave an open product band between the core and the
+supports of the additions in Definition~\ref{def:comparison}.
+First choose $q$ by Theorem~\ref{thm:stationary} with $N=8$. Then
+$h+tq$ has the same criticals and germs as $h$ for $0\le t\le1$,
+and every finite-energy closed trajectory for $h+q$ has exponential
+limits. Its linearization is surjective through $\iad=8$ for every
+pair of ends, including two trivial ends. To see the energy range
+of this choice, use Theorem~\ref{thm:action-index}. On stationary
+closed solutions the action equals the energy, so for $\iad\le8$,
+\[
+       2E/\pi^2=\iad+\Stab a-\heightf_a+\heightf_b
+            \le 11+\operatorname{osc}\heightf .
+\]
+The heights are already fixed by the open problem. Hence a single
+energy cutoff in Theorem~\ref{thm:finite-cylinder} suffices for
+all the required indices and ends.
+
+Keep $q$ fixed. Its choice includes
+$\|q\|_\infty\int|\beta'|<4\pi^2$ and the strict estimate
+\eqref{eq:strict-action} with $p_s=0$. Theorem~\ref{thm:window}
+now supplies $p_s$ supported in the chosen window. Both additions
+avoid the holonomy graphs of all $h$-criticals up to conjugation.
+The resulting potentials are
+\[
+\begin{array}{ll}
+ \text{closed cylinder} & h+q\\
+ \text{closed input of }\Cob & h+\beta(s)q+p_s\\
+ \text{auxiliary end on side }l & h_{H_l}\text{ extended by zero}\\
+ \text{open output and open cylinder} & 0\text{ with traces }\Lb(H).
+\end{array}
+\]
+Comparisons are regular through index zero with an irreducible
+main end, and at index one with two irreducible main ends.
+On $\Cob$ let $\mathfrak a$ be the action computed with the filling
+terms alone and let $E$ be half the squared $L^2$ norm of the
+curvature including all perturbing two-forms. For any main labels
+and any positive-energy solution, Theorems~\ref{thm:action-index}
+and~\ref{thm:window} give
+\[
+  |E-\mathfrak a|
+   =\left|\int\bigl(\partial_s(\beta q+p_s)\bigr)(A(s))\,ds\right|
+   <cE ,
+\]
+where the derivative acts on the explicit time dependence.
+If $E=0$, the mixed curvature vanishes on the input, so in temporal
+gauge the connection there is constant. On the band where the
+additions have stopped it is an $h$-critical. Graph avoidance thus
+makes the additions vanish on the whole input. Consequently
+$\mathfrak a\ge(1-c)E$ in both cases.
+
+\smallskip\noindent
+\emph{The signed map.}
+Transport the chosen open orientations to the comparison and the
+closed cylinder by Proposition~\ref{prop:transport}, orienting the
+matching diagonals positively. Count index-zero comparisons between
+irreducibles to obtain $F$. By Theorem~\ref{thm:comparison-collar}
+the counts are finite and the two types of ends at index one have
+opposite product signs. A closed trajectory followed by a comparison
+contributes to $Fd_{\rm cl}$, and a comparison followed by an open
+trajectory contributes to $-d_{\rm op}F$. Hence
+$Fd_{\rm cl}=d_{\rm op}F$.
+
+Under the identification of generators by restriction,
+Theorem~\ref{thm:triangular} gives $F=1+N_F$ for these orientations.
+Indeed, the real index formula of Theorem~\ref{thm:action-index}
+at index zero with free main labels gives
+\[
+   \heightf_b-\heightf_a=2\mathfrak a/\pi^2
+                   \ge 2(1-c)E/\pi^2 .
+\]
+Equality of heights forces zero energy, leaving just the matching
+diagonal by Proposition~\ref{prop:diagonal}. Its linearization
+is unchanged by graph avoidance. Hence $(N_F)_{ba}\ne0$
+implies $\heightf_b>\heightf_a$, even when some levels contain
+several labels. Since the label set is finite, $N_F$ is nilpotent
+and the finite geometric series in $-N_F$ inverts $F$. In particular
+\[
+            d_{\rm cl}^2=F^{-1}d_{\rm op}^2F=0 .
+\]
+The congruence $\iad+\Stab a\equiv\mu_a-\mu_b\pmod8$ of
+Theorem~\ref{thm:action-index} applies to both cylinders and
+$\Cob$. With free main ends it gives degree zero for $F$ and
+degree $-1$ for both differentials.
+
+\smallskip\noindent
+\emph{The ordinary group.}
+The stationary potential on the incoming tail is exactly $h+q$
+chosen with $\beta$ and $N=8$. Proposition~\ref{prop:closed-identification}
+therefore identifies $H_*(\Cclosed(h+q))$ with
+$\IrrHF(\Closed;\QQ)$ in the relative grading. The indices
+$i(z),\widetilde i(z)$ of \cite[Definition~3.10]{daemi2026}
+on the closed cylinder are $k=\iad$ and $\widetilde k=k+\Stab a$,
+respectively. The regularity bound is on $k$ for all ends.
+The ordinary count of \cite[\S7.1]{daemi2026} is in the fiber
+over one incoming frame at $\widetilde k=1$
+between irreducibles, modulo translation
+with the positive direction fixed in Set-up~\ref{setup:standing}.
+For matched orientations it agrees with the unframed count. If the closed
+orientation system differs from the transported one, the last
+assertion of Theorem~\ref{thm:triangular} supplies the graded change
+of basis before passing to homology. The triangular formula above
+uses the transported bases.
+
+This proves all three isomorphisms. If there are no free labels,
+the critical identifications and their preservation under $q$ make
+all three chain spaces zero. The closed identification still applies,
+so the assertion in this case requires no choice of reference free
+label. This case occurs on $S^3$ with $H=0$. Van Kampen's theorem
+leaves only $\Triv$, transverse since $H^1(S^3;\lieg)=0$, and the
+distinct-label condition is vacuous.
+
+Applying the comparison separately to every allowed choice
+identifies each strip homology with the same relatively graded
+ordinary group of $\Closed$. This proves independence up to graded
+isomorphism, including changes of the marked splitting.
+
+\smallskip\noindent
+\emph{Existence.}
+Choose a Heegaard splitting of $\Closed$, which exists by
+\cite[Proposition~1.1]{birman2008}. Taking the connected sum with
+the genus-one splitting of $S^3$, using balls meeting the splitting
+surfaces in disks, increases the genus by one and leaves the
+three-manifold unchanged
+\cite[\S1.2]{birman2008}. We can therefore start in genus at least
+two. Mark and order the splitting so that the product has the prescribed
+orientation, choose a complex structure and a compatible metric on the
+surface, and take any $0<\theta<1/2$. Theorems~\ref{thm:cut}
+and~\ref{thm:regular} give the cut and regular displacements
+arbitrarily close to zero.
+Theorem~\ref{thm:exclusion} gives the allowed relative changes of
+structure.
+\end{proof}

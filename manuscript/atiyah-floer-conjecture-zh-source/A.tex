@@ -1,0 +1,103 @@
+\section{有序稳定化与逆算子估计}\label{app:linear}
+
+本附录说明如何在用有限个附加列和检验条件补全线性问题时传递定向。所有空间均为实 Banach 空间。算子赋予有界算子拓扑，定义域采用相应问题中的范数。若空间随参数变化，则对定义域和目标空间分别作局部平凡化，定义域中的迹条件也包括在内。
+
+\subsection{稳定化坐标图}
+
+设 $D:X\to Y$ 为 Fredholm 算子。置 $N=\ker D$、$H_D=\cokerop D$、$h=\dim H_D$ 和 $k=\indop D$。记 $\detl D=\detl N\otimes(\detl H_D)^*$。取带有序基的 $n$ 维空间 $F$，并选择附加列 $C:F\to Y$，使得下列映射为满射
+\[
+ D_F:X\oplus F\longrightarrow Y,\qquad D_F(x,f)=Dx+Cf
+\]
+可从 $Y$ 中任一稠密线性子空间选取 $H_D$ 的一组基的代表元。令 $N_F=\ker D_F$ 且 $U=\ker([C]:F\to H_D)$，则有关于核的正合列
+\[
+ 0\longrightarrow N\longrightarrow N_F
+ \xrightarrow{\operatorname{pr}_F} F\xrightarrow{[C]}H_D
+ \longrightarrow0 .
+\]
+用小写字母表示基及其外积，用星号表示对偶体积元。分别取 $N,H_D,U$ 的基 $a,b,u$，采用如下坐标图
+\begin{equation}\label{eq:abc-chart}
+ \begin{aligned}
+ j_F:\detl D&\longrightarrow\detl N_F\otimes(\detl F)^*,\\
+ a\otimes b^*&\longmapsto
+ (-1)^{nh}(a\wedge\widetilde u)\otimes
+                       (u\wedge\widetilde b)^* .
+ \end{aligned}
+\end{equation}
+这里，$u_i$ 的每个提升都形如 $(x_i,u_i)$，满足 $Dx_i=-Cu_i$，并且 $[C]\widetilde b_i=b_i$。改变提升只会产生剪切变换。改变 $U$ 的基会产生一对互逆的行列式。当算子为满射时，依此约定，原来的核排在附加参数的提升之前。
+
+\begin{lemma}\label{lem:abc-enlarge}
+对连续的 Fredholm 算子族，坐标图~\eqref{eq:abc-chart} 定义一个线丛。扩大稳定化列表时，将新增参数的提升依次接在稳定化后的核的基之后，再按相同次序将各参数接在取对偶前的基之后。
+\end{lemma}
+
+\begin{proof}
+将核为有限维的满射限制在核的一个闭补空间上，即得到有界右逆 $R$。在中心算子附近，算子族有右逆 $R_t=R(D_{t,F}R)^{-1}$。由于同一个补空间始终适用，投影 $1-R_tD_{t,F}$ 限制在中心的核上就给出从这个核到邻近各核的同构。因此~\eqref{eq:abc-chart} 的右侧局部构成线丛。
+
+添加列 $C':G\to Y$，其中 $\dim G=m$。取 $G$ 的基 $g$，向量 $(-R_tC'g_i,g_i)$ 将这组基提升到 $N_{F\oplus G}$。把这些向量投影到 $F\oplus G$，再添到 $U$ 的一组基上，便得到新的余核映射的核的一组基。在~\eqref{eq:abc-chart} 中，这些投影排在 $\widetilde b$ 之前。将它们移至末尾会产生符号 $(-1)^{mh}$，恰被前置系数的变化抵消。此时可用剪切变换消去它们的 $F$ 分量。由此在连续标架中证明了所述的转移规则，在 $h$ 发生跳跃的地方也成立。
+
+逐次扩大列表和一次性并入全部新增列给出相同的转移映射，因为各次提升只相差先前的核向量。置换附加参数同时作用于两个体积元。要比较两张列表，就把两者都添进去，即使列相同也各自保留一份。将三张列表同时并入，便得上循环恒等式。在任一坐标图内，改变上述标架所产生的因子等于核的换基行列式除以参数的换基行列式。
+\end{proof}
+
+在定义域和目标空间上变换坐标时，只要相应地传递各列与提升，上述构造就是自然的。更一般地，设 $D'I=JD$，其中定义域和目标空间上的连续线性映射分别诱导核与余核上的同构。列 $JC$ 可将 $D'$ 稳定化，而由核的正合列可知，$I\oplus1_F$ 识别两个稳定化后的核。因此，公式~\eqref{eq:abc-chart} 诱导的映射与上述两个同构在原行列式线上给出的映射相同。这就证明了这类识别组成的族的连续性。特别地，在局部平凡化中提升道路与同伦，便知定向二重覆盖上的沿路传递在固定端点的同伦下不变。
+
+\subsection{直和项与参数的次序}
+
+\begin{lemma}\label{lem:abc-order}
+给定指标分别为 $k_1,k_2$ 的有序算子对 $D_1,D_2$，采用乘积 $\detl D_1\otimes\detl D_2\to\detl(D_1\oplus D_2)$。在稳定化坐标图中，这一乘积由下式给出
+\begin{equation}\label{eq:abc-order}
+ (a_1\otimes f_1^*)\otimes(a_2\otimes f_2^*)
+ \longmapsto (-1)^{n_1 k_2}
+       (a_1\wedge a_2)\otimes(f_1\wedge f_2)^* ,
+\end{equation}
+其中 $a_i$ 是 $N_{i,F_i}$ 的标架，$f_i$ 是 $n_i$ 维空间 $F_i$ 的标架。这个乘积与稳定化的选择无关，满足结合律，且以可逆直和项为单位元。交换两个算子产生符号 $(-1)^{k_1 k_2}$。
+\end{lemma}
+
+\begin{proof}
+将第一张列表扩大 $m$ 列时，要让 $m$ 个提升越过 $k_2+n_2$ 个核向量，并让 $m$ 个参数越过 $n_2$ 个参数。指数 $m(k_2+2n_2)$ 的奇偶性恰好给出~\eqref{eq:abc-order} 中符号的变化。在右侧扩大时，两个列表的新增项原本就排在末尾。三个算子作乘积时，两种加括号方式所得的指数均为 $\sum_{i<j}n_i k_j$。可逆直和项对应空列表及零次的单位元。一次对调的符号指数为
+\[
+ (k_1+n_1)(k_2+n_2)+n_1n_2+n_1 k_2+n_2 k_1
+ \equiv k_1 k_2\pmod 2 .
+\]
+\end{proof}
+
+设定义域中实际出现的参数空间 $P$ 的维数为 $p$，置 $D^P(x,v)=Dx+Bv$。将其行列式线按 $\detl D\otimes\detl P$ 排列。取 $D$ 的稳定化空间 $F$，得到短正合列
+\[
+ 0\longrightarrow N_F(D)\longrightarrow N_F(D^P)
+                  \longrightarrow P\longrightarrow0 .
+\]
+解方程 $D_F(x,f)=-Bv$，用 $(x,v,f)$ 提升 $v$。在坐标图中，映射为
+\[
+ (a\otimes f^*)\otimes v\longmapsto
+     (-1)^{np}(a\wedge\widetilde v)\otimes f^* .
+\]
+事实上，增加 $m$ 列时，要将 $m$ 个提升与 $p$ 个参数提升交换，这便解释了符号的变化。等价地，可以从 $D\oplus(P\to0)$ 出发，沿直线逐渐引入 $B$。结合零点处的公式~\eqref{eq:abc-order} 和沿途提升的基，也得到上述映射。特别地，将第一段的参数移到有序对的末尾，产生符号 $(-1)^{p k_2}$。
+若 $D^P$ 是满射，则在~\eqref{eq:abc-chart} 中可直接选用 $P$ 作为 $D$ 的稳定化列表，再将对偶体积元作用于参数体积元。事实上，可令 $F$ 为 $P$ 的一个副本，并令 $C=B$。在分解
+\[
+ N_F(D^P)\longrightarrow\ker D^P\oplus F,\qquad
+ (x,v,f)\longmapsto\big((x,v+f),f\big),
+\]
+下，原来的核映到 $\ker D^P$ 上方的一个图像，而提升 $(0,v,-v)$ 在最后一个位置给出因子 $(-1)^p$。这就抵消了坐标图映射中的 $(-1)^{p^2}$。
+
+\subsection{有序检验与小误差}
+
+取带有序基的 $k+n$ 维空间 $T$。有界检验映射 $\ell:X\oplus F\to T$ 在 $N_F$ 上给出坐标，当且仅当下式为同构
+\[
+ \mathcal B=(D_F,\ell):X\oplus F\longrightarrow Y\oplus T
+\]
+事实上，可先解方程，再加上核中的元素进行调整。由于稳定化后的核有限维，能分离其上各点的一族泛函必包含对偶空间的一组基。记 $W t=\mathcal B^{-1}(0,t)$。$N_F$ 的检验标架就是 $T$ 的有序基在 $W$ 下的像。将 $\ell$ 换成另一组坐标检验 $\ell'$ 后，在新坐标中 $W$ 变为 $W(\ell'W)^{-1}$。因此，每次改变检验次序都要计入这一变换的行列式。
+
+\begin{lemma}[稳定化坐标图中的小误差]\label{lem:abc-inverse}
+设 $\|\mathcal B^{-1}\|\le M$。以下各直和均赋以和范数。在相同空间上另取一对有界算子 $\widehat{\mathcal B}=(\widehat D_{\!F},\widehat\ell)$，其中 $\widehat D_{\!F}(x,f)=\widehat D x+\widehat C f$。若 $\varepsilon=\|\widehat{\mathcal B}-\mathcal B\|$ 且 $M\varepsilon<1$，则线段 $\mathcal B_s=\mathcal B+
+s(\widehat{\mathcal B}-\mathcal B)$（$0\le s\le1$）上的映射都是同构，且
+\[
+ \|\mathcal B_s^{-1}\|\le\frac{M}{1-sM\varepsilon},\qquad
+ \|\mathcal B_s^{-1}-\mathcal B^{-1}\|
+       \le\frac{sM^2\varepsilon}{1-sM\varepsilon}.
+\]
+有序检验标架沿该线段传递稳定化后的行列式线。特别地，给定向量 $z$ 满足指定的检验值 $\widehat\ell z=t$，则有唯一的修正项，使修正后的向量属于新的稳定化核且检验值不变。修正项的范数至多为 $M\|\widehat D_{\!F}z\|/(1-M\varepsilon)$。
+\end{lemma}
+
+\begin{proof}
+用按范数收敛的几何级数求 $1+s(\widehat{\mathcal B}-\mathcal B)\mathcal B^{-1}$ 的逆。因此，第一行是满射，核为 $\mathcal B_s^{-1}(0,T)$。去掉有限个附加列后，所得算子为指标 $\dim T-\dim F$ 的 Fredholm 算子。这是因为将同构限制在定义域的有限余维闭子空间上，所得像闭且余维相同，而舍去 $T$ 分量的投影是指标为 $\dim T$ 的 Fredholm 算子。取有序基 $t_i$，则向量 $\mathcal B_s^{-1}(0,t_i)$ 给出~\eqref{eq:abc-chart} 中核的连续标架。修正项为 $-\widehat{\mathcal B}^{-1}(\widehat D_{\!F}z,0)$。
+\end{proof}
+
+用于拼接时，先识别各补全算子所在的空间，包括可能另加的可逆直和项。在这些坐标中，对有序直和应用引理，附加列与检验条件的列表均按各片段的顺序排列。在引理的范数假设下，所得定向就是先取乘积~\eqref{eq:abc-order} 再传递的结果。若 $M$ 有界且 $M\varepsilon$ 始终不超过某个小于一的固定常数，则估计一致。由凸性可知，在同一个逆算子估计所允许的范围 $\|\mathcal B'-\mathcal B\|<1/M$ 内，任意两条插值路径都在该范围内同伦。

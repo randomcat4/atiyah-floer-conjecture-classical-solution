@@ -1,0 +1,32 @@
+name: Mathematical Review / Potential Gap
+description: Report a mathematical question, potential gap, analytic/topological obstruction, or independent verification note
+title: "[REVIEW] §"
+labels:
+  - review
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Exact location (Section, Theorem/Lemma, Page, .tex line)
+      placeholder: "e.g., atiyah-floer-conjecture-zh.pdf p. 72, Theorem 6.22 (atiyah-floer-conjecture-zh-source/06.tex L1234)"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Potential mathematical gap
+        - Analytic / compactness / gluing / transversality question
+        - Orientation / sign / grading check
+        - External reference hypothesis check
+        - Independent verification note (PASS / comments)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Detailed mathematical description
+      description: Please quote the relevant step, equation, or external theorem number and explain the issue or verification result.
+    validations:
+      required: true

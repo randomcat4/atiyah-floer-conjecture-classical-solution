@@ -1,0 +1,714 @@
+\section{Conventions and scope of the comparison}\label{app:scope}
+
+Theorem~\ref{thm:main} concerns the ordinary group in
+\cite[Conjecture~5.9(i)]{daemi2017}. Its generators are free
+orbits, and its conclusion is an isomorphism of relatively graded
+rational vector spaces. An equivariant comparison would also
+have to account for the stabilizers and the module structure.
+Already in the ordinary setting the choice of coordinates for
+the cut and the stage at which one counts dimensions affect the
+statement. We examine these choices first, then give tests of
+the analytic and orientation conventions used in the comparisons.
+
+\subsection{Numerical conventions for the ordinary count}
+
+The effective circle and the dimension of the space being counted
+in Theorem~\ref{thm:ordinary} can be tested independently.
+
+\paragraph{Angle and moment.}
+In \cite[Definition~2.1, (2.3)]{daemi2017} the angular period must
+be specified together with the residue. For example, if one puts
+$\xi\,d\varphi$ on the punctured disk with $\varphi$ in radians
+and $\xi$ of eigenvalues $\pm 2\pi\mathrm i r$, the holonomy
+$\exp(-2\pi\xi)$ reaches $-I$ at $r=1/(4\pi)$ and $I$ at
+$r=1/(2\pi)$. At the latter radius the trivial tuple occurs with
+this residue. The periodic gauge $\exp(\varphi\xi)$ on the collar
+extends over the exterior by simple connectivity of $\SU$, giving
+a pure gauge representative. The residue torus fixes the tuple
+and the residue, so this convention loses freeness within the
+strict interval.
+
+Even with unit angular period there is a relative scale to fix.
+Consider simultaneously the unscaled negative Killing pairing, the residue moment, the function
+$r+|w|^2/2$ and the negative Euclidean form on the $w$-plane
+in \cite[\S2, (2.2)--(2.4), proof of Theorem~2.4]{daemi2017}.
+For $B(X,Y)=4\trc(XY)$ and
+$\xi=2\pi\mathrm i T$,
+\[
+ r^2=-\frac{\trc(\xi^2)}{8\pi^2},\qquad
+ \nabla_{-B} Q(\xi)=\frac{\xi}{32\pi^2r}
+     =\frac{1}{8\pi}\frac{\mathrm i T}{2r}.
+\]
+By the moment identity this is the generator of conjugation for the
+Hamiltonian $Q(\xi)=r$. It centralizes the residue, hence stays fixed
+along its flow. At any $0<r<\theta$ take a diagonal $T$, one pair of
+generators $\exp(-\pi\mathrm i T),P$ with $P\in\SU$ interchanging
+the eigenlines, and the rest identity. The commutator is
+$\exp(-2\pi\mathrm i T)$ and the common centralizer is $\{\pm I\}$.
+The conjugation flow has period $16\pi^2$, whereas at
+$|w|^2=2(\theta-r)$ the plane flow has period $2\pi$.
+The ratio $8\pi$ is irrational. Thus even arbitrarily near the cut
+the characteristic leaves of this product level fail to close.
+With the same pairing and level, the plane coefficient $-8\pi$
+of Theorem~\ref{thm:ordinary} gives the required circle.
+In the scale $c_0(-\trc)$ the orbit sphere of
+Proposition~\ref{prop:periods} has area $8\pi^2c_0\theta$, so writing
+its form as $2\theta\omega_0$ uses $\int\omega_0=4\pi^2c_0$.
+
+\paragraph{Dimension before the rotation quotient.}
+Suppose the zero-dimensional condition adjoining
+\cite[(5.11)--(5.13)]{daemi2017} is imposed on the space of
+\cite[Proposition~5.2(ii)]{daemi2017}, before taking the quotient. For free
+ends this would impose $\istr-1=0$, hence $\jstr=-2$.
+A regular nonempty space after translation already contains a
+three-dimensional orbit. Theorem~\ref{thm:exclusion} excludes
+even stable configurations of this index in an open class.
+
+For example, take the genus-two splitting of $S^3$ in
+Example~\ref{ex:threshold}. At zero displacement the only common
+representation is $\Triv$ by simple connectivity, with zero common
+tangent since $H^1(S^3;\lieg)=0$. Regularity for distinct labels
+is vacuous and the ordinary chain space is zero. The regular
+displacement in that example has a free label. The preceding
+dimension test would again give zero differential, now on a
+nonzero chain space. Thus this reading would already violate
+independence of displacement for a single splitting.
+
+\paragraph{The choice of charts.}
+The assertion in \cite[Proposition~5.2]{daemi2017} is the existence of a
+compactification. Theorem~\ref{thm:ordinary} supplies the ordinary
+count with a specific smooth choice in the dimensions of
+\cite[Remark~5.8]{daemi2017}. The construction in
+\cite[\S2.1]{daemi2022c} assumes transverse intersections, and
+the group action extension is formulated in \cite[Conjecture~6.9]{daemi2022c}.
+Comparison with a separately prescribed system of virtual
+perturbations would require a further oriented comparison compatible
+with the boundary products.
+
+\subsection{The radial coordinate at the infinity section}
+
+In the projectivized normal line, write $r$ for Hermitian length
+and $\alpha_N$ for the angular connection form of period $2\pi$.
+The profile $\varphi(r)=2-1/r$ for $r\ge2$ in
+\cite[\S3.2, p.~10]{daemi2022a} requires a change at infinity
+when $r$ denotes length. Indeed on a fiber take a unitary coordinate
+$z$ and write $1/z=t e^{i\psi}$. Then $t=1/r$ and
+\[
+ d(\varphi(r)\alpha_N)|_{\rm fiber}
+       =d\big(-(2-t)\,d\psi\big)=dt\wedge d\psi .
+\]
+This has density $1/t$ with respect to Cartesian area at $1/z=0$.
+A profile $\varphi(\infty)-a/(2r^2)$, $a>0$, gives
+$a t\,dt\wedge d\psi$ there. The construction in
+Subsection~\ref{sec:05-divisor} uses this quadratic behavior in
+the inverse radius, keeping the prescribed complex line and its
+fiber scaling.
+
+\subsection{The product and the determinant lines}
+
+\subsubsection{Periods and kernels on the open cylinder}
+
+With the boundary orientation and upward flow of
+Theorem~\ref{thm:sw-index}, take $u$ of degree one supported
+in a ball of $S^1\times\partial\Slab$ on a single face.
+The periodic connection $A^u$ constructed there, cut at zero,
+has action $-4\pi^2$. Its input cap is the trace loop and its
+output cap is constant. Thus the change of capped spectral flow
+is $-8$, the raw index is $-8+3=-5$ and $\iad=-11$.
+In this convention the term $8\deg u$ in
+\cite[Corollary~6.14(iii)]{salamon2008} requires a minus sign.
+This follows also from \cite[Theorem~6.11(i--ii), (77)]{salamon2008}.
+In the periodic calculation on \cite[p.~821]{salamon2008} one
+has $-\indop D_{1,\mathbb A^u}=-8\deg(1,\mathbb A^u)=8\deg u$.
+A periodic gauge extending this $u$ over $S^1\times\Slab$
+would give total boundary degree zero by Stokes.
+
+The same loop illustrates the critical-point hypothesis in the
+kernel statement of Theorem~\ref{thm:sw-linear}. Add to every
+member a fixed connection form in a disjoint interior ball, with
+two noncommuting curvature components at its center, prescribed
+by first jets. Every resulting connection has zero parallel
+algebra. The shifted flow of the loop is still $-8$. Indeed
+the periodic index is unchanged under the addition and a small
+constant shift. Equivalently, close the modified loop at zero by
+scaling the addition up and back along mutually reverse paths.
+If every Hessian on the modified loop were injective, compactness
+and the domain charts would give invertibility for a common
+small shift, contradicting the flow.
+
+The scalar estimates have their own end conditions. At the
+trivial constant connection two negative rates admit all parallel
+constants in the Neumann kernel. For the point problem of
+Theorem~\ref{thm:dirichlet} the trivial holomorphic bundle has
+the flat metric $\operatorname{diag}(e^a,e^{-a})$ with
+$a=e^{\pi s}\sin(\pi t)$. Indeed $a$ is harmonic and vanishes
+on both faces. This solution with identity boundary lies outside
+the uniformly equivalent class.
+
+There is also a product example with nonzero curvature. Choose a
+real eigenfunction $-\Delta_\Surf\phi=\lambda\phi$ with $\lambda>0$
+and take a zero as the mark $o$. Such a zero exists since $\phi$
+has mean zero. On the trivial holomorphic bundle set
+\[
+   b=e^{\sqrt{\pi^2+\lambda}\,s}\sin(\pi t)\phi,\qquad
+   K=\operatorname{diag}(e^b,e^{-b}).
+\]
+The function $b$ is harmonic on the product, so the Chern curvature
+is primitive of type $(1,1)$. Both face metrics and the marked metric
+are the identity, and all the holomorphic surface restrictions are
+trivial. The resulting strip is constant. Its bounded reconstruction
+is flat. The vertical curvature of $K$, however, has one diagonal
+entry $\bar\partial_\Surf\partial_\Surf b$, whose squared norm has
+divergent integral at the positive end because
+$\bar\partial_\Surf\partial_\Surf\phi\not\equiv0$. This illustrates the
+role of the end estimates in Theorem~\ref{thm:families}.
+
+\subsubsection{Evaluation at the marking and variation of the ranks}
+
+In a coordinate disk at $o$ take a smooth cutoff $b_\epsilon$
+equal to one for $r\le\epsilon^2$, zero for $r\ge\epsilon$ and
+with $|db_\epsilon|\le C/(r|\log\epsilon|)$ in between.
+Then $\|b_\epsilon\|_2=O(\epsilon)$ and
+$\|db_\epsilon\|_2^2=O(|\log\epsilon|^{-1})$. Multiplying by a
+fixed interior strip test and a nonzero matrix gives coefficients
+$a_z$ whose real unitary completions tend to zero in $H^1_\delta$
+while their evaluations in \eqref{s06:mark} stay fixed.
+At a free flat even the surface map $\Pi$ has no bounded extension
+to $L^2$. Apply \eqref{s06:slice} to $b_\epsilon B$ for a matrix
+$B$ with nonzero frame action. The left side would tend to zero
+and the right side is fixed and nonzero.
+
+Here is a family exhibiting an actual change of kernel and
+cokernel ranks in Set-up~\ref{setup:linearization-configurations}.
+Suppose there is a free label and take a point $x$ in its orbit.
+Choose holomorphic coordinates centered at $x$ diagonalizing
+the two real tangent planes. Since their intersection has
+dimension three and $3g>3$, one coordinate has planes
+$\RR,e^{i\alpha}\RR$ with $0<\alpha<\pi$. Take that coordinate
+first. For an interior point $p$ and $a=e^{\pi p}$ put
+\[
+     v(z)=\frac{e^{\alpha z}}
+        {(e^{\pi z}-a)(e^{\pi z}-\bar a)}\,e_1 .
+\]
+The face values lie in the two planes, the tails decay at rates
+$\alpha,2\pi-\alpha$ and there is one simple pole. In a small
+disk about $p$ make $v$ smooth and nowhere zero by turning on
+a second component before cutting the first off near the center.
+The matrix
+\[
+        A(z)=-\frac{(\partial_{\bar z}v)v^*}{|v|^2}
+\]
+is supported in that disk and satisfies $Av=-\partial_{\bar z}v$.
+
+Choose a cutoff $\chi$ equal to one on a larger disk and vanishing
+outside a compact interior patch. For small $c>0$ let the strip
+be given in the chart by
+\[
+        u(z)=c\chi(z)\bigl(\overline{z-p},1,0,\ldots,0\bigr).
+\]
+The support of $A$ maps into an embedded patch separated from
+the rest of the image outside the larger disk, by the second
+coordinate and injectivity where $\chi=1$. Choose a connection
+with holomorphic $(0,1)$ part whose sole nonzero coefficient
+on the chart near the image is $\Gamma_1\,du^1$ with
+$\Gamma_1(u(z))=A(z)/c$. A tubular extension with cutoff realizes
+this prescription, and affine patching extends the connection
+globally. Then $D_u v=0$ with recorded parameter zero, since
+$\partial_{\bar z}u^1=c$ on the support. Scale the chart
+expression for $u$ from zero to its given value, keeping the
+connection fixed. The constant recorded problem is invertible,
+and the index stays zero. Hence both ranks change. The strips
+have constant faces and admit the configuration lifts of
+Theorem~\ref{thm:families}.
+
+
+
+\subsubsection{Two conventions for the stabilization chart}
+
+In Appendix~\ref{app:linear} the denominator lists a basis $u$ of
+the kernel of the parameter map to the cokernel before the lifts
+$\widetilde b$ of a cokernel basis. One can instead use
+$(\widetilde b\wedge u)^*$ with no prefactor. If the list has
+length $n$ and the cokernel dimension is $h$, the two formulas on
+the same kernel and cokernel volumes differ by
+\[
+ (-1)^{nh+h(n-h)}=(-1)^h .
+\]
+Thus the conversion between the two realizations of the determinant
+line multiplies the pointwise symbol by $(-1)^h$. It is the identity
+at surjections. For instance, stabilize $D_t x=tx$ on $\RR$ by
+the column $1$. The continuous kernel frame is $(1,-t)$. At $t=0$
+the positive coordinate vectors of kernel and cokernel give the
+negative of this frame tensored with the dual parameter in
+\eqref{eq:abc-chart}, and the positive sign in the reversed order.
+
+\subsubsection{A period sign and changes of generators}
+
+The complement in Lemma~\ref{lem:period-sign} has an algebraic
+purpose. Put two generators in each of eight degrees, and let
+each successive block of a differential be
+$\left(\begin{smallmatrix}1&1\\-1&-1\end{smallmatrix}\right)$.
+Its square is zero. Negating the last block gives sign product
+$-1$ along the cycle through the first generators, whereas
+changes of generator signs have product $+1$. The map
+$\left(\begin{smallmatrix}-1&-2\\0&1\end{smallmatrix}\right)$
+in the source of the last block fixes the kernel spanned by
+$(1,-1)$ and negates the complement spanned by $(1,0)$.
+Together with the identity elsewhere it intertwines the two counts.
+
+\subsection{Filling and auxiliary ends}
+
+\subsubsection{Support and parametrization in the filling construction}
+
+The common compact support in Lemma~\ref{lem:image-steps} fixes
+the primitive on every end of the Lagrangian. To see the role of
+this normalization, take the fiber $L=\{q=0\}$ in $T^*S^1$ with
+$\lambda=p\,dq$ and symplectic form $d\lambda$. A Hamiltonian
+$F(p)$ constant near the two infinities has a compactly supported
+field. On the time-one image $q=-F'(p)$, oriented by increasing $p$,
+\[
+ \int_{\phi_1 L}\lambda
+       =-\int_\RR p F''(p)\,dp=F(+\infty)-F(-\infty).
+\]
+For Hamiltonian functions of common compact support,
+$\phi_1^*\lambda-\lambda$ has the compactly supported primitive
+$\int_0^1\phi_t^*(H_t+\lambda(X_{H_t}))\,dt$ by Cartan's formula.
+The two ends and their ordering are fixed. Thus unequal constants
+in the first construction obstruct realization of that image by
+a finite product as in the lemma.
+
+Even with common compact support the original time dependence can
+have infinite rank. Inside a coordinate box take $e^{tq_1}$ with
+smooth space and time cutoffs equal to one on a smaller box.
+Distinct times in the smaller interval give linearly independent
+functions there, by the Vandermonde determinant of their successive
+derivatives in $q_1$. Such an excursion followed by its reverse can
+precede a regular displacement, with time changes stationary at
+the joins. The final displaced sets are unchanged. The short graphs
+in Lemma~\ref{lem:image-steps} permit finite realization at the level
+of those sets.
+
+The fixed embeddings in Lemma~\ref{lem:surface-flow} also specify
+the topology of the estimates. Operator norm continuity on $L^2$
+under variation of a transverse pullback would already fail for
+translations of the circle. Translation by $\pi/n$ acts as $-1$
+on $e^{inz}$.
+
+\subsubsection{Spectral limits and the choice of weights}
+
+For the Neumann eigenvalue $\mu$ in Remark~\ref{rem:scalar-shift}
+an equal shift on the scalar and gradient slots would have
+eigenvalues $\delta\pm\sqrt\mu$. In either family of tuples there
+the first Neumann eigenvalue is positive off the limiting tuple,
+continuous by the variational principle and zero at the limit.
+Consequently this equal shift becomes singular at arbitrarily
+small positive rates. The opposite shifts in \eqref{ends:matrix}
+give the uniform bound of Lemma~\ref{prop:flat-end} at each fixed
+small positive rate.
+
+Two tests distinguish the inverse estimate in
+Theorem~\ref{thm:free-ends}(iii) from the index rule. On an exact
+neck of length $L$ at a reducible critical, let $\phi$ be a unit
+parallel scalar and take $0\ne\chi\in C_c^\infty(0,1)$. At weight
+one the fields $L^{-1/2}\chi(s/L)(0,\phi)$ have fixed nonzero
+$L^2$ norm, miss all core tests and have first-order images of
+norm $O(L^{-1})$.
+
+On an exact exterior free tail take unit Neumann eigenfunctions
+$\phi_L$ with $\mu_L\to0$ as above. In conjugated coordinates
+put $b_L=L^{-1/2}\chi((r-R_L)/L)\phi_L$ beyond all cutoffs.
+At rates $\delta_L\to0$ the first-order image of $(0,b_L)$ and
+the scalar gauge image of $b_L$ have respective $L^2$ norms
+\[
+ O(L^{-1}+\sqrt{\mu_L}+\delta_L),\qquad
+ O(L^{-2}+\mu_L+\delta_L^2),
+\]
+with zero Neumann datum. Both bounds tend to zero even for
+$\delta_L=L^{-1/2}$. For a test of the adjoint in the first row
+alone take a constant central limit and a unit form
+$b\in N_A\cap\mathcal E_A^\perp$. The field
+$L^{-1/2}\chi((r-R_L)/L)(b,0)$ is in the conjugated adjoint domain,
+misses the column images on the constant tail and has image of
+norm $O(L^{-1}+\delta_L)$. These are estimates for approximate
+null vectors.
+
+Finally the linear conjugation estimate following
+\eqref{ends:joined-estimate} uses the logarithmic slope of a
+neck weight. A lower bound on the weight also enters the nonlinear
+product estimate. In a unit box where the weight is comparable to
+$e^{-b_L}$, $b_L\to+\infty$, two fixed overlapping bumps multiplied
+by $e^{b_L}$ have bounded weighted norms but their product has
+weighted norm of order $e^{b_L}$. Uniform bounds for the derivatives
+of the logarithm preserve this calculation in each fixed order.
+
+\subsubsection{Fixed supports and stationary tests}
+
+The openness argument in Lemma~\ref{lem:solution-control} uses
+a common neighborhood on which the proposed tests vanish. Smooth
+convergence of profiles alone gives weaker control. For example,
+let $b(x)=e^{-1/x^2}$ for $x\ne0$, $b(0)=0$, and take
+$\chi\in C_c^\infty((1/2,2))$ with $\chi(1)=1$. Each
+$b(x)\chi(nx)$ vanishes near zero and the sequence tends smoothly
+to zero, yet its ratio to $b$ at $1/n$ is one.
+
+Annihilation of a stationary test involves a time integral.
+For disjoint translates $b,b_n$ of a nonzero compactly supported
+smooth function, $b-b_n$ pairs to zero with $b+b_n$ while the two
+local pairings are $\pm\|b\|_2^2$. This explains the use of the
+original obstruction in Lemma~\ref{lem:survival} before adjoining
+any stationary columns.
+
+\subsubsection{Action on an auxiliary cylinder}
+
+On a full auxiliary cylinder $\RR\times M$ with the stationary
+filling potential one also has $E\in4\pi^2\ZZ_{\ge0}$. Use
+temporal gauge and write the path as $\mathcal T C(s)$. By
+\eqref{eq:filling-action} its action is
+\[
+               -\int_\RR\left(\int_M
+                      \langle\dot C\wedge F_C\rangle\right)ds .
+\]
+The traces of $C$ extend as ordinary flats, and its two limits
+are flat connections.
+Subtract from the Chern--Simons integral of each slice the same
+integral for a flat extension of its trace. Two such extensions differ by a
+gauge equal to identity at the boundary. Thus the result is
+defined modulo $4\pi^2$ by the relative degree calculation in
+Proposition~\ref{prop:diagonal}. Along a local path of extensions
+the boundary variations cancel and the derivative is the negative
+of the action density. At both limits the difference is zero
+modulo periods. Since the stationary energy equals the action,
+this gives the claimed period. In \eqref{eq:regularity-loss}
+the total loss already includes all energy escaping on these ends.
+
+\subsection{The ordinary closed theory}
+
+\subsubsection{Conventions for the closed cylinder}
+
+These comparisons concern \cite[arXiv v2]{daemi2026} and
+\cite[arXiv v3]{miller2025}. We use the group assertion of
+\cite[Corollary~7.2]{daemi2026} in the convention of
+\eqref{s09:descent}. For equal signatures the products are
+unobstructed by \cite[Definition~3.27]{daemi2026}, as on p.~78
+there. The summary on p.~12 interchanges the two alternatives.
+
+\paragraph{The gradient at a critical.}
+In \cite[pp.~23--24, (3.9), p.~26]{daemi2026} the displayed
+positive perturbing gradient is subtracted. Applied literally
+to the function added to Chern--Simons, this gives
+$(F_C-\tau_p(C))^+=(-2\tau_p(C))^+$ on a constant critical tail.
+For $\tau_p(C)\ne0$ the residual lies outside the decaying
+target. Replacing the potential by its negative in both the
+functional and that prescription leaves the discrepancy.
+The sum in \cite[(4.1)]{miller2025} has the required cancellation.
+The individual terms can have infinite cylinder $L^2$ norm.
+
+Nonflat criticals can occur even when the displaced set is unchanged.
+Given a free label, insert in the construction of
+Theorem~\ref{thm:filling} a short autonomous step and its inverse
+on successive collar intervals. Use the same lifted Hamiltonian
+with opposite signs, with nonzero differential at the relevant
+free boundary class. The two transformations cancel on connections.
+In the first interval the critical in normal gauge has mixed spatial
+curvature $dx\wedge\lambda(x)X$ for the lifted Hamiltonian field
+$X$ and time density $\lambda$. This is nonzero where the
+projected velocity is nonzero, and the perturbing form cancels it.
+The subsequent stationary addition preserves this germ.
+
+\paragraph{Weights and translations.}
+The factor $e^{-\delta\tau}$ in \cite[p.~23]{daemi2026} belongs
+in the description of the space. Using it as multiplier in the
+norm would allow constant remainders at fixed ends. For pullback
+by $s\mapsto s+t$, transport from zero to $-t$ in the old
+connection in the formula on p.~26 would also fail gauge
+covariance. A gauge may be identity at $0,-t$ and arbitrary at
+$t\ne0$, whereas the translated frame must transform by its
+value at $t$. For the pullback of \cite[Definition~2.9]{miller2025}
+the density at $s$ is the old density at $s+t$, so its center
+moves toward $-\infty$ as $t$ increases.
+
+\paragraph{Periods and grading.}
+For the pairing $c_B\langle\, ,\,\rangle$ the gradient
+$*_\Closed F$ fixes the primitive on a lift up to an additive
+constant. Its period is $4c_B\pi^2$, and the full squared norm
+in \cite[Proposition~4.2]{miller2025} has period $8c_B\pi^2$.
+The printed $64\pi^2$ increment there would require $c_B=8$,
+whereas the $8\pi^2$ primitive period in
+\cite[Definition~4.12]{miller2025} would require $c_B=2$ and
+give the $16\pi^2$ increment for ideal energy on p.~49.
+Definition~4.12 also reverses the endpoint order of
+Proposition~4.2. The degree calculation uses the drop and the
+relative charge in Section~\ref{sec:16-comparison}.
+
+For the homological grading difference of \cite[p.~142]{miller2025}
+the lift at a base orbit $\rho$ is $i(a)=\mathrm{gr}(a,\rho)$.
+Indeed $\mathrm{gr}(\rho,a)-\mathrm{gr}(\rho,b)
+=-\mathrm{gr}(a,b)$ by additivity, so the lift on p.~141 has the
+opposite difference. The dimension after translation is
+$d_a+\widetilde k-1$, as in \cite[Theorem~6.17(5)]{miller2025}
+and p.~142 there. For the boundary exponent $d+1$ in
+\cite[Propositions~5.8 and~5.16]{miller2025} one uses the
+\emph{reduced} total dimension $d$ of the first piece. On free
+ends this gives $d_a+k_1$, in agreement with
+\cite[Proposition~3.35(i)]{daemi2026}.
+
+\subsubsection{Product operators in the orientation calculation}
+
+On a trivial constant cylinder the ordinary scalar Laplacian
+on decaying functions has two moment conditions on each parallel
+line. Indeed $-f''$ pairs to zero with $1$ and $s$ by integration
+by parts. The extended domain in Lemma~\ref{s09:indices} is
+important in interpreting the ordinary Coulomb decomposition
+of \cite[pp.~45, 107--108]{miller2025}.
+
+For the compact pieces in \cite[p.~110]{miller2025} the
+projections must be read using the decaying half-lines of
+Lemma~5.4 there. For $\partial_s+\mathcal H$ with increasing
+coordinate, prescribing the negative projection at the input
+and positive projection at the output of a constant compact
+cylinder would admit the following sequence. Take positive
+unit eigenvectors of eigenvalues $\rho\to\infty$, multiply by
+$e^{-\rho s}$ starting at $s=0$, cut off before the output,
+and normalize in $H^1$. Both prescribed traces vanish and the
+$L^2$ errors tend to zero. Weak convergence to zero contradicts
+a Fredholm estimate. Lemma~\ref{s09:seams} uses the complementary
+projections for the cores.
+
+In the real reference rows of
+\cite[Definition~5.11, p.~121]{miller2025} the outward signs of
+the weights in source and target are printed as
+\[
+          (+,-)\to(+,+),\qquad (-,-)\to(-,+),\qquad
+                         (-,+)\to(-,+).
+\]
+In the first two rows take $\chi(s)\sin(s)\,ds$, supported on
+the positive end with $\chi=1$ far out. Its scalar derivative
+lies outside the indicated target. Matching the weights within
+each row gives a single scalar derivative on the product.
+For $++$, mixed signs and $--$ its kernel and cokernel dimensions
+are respectively $(0,1),(0,0),(1,0)$, by integration and duality.
+Thus the two $H^0$ terms after \cite[Definition~5.14]{miller2025}
+do not give the intermediate cokernel on this product. The
+reference factors computed in Section~\ref{sec:16-comparison}
+use the target rates on both sides of each row.
+
+The compact-support argument of
+\cite[Lemma~5.10]{miller2025} also requires care at a stationary
+end. If its constant spatial perturbation derivative is nonzero,
+translate a compact time bump times a spatial vector of nonzero
+image to disjoint slabs, normalizing by the inverse weight.
+These inputs are bounded in $H^1_\delta$ and their outputs have
+pairwise disjoint supports with equal positive $L^2_\delta$ norm.
+Lemma~\ref{s09:charge} uses compact time bands for the local
+exchange and trivial exterior models on the capped product.
+
+\subsubsection{A charge-one return on the round three-sphere}
+
+The regularity and compactness cutoffs in
+Section~\ref{sec:16-comparison} differ even on an integral homology
+sphere. We give an example for the closed cylinder with the unit
+round metric on $S^3$.
+
+First take the zero potential. The only critical is $\Triv$,
+nondegenerate normally. In fact all cylinders are regular, and
+the following estimate also applies to any fixed smooth cylinder
+function scaled by a sufficiently small $\varepsilon$. For a
+first-row annihilator $v$ in unweighted pairing,
+$w^{-1}v\in L^2$, write
+\[
+ d_\Xi^{+*}v=-K_\Xi^*v,\qquad
+ \|K_\Xi\|_{L^2(S^3)\to L^2(S^3)}+\|F_\Xi^+\|_\infty
+                      \le C|\varepsilon|
+\]
+with the slice operator norm uniform in time. This follows from
+unitarity and the perturbed equation. The scalar splitting of
+Lemma~\ref{s09:indices} reduces the question to such self-dual
+$v$. Local order-one regularity follows by ellipticity with
+$K_\Xi^*v$ in $L^2$ on bounded slabs. The cylinder is conformally
+flat of scalar curvature six. For compactly supported self-dual
+$\psi$ the Weitzenb\"ock formula
+\[
+       2d_\Xi^+d_\Xi^{+*}=\nabla_\Xi^*\nabla_\Xi+2+
+                                         \{F_\Xi^+,\,\cdot\,\}
+\]
+gives $(2-C'|\varepsilon|)\|\psi\|_2^2
+\le 2\|d_\Xi^{+*}\psi\|_2^2$. Take
+$\psi=\chi_R f v$ with $f=e^{-\delta\sqrt{1+s^2}}$ and $\chi_R$
+equal to one on $[-R,R]$ and zero off $[-2R,2R]$, with bounded
+derivative. The time factors commute with $K_\Xi^*$.
+Since $fv\in L^2$ and $|f'|\le\delta f$, exhaustion gives
+\[
+ (2-C'|\varepsilon|)\|fv\|_2^2
+                    \le 2(C|\varepsilon|+\delta)^2\|fv\|_2^2 .
+\]
+Small $\delta,|\varepsilon|$ force $v=0$. Higher orders follow
+by elliptic gain.
+
+Identify the cylinder conformally with $\mathbb H\setminus\{0\}$
+by $x=e^s\omega$. Fix $|x_0|=1$ away from the direction of
+the base point and set $y=x-x_0$. For $\rho>0$ take
+\[
+ A_\rho=\frac{\operatorname{Im}(\bar y\,dy)}{\rho^2+|y|^2},
+ \qquad
+ F_\rho=\frac{\rho^2\,d\bar y\wedge dy}{(\rho^2+|y|^2)^2}.
+\]
+The curvature identity follows by differentiating, using
+$dy\,\bar y=d|y|^2-y\,d\bar y$. In the ordered quaternion
+coordinates the $i$ component of $d\bar y\wedge dy$ is
+$2(dx^0\wedge dx^1-dx^2\wedge dx^3)$ and the others are cyclic.
+Thus $F_\rho^+=0$. Since $\langle i,i\rangle=2$, the energy
+measure in our units is
+\[
+       \frac{24\rho^4\,d^4x}{(\rho^2+|y|^2)^4},
+ \qquad
+       E=48\pi^2\int_0^\infty\frac{r^3\,dr}{(1+r^2)^4}=4\pi^2 .
+\]
+At zero the Euclidean form is smooth and on spheres at infinity
+it tends to $\omega^{-1}d\omega$, giving exponential limits
+representing $\Triv$. Consequently $\widetilde k=8$ and $k=5$
+by Lemmas~\ref{s09:indices} and~\ref{s09:charge}. The sphere
+index difference in the exchange is unchanged by deformation of
+the model metric. Equivalently one may deform the metric on
+$S^3$ keeping the two trivial models shifted below the nonzero
+gaps, possible since $H^1(S^3;\RR)=0$ throughout.
+
+As $\rho\downarrow0$ all the energy concentrates at $x_0$.
+Bounded translations retain an atom after taking a subsequence.
+Translations tending to either infinity rescale the distance of
+the center from zero and the scale by the same factor, giving
+zero curvature in the limit on compact subcylinders. There is
+no nonconstant smooth translated limit. Hence the space of
+broken nonconstant levels in
+\cite[Definition~3.14, Proposition~3.15]{daemi2026} fails to
+be compact in this class, within the stated bound $i(\zeta)\le7$.
+Adding a frame leaves the curvature argument unchanged.
+
+The same example admits a nonzero perturbation in the completion
+of \cite[\S3.1]{miller2025}. Take two thin loops with common
+germ and disjoint remote arcs in a ball whose closure misses
+$x_0$ in $S^3$. Use a nonnegative invariant function supported
+near a noncommuting pair and positive there. Prescribing transports
+on the remote arcs gives a connection at which the disk integral
+is positive. For a small nonzero coefficient the sole critical
+is still $\Triv$ by \cite[Lemma~3.3]{miller2025} and the unchanged
+germ there. On this ball in the cylinder
+\[
+       |F_\rho|_{\rm cyl}\le
+                  C\rho^2 e^{2s}(1+e^{2s})^{-2} .
+\]
+Indeed the squared Euclidean distance to $x_0$ is bounded below
+by a positive multiple of $1+e^{2s}$. Radial gauge in the ball
+makes all sampled holonomies uniformly close to the identity
+for small $\rho$. The perturbation and its derivatives vanish
+on the family, and the preceding estimate for annihilators
+applies at every solution.
+
+With ideal energy normalized by charge, the limit is a constant
+connection with a marked unit in the sense of
+\cite[Definitions~4.13 and~4.16]{miller2025}. Its frame is unique
+modulo parallel gauges, so the rotation action fixes the ideal
+class. Here $d_a=0$ and $\widetilde k=8\le10-d_a$. Thus the
+absence of bubbling in \cite[Corollary~4.22]{miller2025} and
+freeness on the compactification in
+\cite[Theorem~6.17(8)]{miller2025} cannot extend through that
+entire range. This class lies beyond the retained boundary
+relations of \cite[Lemma~4.10, \S4.3]{daemi2026}.
+
+\subsection{Regularity at the limiting motion}
+
+The integer in \eqref{eq:abc-loss} can be positive even at
+$\jstr_*=0$ if an interval has regular endpoint motions and a
+singular interior motion. We give an example with fixed end lifts.
+
+Take the free point $x=(E,[f])$ in the genus-two construction of
+Example~\ref{ex:threshold}, and write $q:\Rep^*\to\Red$ for
+reduction. Reserve successive time slots in the lifts by smooth
+reparametrization. In Darboux coordinates at $qx$ adapted to the
+reduced Hermitian tangent space and the lower Lagrangian plane,
+postcompose the lower displacement by a cutoff quadratic flow
+rotating one complex coordinate through $-8\pi b(s)$. Here $b$
+is a smooth step from zero to one. Use the lift of
+Proposition~\ref{prop:lift}. This fixes $qx$ and at the right
+equals the identity on a small reduced ball. Make all remaining
+intersections transverse away from a smaller ball and apply the
+graph perturbations flat at the intersections in the proof of
+Theorem~\ref{thm:regular}. Turn these changes on by a step in
+further time slots. They fix $qx$ with identity derivative throughout.
+Both limiting displacements are now regular. Take a common $V$
+containing the supports, free labels and a neighborhood of $x\Rot$.
+
+For this motion $u_0=x$ is a solution since the whole fiber over
+$qx$ is retained. At $x$ each tangent plane is the orbit tangent
+plus the horizontal lift of its reduced plane, using the orthogonal
+complement of the complexified orbit. The lower positive real frame
+has complex determinant winding $-4$ in increasing $s$. The upper
+plane is unchanged, and we may use identical end paths. The winding
+calculation of Lemma~\ref{lem:abc-periods} gives
+$\jstr(u_0)=-8$ and $\istr(u_0)=-5$. Even adding one parameter
+leaves negative index.
+
+Allow a simple pole of $E$ in one line at $y\ne o$, then modify
+back retaining the tautological line over the sphere of lines at
+$y$. As in Example~\ref{ex:threshold}, a positive subline $M$ of
+the enlarged bundle would give a nonzero map $M(-y)\to E$,
+so all modified fibers are semistable. The frame at $o$ is
+unchanged. Lemma~\ref{lem:product-mod} gives second Chern number
+one, hence area one for this holomorphic sphere
+$v:\mathbb P^1\to\Full$. Choose $v(0)=x$ at the original fiber
+image. For small nonzero real $\eta$ put
+\[
+ v_\eta(z)=v\left(\frac{\eta}{\sinh(\pi(z-\mathrm i/2))}\right).
+\]
+The denominator is a local coordinate at its unique zero in the
+strip. In a small coordinate disk inversion and rescaling cover
+the sphere outside a disk shrinking to zero. Off this neighborhood
+the derivatives are $O(|\eta|e^{-\pi|s|})$. Thus the area tends to
+one concentrated at $\mathrm i/2$. The face denominators are
+$\mp\mathrm i\cosh(\pi s)$, so the traces extend smoothly through
+$\eta=0$ with exponential tails.
+
+To restore the flat traces use the moment map $\mu$ near $x$,
+with $\Rep=\mu^{-1}(0)$ there. Solve
+\[
+ \bar\partial h=0,\qquad
+ \mu(v_\eta\cdot\exp h)|_{t=l}=0,\quad l=0,1 ,
+\]
+where the complex group acts on the frame on the right.
+Take $h$ in $H^4_\delta(\Band,\mathfrak{sl}_2(\CC))$ plus a cutoff
+outgoing constant in $\lieg$, with $0<\delta<\pi$. At $(\eta,h)=(0,0)$
+the boundary derivative in $h$ kills $\lieg$ and is an isomorphism
+on $\mathrm i\lieg$ by the orbit metric and freeness. Lift arbitrary
+$H^{7/2}_\delta$ imaginary traces in disjoint collars by Sobolev
+extension. The remaining operator with real traces is invertible
+onto $H^3_\delta$ by the mode calculation in
+Lemma~\ref{lem:regular-index}. Nonzero modes have gap $\pi$.
+The zero mode integrates from the input with the total integral
+as output constant, the remainder bounded by exponential convolution.
+Only the traces of $v_\eta$ enter the implicit equation. Thus $h_\eta$
+depends smoothly on $\eta$ in these spaces and is $O(|\eta|)$.
+Translating the input traces in $s$ and using uniqueness identifies
+the translated solution, giving the same dependence for longitudinal
+derivatives of every order. Holomorphicity gives the transverse ones.
+
+Now $u_\eta=v_\eta\cdot\exp h_\eta$ is holomorphic in $\Full$ with
+free flat traces and limits $x$ and a point of $x\Rot$. Its limiting
+area measure is unchanged, since the frame change is uniformly
+$O(|\eta|)$ from identity, $\|dh_\eta\|_2=O(|\eta|)$, and the action
+is smooth on a compact neighborhood of the sphere. In the reserved
+time slots append small lifted Hamiltonians sending $qx$ to
+$q u_\eta(s,l)$ on each face. Indeed evaluation of a composition of
+cutoff coordinate flows at $qx$ is submersive in their times at zero.
+Take a smooth local section with value zero there. The added terms
+depend smoothly on $\eta$ through zero with all mixed derivatives
+decaying exponentially in $|s|$, since the limiting real rotation
+disappears on reduction. Thus the end lifts are fixed and the
+corrections satisfy $Q_\eta\to Q_0$ by dominated convergence.
+Equation~\eqref{eq:motion-periods} gives
+\[
+ \jstr(u_\eta)-\jstr(u_0)
+     =8\big(E(u_\eta)+Q_\eta-Q_0\big)\longrightarrow8 .
+\]
+Integrality gives $\jstr(u_\eta)=0$ for small nonzero $\eta$.
+Extend this family on each side by smooth cutoff interpolation
+to regular endpoint motions supplied by Lemma~\ref{lem:abc-motion-reg}.
+The limit at the interior parameter zero has $N=1$.

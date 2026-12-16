@@ -1,0 +1,1586 @@
+\section{Hamiltonian transversality and exclusion of the divisor}\label{sec:04-regular}
+
+We use the integrable structure $\Jcut$ of Theorem~\ref{thm:cut}.
+Hamiltonian variations of the two boundaries on the reduced space
+will give regular data for this fixed equation. Once a regular
+displacement is given, the estimate excluding the divisor will use
+only its stated regularity. The estimate compares the area of an
+entire configuration with the areas of the open strips obtained by
+dividing the limiting frames.
+
+\subsection{The displaced loci and the strip index}
+
+Write $q:\Rep^*\to\Red$ for the quotient and $\omega$ for the
+wedge form of Notation~\ref{not:surfaces}.
+
+\begin{proposition}\label{prop:lift}
+For every displacement $H$ the sets $L_l(H)$ are compact embedded
+Lagrangians diffeomorphic to $\SU^g$ for all strict radii. The displacements
+lift to invariant Hamiltonian isotopies supported in the free locus away
+from $\Divi$, with the same displaced flat loci in $\Full$.
+\end{proposition}
+
+\begin{proof}
+The surface group surjects onto each free handlebody group.
+Restriction embeds $\SU^g$ by word maps with a left inverse of the
+same kind. At zero residue these are the based holonomies in
+Theorem~\ref{thm:cut}. The holonomy families have locally constant
+transitions in the spatial variables and give local families of
+flat connections on a fixed bundle by transport along parameter
+rays. On a handlebody the wedge pairing of two flat variations is
+closed, so its integral on the boundary vanishes. Choose parallel
+frames over the marked disk and its collar, so this disk contributes
+zero to the pairing. This proves isotropy of the extending loci
+and hence the Lagrangian assertion by their dimension $3g$. The
+same disk computation on arbitrary flat variations gives
+\[
+                4\pi^2\Kform|_{\Rep^*}=q^*\omega .
+\]
+
+For $\xi\in\lieg$ the right action gives $d_A\xi$. Pairing against
+a flat variation $\alpha$ and integrating by parts with decreasing boundary
+angle gives $4\pi^2\Kform(d_A\xi,\alpha)=-2\pi\langle\xi,\mathrm i\dot T\rangle$.
+Thus at a free point the differential of the residue is onto by
+nondegeneracy of the form and independence of the three orbit
+vectors. Here $T\Rep^*$ is the symplectic orthogonal of the orbit
+tangent, and the orbit is the kernel of the restriction, proving
+nondegeneracy of $\omega$.
+
+The inverse image of the compact support is compact by local products
+with $\Rot$. Near it choose an invariant tubular retraction $p$ to
+$\Rep^*$ and an invariant cutoff $\chi$ equal to one near that
+preimage, supported compactly in the tube in the free part of
+$\Full$. Use the Hamiltonian for $\Kform$ given there by
+\[
+             \frac{\chi}{4\pi^2}\,(H_l^{\rm ham}\circ q\circ p)
+\]
+and extended by zero. Invariance preserves zero residue and the
+form identity projects the flow to the prescribed one. It carries
+full orbits to full orbits and fixes nonfree points. This gives
+exactly $L_l(H)$, independently of the radius.
+\end{proof}
+
+\begin{definition}\label{def:regular}
+For transverse reduced intersections call the components of
+$L_0\cap L_1$ \emph{labels} and denote the component of label $a$
+by $\Orbit a$. Put $m_a=\dim\Orbit a$. Use the equation
+\[
+ u_s+\Jcut(u)u_t=0\quad\text{on }\Band,\qquad u(\cdot,l)\in L_l .
+\]
+For a strip with exponential point limits in $\Orbit a$ at $-\infty$
+and $\Orbit b$ at $+\infty$, let $\istr$ be the real Cauchy--Riemann
+index with tangent boundary values, using $H^1_\delta\to L^2_\delta$
+for small positive $\delta$ with two independently moving limits.
+Set $\jstr=\istr-m_a$.
+
+A displacement is \emph{regular} if the reduced intersections are transverse,
+the full intersection is clean with isolated free orbits and the transverse
+point $\Triv$, and every exponential holomorphic strip in $\Full$ between
+distinct labels has surjective linearization in these spaces.
+\end{definition}
+
+\begin{lemma}\label{lem:regular-index}
+Suppose $L_0,L_1$ meet cleanly in isolated free orbits and the
+transverse point $\Triv$. For a smooth strip in $\Target$ with these
+boundaries and exponential limits use a Hermitian connection and
+the end motions of Definition~\ref{def:regular}. Then
+$\nabla_s+\Jcut\nabla_t$ is Fredholm $H^k_\delta\to H^{k-1}_\delta$
+with the same kernel and naturally isomorphic cokernels for $k=1,4$
+and all small positive weights. The index $\jstr$ is homotopy invariant
+with moving ends, adds on concatenation and gains $2c$ on inserting a
+sphere of tangent Chern number $c$.
+\end{lemma}
+
+\begin{proof}
+Fix the connection. We compute the index by separating boundary
+winding from the contribution of the real end modes. At a
+holomorphic strip we can take the Kähler connection, for which
+this operator is the linearization.
+
+\smallskip\noindent\emph{Boundary winding.}
+Orient the $L_l$. On each $\Orbit a$ choose positive orthonormal
+frames $e_\ell,e^{\mathrm i\beta_\ell}e_\ell$ of $TL_0,TL_1$,
+transported by rotations on free orbits. Indeed the product of the
+plane conjugations (second after first) is unitary and inverted by
+the first. Its eigenspaces admit bases real for the first plane, giving
+angles $\beta_\ell=\alpha_\ell+\pi k_\ell$ with $0\le\alpha_\ell<\pi$
+half the eigenarguments and $k_\ell\in\ZZ$. Write $K_a$ for the sum
+of the $k_\ell$ and $m_a=\dim\Orbit a$ for the number of zero angles
+modulo $\pi$.
+
+For a strip from $a$ to $b$ use $e^{\mathrm i t\beta_\ell}e_\ell$ on
+the adjoined end intervals and join by positive orthonormal frames
+along each face. Changing a joining frame by an oriented real orthogonal path
+preserves its complex determinant. Let $\mathfrak w$ be the
+winding of the resulting boundary determinant in a unitary
+trivialization extending over the rectangle. It adds on
+concatenation by cancellation of the common edge. It vanishes
+on paths in a label independent of $t$ by transport of the end
+frames. To see the sign of sphere insertion, extend the boundary
+determinant to a section transverse to zero and nonvanishing on
+a small interior disk where the map has been made constant.
+Its signed zero count is $\mathfrak w$. After insertion keep this
+section on the exterior. On the new disk the prescribed boundary
+section extends over the complementary constant cap, so the
+additional zero count on the disk is exactly $c$.
+
+Subtract $2\mathfrak w$ from one outgoing integer $k_1$
+to kill the winding, using that the outgoing edge runs upwards.
+Now the frame extends. Indeed contract successive columns in
+unit spheres of dimension at least three, lifting the contractions
+by local orthonormal completion until only the determinant remains.
+On tails project the limiting face bases onto the actual tangent
+spaces and orthonormalize. Interpolate these exponentially small
+corrections to the identity across face collars before extending
+over the compact remainder.
+
+\smallskip\noindent\emph{Mode count.}
+Use superscripts $-,+$ for the corrected end data. Take $\delta$
+below $\pi$, the decay rate and every nonzero $|\pi h-\alpha_\ell^\pm|$,
+$h\in\ZZ$. With ends fixed, weight conjugation gives real traces and
+columns $\partial_s+\mathrm i\partial_t+b_\ell(s)$ with tail values
+$b_\ell^\pm=-\beta_\ell^\pm\mp\delta$, modulo decaying multipliers
+compact $H^1\to L^2$ by truncation. Conjugate reflection to period
+two gives the real basis $e^{-\mathrm i\pi ht}$ with frequency norm
+for $H^1$. For $\partial_s+c_h$, $c_h=\pi h+b_\ell$, large modes
+are invertible by integration from $-\infty$ for $h>0$, from $+\infty$
+otherwise. For large $|h|$ the integral kernel is bounded by
+$e^{-\pi|h||s-s'|/2}$. Convolution bounds $|h|$ times the $L^2$
+norm by a constant times the forcing norm, controlling the
+$t$ derivative. The equation then controls the $s$ derivative.
+For other modes variation of constants
+leaves a free value at zero precisely on half-lines with $c_h^-<0$
+on the left or $c_h^+>0$ on the right. Matching costs one equation
+even without free values (test with the image of a half-line cutoff
+equal to one at zero). Thus each index is
+$\mathbf1_{c_h^-<0}-\mathbf1_{c_h^+<0}$. The negative frequencies satisfy
+\[
+\begin{array}{c|cc}
+       &\alpha_\ell^\pm=0 & 0<\alpha_\ell^\pm<\pi\\ \hline
+ \pi h-\beta_\ell^-+\delta<0 & h<k_\ell^- & h\le k_\ell^-\\
+ \pi h-\beta_\ell^+-\delta<0 & h\le k_\ell^+ & h\le k_\ell^+
+\end{array}
+\]
+Subtracting the counts with a common low cutoff gives fixed-limit
+index $K_a-K_b+2\mathfrak w-m_a$, where $K_a,K_b$ use the original
+integers. Restoring the $m_a+m_b$ independent cutoff columns gives
+\[
+ \istr=K_a-K_b+2\mathfrak w+m_b,\qquad
+ \jstr=K_a-K_b+2\mathfrak w+m_b-m_a .
+\]
+All end terms in $\jstr$ telescope. In particular constant strips
+have $\jstr=0$. The winding is unchanged in families using the
+transported end frames, proving the asserted homotopy and sphere
+rules.
+
+\smallskip\noindent\emph{Orders and weights.}
+The gradient estimate by the principal part follows by reflection and
+Fourier transform. For a solution $v$ with $H^3$ forcing, apply it to
+longitudinal difference quotients of $\partial_s^{p-1}v$, which preserve
+real traces. Bounded coefficient derivatives give successively
+$\partial_s^p v\in H^1$ for $p=1,2,3$.
+The equation recovers normal derivatives. Cutoff columns have smooth
+exponentially decaying images. Thus the higher range is the lower range
+intersected with $H^3_\delta$, identifying cokernels by density.
+Inclusion from a larger small weight into a smaller one injects
+kernels and surjects on cokernels by target density. Equality of
+the indices makes both maps isomorphisms.
+\end{proof}
+
+\subsection{Existence with the complex structure fixed}
+
+\begin{theorem}\label{thm:regular}
+There are arbitrarily small regular displacements. Their supports on
+$\Red$ can be confined to a compact neighborhood of the original
+reduced intersection inside any given neighborhood of that intersection.
+After transversality of the reduced intersections has been achieved, the
+further perturbations can be flat to infinite order there.
+For the strips in Definition~\ref{def:regular} one may equivalently
+fix the incoming point and allow independent outgoing rotation.
+\end{theorem}
+
+The difficulty with a stationary displacement is that it changes
+a trace at every visit to the same reduced point. We construct
+perturbations for which a strip with distinct labels has an
+embedded projected boundary arc isolated from the rest of that
+face. We then show that exact variations on this arc detect the
+entire cokernel.
+
+\subsubsection{Intersections and local Hamiltonian variations}
+
+A nonfree representation has commuting image. If it belongs to
+both original loci, the two extensions have image in this same
+abelian subgroup, by surjectivity from the surface groups.
+They glue to a representation of $\Closed$, hence are trivial since
+$H_1(\Closed;\ZZ)=0$. Common tangents at $\Triv$ similarly give
+additive homomorphisms into $\lieg$ and vanish. Thus $\Triv$ is
+a transverse isolated intersection. The displacements fix a
+neighborhood of the nonfree set, so the remaining intersection
+is compact in the free part. Its image in $\Red$ is compact, and
+the reduced branches are closed there.
+
+Take finitely many cutoff coordinate functions with Hamiltonian
+fields spanning near the reduced intersection, supported in a
+compact neighborhood inside the prescribed open set. Vary one
+branch by composing their flows with small time parameters.
+Evaluation is submersive in the parameters along the original
+incidence and remains so for all new incidences when the parameters
+are small, by compactness and separation outside that neighborhood.
+The incidence is therefore a smooth finite-dimensional manifold.
+By Sard's theorem the regular values of its projection to the
+parameter space are dense. At such a value the reduced branches
+are transverse. The resulting finite intersection lifts to clean
+free orbits since $\ker dq$ is precisely the orbit tangent.
+This argument applies also to already displaced loci. If
+there are no free intersections, the condition on strips between
+distinct labels is vacuous.
+
+At a free intersection the orbit tangent $P$ is isotropic and
+the holomorphic right action of $\mathrm{PSL}(2,\CC)$ on frames
+has tangent $P\oplus\Jcut P$. Choose a complex transversal at one
+point. Acting on it by a small right-$\Rot$-invariant neighborhood
+of $\Rot$ in $\mathrm{PSL}(2,\CC)$ gives holomorphic product
+coordinates near the orbit. Indeed the differential is invertible
+all along the orbit. Colliding points in shrinking products would
+limit along subsequences to the same group element by compactness
+and freeness, contradicting a local inverse.
+
+Let $\Pi$ be the holomorphic projection to the transversal. On
+$\Rep^*$ the moment equation gives
+\[
+ T\Rep^* = P\oplus(P\oplus\Jcut P)^\perp
+\]
+for the Kähler metric, writing $P$ pointwise for the orbit tangent.
+Thus $\Pi$ on $\Rep^*$ has kernel $P$ in its differential and
+maps the orthogonal summand complex linearly onto the transversal.
+It induces coordinates on a reduced ball in $\Red$ with Kähler
+form $\omega$, by Proposition~\ref{prop:lift}. Using a local
+section of $q$ and its $\Rot$-saturation, shrink the closed ball
+so that its full flat inverse image lies in the product.
+The two local reduced branches $C_0,C_1$ are transverse
+Lagrangians, in particular totally real.
+
+Use disjoint balls of this kind. In each, vary the two reduced
+branches independently by graphs of $df$ in cotangent coordinates
+$(q',p')$ for $\sum_j dq'_j\wedge dp'_j$. To obtain the coordinates,
+identify covectors with normals by metric duality followed by
+the complex structure. The normal exponential then matches the
+forms on all vectors along the zero section. Radial homotopy of
+their difference gives a primitive vanishing quadratically there.
+For the linear interpolation of the forms, flow the field whose
+contraction is minus this primitive. On a smaller tube the flow
+exists to time one, fixes the zero section and makes the pullback
+constant.
+
+Use smooth $f$ flat at the center and off an interior subdisk of
+the branch. A Hamiltonian $-f(q')$ with compact cutoff equal to
+one near the swept graphs has time-one image $p'=df(q')$.
+A sufficiently small $C^2$ bound preserves exactly the intersection
+points and their transversality, by uniform local invertibility at
+the centers and compact separation elsewhere. For a postcomposition
+flow $\psi_t$ of $K_t$ the new Hamiltonian is
+\[
+                   K_t+H_l^{\rm ham}(t,\cdot)\circ\psi_t^{-1}.
+\]
+Thus the changes can be arbitrarily small and flat at the
+intersections as Hamiltonians. Denote the parameter space of these
+graph functions by $\mathcal P$. It is Baire and second countable,
+being open in a closed subspace of a finite product of smooth
+function spaces on compact disks. Work on smaller balls about the
+centers where both punctured branches lie over the movable regions
+for every parameter in $\mathcal P$.
+
+\begin{lemma}[Avoidance of complex curves]\label{geom:arc}
+For a residual subset of $\mathcal P$, no regular arc of either
+punctured branch in these smaller balls lies on a nonsingular
+complex curve in the transversal.
+\end{lemma}
+
+\begin{proof}
+Let $\zeta$ be a component of the ball
+chart or $-\mathrm i$ times one. Fix a closed rectangle $I+\mathrm i I_1$
+strictly inside a disk in the $\zeta$-plane. Test whether a holomorphic
+graph of prescribed sup bound over the disk meets the displaced
+branch in a fixed compact coordinate box projecting into the
+movable punctured base at $\zeta=x_{\rm re}+\mathrm i x_{\rm im}$
+for every $x_{\rm re}\in I$ and some $x_{\rm im}\in I_1$ depending
+on $x_{\rm re}$. Rational boxes, disks, nondegenerate intervals
+and integer sup bounds on the graphs give
+countably many tests using a countable atlas. They detect every
+such arc. One can choose the component so that its real part has
+nonzero derivative on a subarc. The complex curve is then a graph
+over a disk and, after restriction, the subarc supplies a hit at
+each real coordinate of a rectangle. Each test is closed. Montel's
+theorem gives one limiting graph by subsequential compact convergence,
+and compactness of the box and $I_1$ supplies a limiting hit separately
+for each real coordinate. Only the hits must lie in the box.
+
+For a $C^k$ neighborhood of $f$ take $N$ equally spaced midpoints
+$x_n$ in $I$ with spacing $\Delta_x$. Let $\varphi(q')$ be $\Re\zeta$
+on the old graph, extending the coordinate smoothly from near the box.
+For $m=3g-3$, $\gamma=N^{-M}$, $M>\max(k,2)$, add to $f$
+\[
+ \sum_{n=1}^N\beta(q')\chi((\varphi(q')-x_n)/\Delta_x)\,a_n\cdot q',
+ \qquad a_n\ \text{independent and uniform in }[-\gamma,\gamma]^m .
+\]
+Take $\beta$ supported in the punctured disk and one near the projected
+box, $\chi$ supported in $(-1/3,1/3)$ and one on $[-1/5,1/5]$.
+The bands in the old coordinate $\varphi$ are disjoint, so the
+$C^h$ changes are $O(\gamma N^h)$. At a new hit over $x_n$ in
+the fixed box the graph displacement is $O(\gamma N)$, giving
+$|\varphi-x_n|=O(\gamma N)=o(\Delta_x)$. For large $N$ both
+cutoffs of the $n$th term are identically one there, so the new
+point satisfies exactly $p'-df(q')=a_n$.
+
+On the rectangle the bounded holomorphic graphs are uniformly
+Lipschitz and have an $\epsilon$-net of size at most
+$\exp(C\log^2(1/\epsilon))$. Indeed normalize to the unit disk,
+truncate Taylor series after $O(\log(1/\epsilon))$ terms and
+mesh the bounded coefficients at scale $c_0\epsilon$. Geometric
+summation on the smaller rectangle bounds the total error.
+For a net element at $x_n$, mesh $I_1$ at scale $\epsilon$.
+Smoothness of $p'-df(q')$ on a slightly larger box then confines
+$a_n$ to at most $C/\epsilon$ balls of radius $C\epsilon$.
+All these constraints for the net element are independent, so the
+probability of passing the test is at most
+\[
+    \exp(C\log^2(1/\epsilon))
+        \big(C\epsilon^{m-1}\gamma^{-m}\big)^N .
+\]
+Since $m=3g-3>1$, take $\epsilon=N^{-A}$ with $A(m-1)>Mm$.
+The bound tends to zero, while the $C^k$ cost tends to zero.
+Each test thus defines a nowhere dense set. Taking the complement
+of their union on both branches gives the assertion.
+\end{proof}
+
+\subsubsection{Separation of a projected boundary arc}
+
+Fix data satisfying Lemma~\ref{geom:arc}. Take an exponential
+$\Jcut$-strip $u$ in $\Full$ between distinct labels. At least
+one end is free. Put a free end at $+\infty$, using $z\mapsto i-z$
+and exchanging faces if necessary, where $z=s+it$. In the product
+chart of that end let $v=\Pi u$, with the reduced limit at $0$,
+and keep the notation $C_0,C_1$ for the perturbed branches.
+
+\begin{lemma}[An isolated visit]\label{geom:visit}
+On the lower face there is an interval on which $x(s)=v(s,0)$
+is an embedding into $C_0\setminus\{0\}$, and an open
+$Q\Subset C_0\setminus\{0\}$ meeting this arc such that every
+lower visit to $q^{-1}(\overline Q)$ occurs in the interval.
+\end{lemma}
+
+\begin{proof}
+The set of lower visits to the full flat inverse image of a small
+closed ball about $0$ is closed and bounded below, since this
+inverse image is compact in the chart and misses the other limit.
+Neither at a finite return to $0$ nor near the positive end can
+$v$ vanish as a germ. Such vanishing would propagate by holomorphic
+uniqueness along the connected part of the lower edge in the chart.
+At a finite endpoint the trace would lie on the compact central
+orbit inside the chart, allowing further continuation, in conflict
+with the lower bound on visits.
+
+\smallskip\noindent\emph{Leading term at the end and at each return.}
+At any finite return $s_*$ pull back by $z\mapsto s_*-e^{-\pi z}$.
+The two edges of this tail map to the two half diameters
+of an upper half disk. Smoothness at $s_*$ gives exponential
+convergence to zero with all derivatives, now with both traces
+on $C_0$. Use unitary coordinates at zero. At the end straighten
+the transverse branches by inverting the sum of their graph
+parametrizations over the two tangent planes. At a return
+straighten just $C_0$. Both changes have derivative identity
+at zero. The changed map $y$ solves $y_s+A_0y=Ey$ with
+$A_0=\mathrm i\partial_t$ and $\partial_s^h E=O(e^{-\rho s})$
+for all $h\ge0$ at a decay rate $\rho>0$ of $y$ with all derivatives.
+Indeed factor $y$ from the complex structure error by radial integration
+and use decay of $y_t$. On the straight traces $A_0$ is symmetric with
+real orthonormal modes $e^{-\mathrm i\lambda t}e_\ell$,
+$\lambda=\pi k_{\rm F}-\alpha_\ell$, $k_{\rm F}\in\ZZ$, by the plane
+decomposition and reflection of Lemma~\ref{lem:regular-index}.
+At a return all angles vanish, so the spectrum includes zero.
+No whole slice of $y$ vanishes, by interior uniqueness for $v$.
+In the real slice $L^2$ inner product, symmetry of $A_0$ and
+the equation give
+\[
+ \Lambda=\frac{(A_0y,y)}{\|y\|^2},\qquad
+ \Lambda'=\frac{-2\|(A_0-\Lambda)y\|^2+2((A_0-\Lambda)y,Ey)}{\|y\|^2}
+ \le \tfrac12\|E\|_\infty^2 .
+\]
+Thus $(\log\|y\|)'=-\Lambda+O(e^{-\rho s})$ is bounded below.
+
+Suppose $y,y_s,y_{ss}=O(e^{-rs})$ in slice norm, initially with
+$r=\rho$. Differentiating the equation up to twice in $s$ gives
+forcings $O(e^{-(r+\rho)s})$ since all differentiated coefficients
+keep their original decay. Put $R'=r+\rho/2$. For each of these
+equations split the modes into three groups.
+\begin{itemize}
+\item Integrate $\lambda\ge R'$ forward from a fixed slice $s_0$.
+The evolution has norm at most $e^{-R'(s-s_0)}$ on this subspace,
+and convolution with the forcing gives $O(e^{-R's})$.
+\item Integrate $\lambda\le0$ backwards from infinity, using
+decay of the solution. The evolution norm is at most one, also
+on the zero modes at a return. This part is $O(e^{-(r+\rho)s})$.
+\item For $0<\lambda<R'$ there are finitely many modes.
+Multiplication by $e^{\lambda s}$ and integration give a constant
+times $e^{-\lambda s}$ modulo $O(e^{-(r+\rho)s})$. The constants
+for the differentiated solutions are obtained by multiplication
+by $-\lambda$ at each step, by the equation.
+\end{itemize}
+If all the constants vanish we can increase $r$ to $R'$.
+Indefinite iteration would contradict the lower bound on
+$(\log\|y\|)'$. Thus there is a least exponent with nonzero
+coefficient. The equation recovers one $t$ derivative of the
+remainders for $y$ and $y_s$ in $L^2$, hence the estimates
+hold uniformly up to both edges by $H^1([0,1])\subset C^0$.
+Undoing the straightening yields
+\[
+ \begin{aligned}
+ v(z)&=e^{-\lambda z}c+o(e^{-\lambda s}),\\
+ v_s(z)&=-\lambda e^{-\lambda z}c+o(e^{-\lambda s}),
+ \end{aligned}
+ \qquad \lambda>0,\quad c\ne0 .
+\]
+Each sufficiently far tail is immersed and misses $0$. On each
+edge a real component is strictly monotone, giving an embedded
+trace.
+
+\smallskip\noindent\emph{Propagation of a repeated arc.}
+Finite returns form a compact discrete set. Take closed half disks
+around them, immersed off their centers with each half diameter
+embedded. By compactness below the embedded end, a smaller ball
+misses the semicircle images and receives lower visits only from these
+diameters and the embedded end. Take the far tail inside it.
+
+Suppose one half diameter shares an open subarc with the far
+lower trace. Use a complex coordinate regular along a shorter
+subarc to express both images as graphs up to a common smooth
+arc in the coordinate plane. If the domains lie on opposite
+sides, the graphs glue holomorphically across it. This contradicts
+Lemma~\ref{geom:arc} on $C_0$. If they lie on the same side,
+extend their difference by zero. In both cases equal traces cancel
+the boundary term of the distributional $\bar\partial$ equation.
+In the second case uniqueness gives interior agreement.
+
+Consider the image of this compact return half disk in the ball
+off $C_0$. It is closed analytic there. All preimages of such a
+value are interior regular points, finite by compactness. After
+shrinking about the value, their local holomorphic branches
+exhaust the image by the same compactness. In the open far tail
+let $Z_0=v^{-1}(C_0)$. Near any of its points it lies in a
+smooth real curve. Indeed immersion and total reality make the
+pullback of at least one real defining function regular. No
+interval of the curve lies in $Z_0$, by Lemma~\ref{geom:arc}
+applied to the immersed interior complex image, which misses $0$.
+Thus the complement is dense and connected. In sufficiently small
+rectangles straightening the curve, the two sides communicate
+through a gap and every point of the complement on the curve
+joins a side. Hence the closures of two parts of a separation
+could meet nowhere and would separate the whole open tail.
+
+On this complement the inverse image under $v$ of the return
+image is a closed analytic subset containing an open set by
+interior agreement. It is the whole complement by the identity
+theorem. Compactness of the return image now puts the upper trace
+in that image as well. This trace is a regular arc in $C_1$
+disjoint from $C_0$ by transversality in the chosen ball. The
+finite union of local closed holomorphic branches covering a
+short upper arc must contain a subarc in a single branch. This
+contradicts Lemma~\ref{geom:arc} on $C_1$.
+
+The finitely many closed conditions of matching the half diameters
+therefore have empty interior on the far lower trace. Choose an
+unmatched visit and remove a small embedded interval about it
+from the compactified lower edge. The remaining compact image
+misses the entire orbit of that visit. Shrinking a reduced
+neighborhood $Q$ of the visit proves the lemma.
+\end{proof}
+
+\subsubsection{Exact variations and the cokernel}
+
+\begin{lemma}\label{geom:detect}
+For a strip as in Lemma~\ref{geom:visit}, allowing graph variations
+on the isolated face makes the linearization onto. Finitely many
+smooth graph variations suffice at both orders of
+Lemma~\ref{lem:regular-index}.
+\end{lemma}
+
+\begin{proof}
+We keep the face order used for the isolated interval.
+The linearization $D_u$ is the Kähler connection operator, equal to
+$\partial_s+\mathrm i\partial_t$ in holomorphic coordinates. The fields
+$W_0=u_s$ and $W_1,W_2,W_3$ of a rotation basis along $u$ solve the
+homogeneous equation with tangent traces and allowed limits. For real
+$\psi\in C_c^\infty(\RR)$ put
+\[
+ F_\psi(z)=\frac1\pi\int_0^\infty
+ \frac{\psi(\log\varrho/\pi)}{\varrho-e^{\pi z}}\,d\varrho .
+\]
+Its imaginary traces are $\psi,0$ by the Poisson kernel. For
+smoothness integrate derivatives onto the numerator and subtract
+its local constant part symmetrically in the real integral. Expansion
+at zero and infinity gives real limits with errors of rate $\pi$.
+Thus $F_\psi W_d$ solves the interior equation with allowed
+independent limits and a changed trace on the isolated face.
+Multiplication by $i$ here means application of $\Jcut$.
+
+Take a smooth test field $\xi$ supported in a small half disk on
+this arc, with arbitrary trace. Shrink so that its trace projects
+inside $Q$ in Lemma~\ref{geom:visit}. For
+$g_\theta=\Kform(\cdot,\Jcut\cdot)$ write on the lower edge
+\[
+ \xi\equiv\Jcut\Big(V+\sum_{d=0}^3 b_d(s)W_d\Big)\pmod{TL_0},
+ \qquad V\in TL_0,\qquad V\perp W_d .
+\]
+This uses the Lagrangian splitting and the independence of the
+$W_d$ along the arc. Indeed $dq(W_0)=x'\ne0$ and the others
+span the vertical tangent. Inverting their Gram matrix gives
+smooth coefficients $b_d$ supported inside the isolated interval,
+so extension by zero gives $b_d\in C_c^\infty(\RR)$.
+
+Contraction of $\Jcut V$ with $4\pi^2\Kform$ on $TL_0$ gives
+$-4\pi^2g_\theta(V,\cdot)$. This covector annihilates the orbit
+directions and therefore descends along the projected arc to a
+covector on $C_0$. Since it also kills $x'$, it is $dH'$ there
+for some $H'\in C_c^\infty(Q)$ vanishing on the arc. In coordinates
+$(s,y)$ with arc $y=0$, take the linear function of $y$ with the
+specified coefficients times a cutoff. The removal of $W_0$ lets
+us choose this primitive with zero restriction along the whole arc.
+
+Vary $f$ by $\delta f=-H'$ in the graph base coordinates.
+Contraction of the graph velocity with the cotangent form on
+the graph is $-d\delta f=dH'$. By Proposition~\ref{prop:lift}
+its lift has contraction $-g_\theta(V,\cdot)$ with $\Kform$ on
+$TL_0$, hence normal class $\Jcut V$. The support affects no
+other visits. Consequently the field
+\[
+       \widetilde\xi=\xi-\sum_{d=0}^3 F_{b_d}W_d
+\]
+has precisely the allowed varied trace and $D_u\widetilde\xi=D_u\xi$.
+
+An annihilator of the enlarged image in the $L^2_\delta$ dual
+thus annihilates $D_u\xi$ for unrestricted tests in this half disk.
+Absorb the weight and target pairing into its coordinate
+representative and extend by zero across the edge. By the test
+identity this extension solves $(-\partial_s+i\partial_t)\eta=0$
+in distributions on a full disk. It is antiholomorphic by interior
+regularity and vanishes on an open half disk. Holomorphic coordinate
+charts and uniqueness propagate vanishing through the strip.
+The fixed-data range is closed of finite codimension, so the
+enlarged image is onto and finitely many graph directions suffice.
+Their columns are smooth with exponential decay, hence the order
+comparison in Lemma~\ref{lem:regular-index} applies to the
+enlarged operator as well.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:regular}]
+It remains to impose surjectivity simultaneously for all
+strips between distinct labels. For each positive rational weight consider
+the smooth zeros over parameters satisfying Lemma~\ref{geom:arc}
+for which this weight is sufficiently small, in particular below
+the decay rate of the strip, $\pi$ and the nonzero frequency gaps.
+At each such zero choose the finite directions of
+Lemma~\ref{geom:detect} and work on an open neighborhood in the
+full parameter space.
+
+Use $H^4_\delta$ exponential
+charts with each boundary totally geodesic at its face by normal
+reflection symmetry. Insert independent cutoff rotations at free ends,
+then the lifted graph flows relative to the reference flows in disjoint
+face collars. These are flat relative to identity at the limits.
+Differentiation gives precisely the varied traces. The equation into
+$H^3_\delta$ is smooth in maps and finite parameter directions with
+derivatives continuous in the smooth data. Indeed $H^3,H^4$ are
+algebras on unit rectangles by $H^2\subset C^0$. The limiting equation
+vanishes, so Taylor expansion leaves a decaying factor carrying the
+weight. Recording parameters, limits and the map minus cutoff limits
+in weighted $H^4$ gives second countability, embedding $\Target$ by
+finitely many chart cutoffs and cutoff coordinates.
+
+At the chosen zero split off the kernel and a complement of
+the range of the fixed-data operator. Solve the range equation
+for the variable in a kernel complement by implicit inversion.
+The inverse at the center gives a uniform contraction after
+shrinking the product neighborhood. We are left with an equation
+$\Psi(f,\kappa)=0$ in a finite-dimensional cokernel, with $\kappa$
+in the kernel. Its derivative in the selected parameter directions
+is onto at the center by elimination, hence remains onto in the
+product neighborhood, including over parameters failing the arc
+conditions. At a zero, surjectivity for fixed data is equivalent
+to surjectivity of $\partial_\kappa\Psi$.
+
+Restrict to a smaller closed kernel ball. Parameters with a zero
+there where $\partial_\kappa\Psi$ fails to be onto form a relatively
+closed set by compactness of this ball. On each finite-dimensional
+slice through a nearby parameter parallel to the selected directions,
+the zero set on the larger open ball is a smooth manifold. Regular
+values of its projection to the slice are dense by Sard's theorem,
+and precisely at regular values all the corresponding kernel
+derivatives are onto. Thus the bad set is nowhere dense in the
+parameter neighborhood, and also in $\mathcal P$. For each weight
+choose a countable subcover by the smaller chart interiors of the
+zeros under consideration. Avoid the resulting nowhere dense sets
+for all rational weights together with the exceptions in
+Lemma~\ref{geom:arc}. Baire's theorem gives such parameters in
+every neighborhood. Each required strip is covered for some
+weight, hence is regular at every sufficiently small weight by
+Lemma~\ref{lem:regular-index}. This proves existence with the
+asserted support and flatness.
+
+Finally at any solution with free incoming point we can subtract
+from each variation the infinitesimal global rotation giving its
+incoming value. The operator image is unchanged, and the outgoing
+value is allowed to move independently. At $\Triv$ the end tangent
+space is zero. If a full outgoing Lie algebra parameter is
+recorded there, its cutoff rotation field already belongs to
+the decaying domain because the action fixes $\Triv$. This
+extra column changes the index of the enlarged domain by three
+and leaves the range unchanged. The index $\istr$ counts only
+the actual tangent spaces of the two limiting orbits. The range
+equivalence holds for any given displacement with these
+intersections.
+\end{proof}
+
+\subsection{Classes of strips for a prescribed displacement}
+
+From now on fix any regular $H$ in the sense of
+Definition~\ref{def:regular}. The arc conditions above served
+only to construct such data. We first compute the class of a
+smooth strip, before imposing the holomorphic equation.
+
+\begin{proposition}\label{prop:classes}
+For each label $a$ fix a smooth reference
+strip $\gamma_a$ in $\Full$ from $\Triv$ to $\Orbit a$ with exponential
+ends, constant for $\Triv$. Put $r_a=\jstr(\gamma_a)$ and
+$e_a=\int_{\gamma_a}\Kform$, using the moving-end index also for
+smooth strips. For $V=\Full,\Target$ the class in
+$H_2(V,L_0\cup L_1;\ZZ)$ classifies smooth exponential strips with the
+given labels up to homotopy allowing limits to move in the labels.
+Homotopies extend continuously over the compactified ends.
+In $\Target$ the classes from $a$ to $b$ are parametrized by $(n,d)\in\ZZ^2$,
+with $d$ the intersection with $\Divi$. The classes admitting
+representatives in $\Full$ are exactly those with $d=0$. The coordinates add at matching labels, and
+\[
+ \jstr=r_b-r_a+8n+4d,\qquad \int u^*\Kform=e_b-e_a+n+\theta d .
+\]
+The residue of $r_a$ modulo eight is independent of the reference.
+\end{proposition}
+
+\begin{proof}
+We use integral homology throughout the proof.
+
+\smallskip\noindent\emph{The fibers of the boundary word.}
+On $M=\SU^{2g}$ let $F$ be the product of commutators, the boundary
+word up to inversion. By Theorem~\ref{thm:cut}, $\Full$ is the region
+where the eigenangle of $F$ divided by $2\pi$ is below $\theta$.
+For $P'=ACA^{-1}$ and $F_1=P'C^{-1}$,
+\[
+ \dot F_1 F_1^{-1}=(1-\operatorname{Ad}_{P'})\dot A A^{-1}
+ +(\operatorname{Ad}_A-\operatorname{Ad}_{F_1})\dot C C^{-1}.
+\]
+An annihilator is fixed by $P'$ and satisfies
+$\operatorname{Ad}_{A^{-1}}\xi=\operatorname{Ad}_{F_1^{-1}}\xi
+=\operatorname{Ad}_C\xi$. Thus it is fixed by $AC$, hence by
+$(P')^{-1}AC=A$ and by $C$. A nonzero annihilator forces
+both into a circle, implying $F_1=1$. Wherever $F\ne1$ some
+commutator differs from one, so $F$ is submersive there.
+All fibers are connected and nonempty. For $F_1=k$ possible $C$
+satisfy $\Re C=\Re(kC)$ in unit quaternions, a great sphere or all of
+$\SU$. Conjugators from $C$ to $kC$ form a coset of its connected
+centralizer. For $F$ prescribe the first $g-1$ outputs freely.
+Each projection has connected fibers over a connected base and compact
+domain, so a separation would project to one. This gives connectedness
+also over the cutting conjugacy sphere, hence of $\Divi$.
+
+\smallskip\noindent\emph{Absolute classes.}
+The connected fiber $F^{-1}(-1)$ has codimension three with
+normal orientation induced from $\SU$. Flowing down the
+normalized eigenangle above $\theta/2$ retracts both $\Full$
+and $M\setminus F^{-1}(-1)$ onto the same closed sublevel.
+Use minus the gradient divided by its squared norm, for which
+the flow exists across every compact intermediate band.
+Paths and filling disks in $M$ can be moved off the omitted fiber
+by general position relative to their boundaries. Likewise loops in
+$\Target$ can be moved off $\Divi$. Indeed for small variations by
+cutoff vector fields spanning the target tangents at potential hits,
+the incidence has dimension below the parameter dimension in
+each case. Since $M$ is simply connected, this proves simple
+connectivity of $\Full$ and $\Target$. Thus for either choice
+of $V$ the Hurewicz map $\pi_2(V)\to H_2(V)$ is an isomorphism.
+
+For $M$ relative to the complement of the fiber the degree-three group
+is $\ZZ$. Excision to the oriented normal bundle shifts cells by its
+rank, identifying normal disks along edges. Coordinate three-spheres
+with remaining entries $1$ generate $H_3(M)$ and miss the fiber.
+Consequently $H_3(M)$ maps to zero in the relative group,
+and $H_2(M)=0$. The boundary homomorphism gives
+$H_2(\Full)\simeq\ZZ$. On it $c$ identifies the group with
+$4\ZZ$ by Proposition~\ref{prop:periods}, including the sphere
+with $c=4$. In particular inclusion into $\Target$ is injective on
+$H_2$. The normal disk calculation for the connected divisor
+and $H_1(\Full)=0$ now give
+\[
+       0\longrightarrow H_2(\Full)
+       \longrightarrow H_2(\Target)
+       \xrightarrow{\ d\ }\ZZ\longrightarrow 0 .
+\]
+Thus $(n,d)=((c-2d)/4,d)$ are integral coordinates by
+Proposition~\ref{prop:periods}. At each $d$ the first coordinate
+can be changed by any integer by adding open spheres.
+
+\smallskip\noindent\emph{Relative classes and moving points.}
+Each $L_l\simeq(S^3)^g$ by Proposition~\ref{prop:lift}. Cover the
+union by enlarging each side by a small tube of the intersection
+in the other. The intersection of the enlargements retracts onto
+$L_0\cap L_1$ by the two tubular contractions. Mayer--Vietoris
+therefore embeds $H_2(L_0\cup L_1)$ in $H_1(L_0\cap L_1)$,
+a finite group since each free label is a copy of $\Rot$.
+Its image in the torsion-free group $H_2(V)$ is zero. Hence
+$H_2(V)$ injects into $H_2(V,L_0\cup L_1)$.
+
+Adjoining the ends using $s=\pm1/x$ near $x=0$ is smooth
+by exponential decay. Cut off tails in coordinates straightening both clean branches
+(add parametrizations over common coordinates, subtract the shared
+parametrization once and add a linear complement). Match endpoints by
+inserting paths in labels independent of $t$. These added strips
+have zero relative class and zero adjusted index, including for
+loops of rotations. Reference strips exist since we can join
+$\Triv$ to a point of $\Orbit a$ by a path in each $L_l$ and
+fill the resulting loop in $\Full$.
+
+Homotope corresponding face paths relative to endpoints in each simply
+connected $L_l$. These homotopies and the two strips give a sphere on
+a box boundary with constant end faces, representing their relative
+difference. For equal classes the sphere is null by injectivity and
+$\pi_2(V)\simeq H_2(V)$, so filling the box gives a homotopy.
+Smooth fillings relative to faces follow by flattening normally on edge
+collars, extending constantly on face collars and smoothing in interior
+charts. Conversely insert any sphere on a collapsed interior disk.
+This gives precisely a translate of $H_2(V)$.
+
+Compare a strip from $a$ to $b$ with $\gamma_a$ reversed
+followed by $\gamma_b$. Reversal changes the signs of the area
+and of $\jstr$ by the winding calculation. The difference sphere
+gives unique coordinates $(n,d)$ relative to this reference.
+The open spheres account for precisely $d=0$, and the intermediate
+references cancel under concatenation. By Lemma~\ref{lem:regular-index}
+the index difference is $2c=8n+4d$. The face homotopies have
+zero area by the Lagrangian condition, so the area difference is
+$n+\theta d$ by Proposition~\ref{prop:periods}. This proves the
+formulas, the independence modulo eight, and uniqueness of an open
+class for specified labels and index.
+\end{proof}
+
+In particular, with homological degree $-r_a\bmod 8$ at label
+$a$, an open strip of index $\jstr$ lowers degree by $\jstr$
+modulo eight.
+
+\subsection{Excluding the divisor}\label{sec:05-divisor}
+
+A strip in the cut records a surface bundle and a projective frame.
+The part of its area determined by the bundle can be measured
+even when the frame drops rank. This will allow us to remove
+contacts with $\Divi$ while keeping the given boundary conditions.
+Frame rotations preserve $\Jcut$ by holomorphicity of the frame
+action, and preserve $\Kform$ by equivariance of the cut.
+
+\subsubsection{Relative surface charge}
+
+For a rank-two bundle $V$ on $Y_2\times\Surf$ with $Y_2$ an oriented
+surface, write $B_\nabla$ for the connection induced by $\nabla$ on
+$\mathfrak s_V=\operatorname{End}_0 V$. Use the base orientation first
+and set
+\begin{equation}\label{eq:surface-charge}
+ \surfcharge(V,\nabla)=\frac1{32\pi^2}\int_{Y_2\times\Surf}
+                           \trc_{\mathfrak s_V}(F_{B_\nabla}\wedge F_{B_\nabla}).
+\end{equation}
+Expanding left minus right multiplication on all matrices and
+dropping the scalar summand gives
+\[
+ \trc_{\mathfrak s_V}(\operatorname{ad}X\operatorname{ad}Y)
+       =4\trc(XY)-2\trc X\,\trc Y .
+\]
+For determinant-one connections the integral is therefore
+$\int\trc(F_\nabla\wedge F_\nabla)/(8\pi^2)$.
+
+\begin{lemma}[Relative surface charge]\label{lem:surface-charge}
+On a fixed bundle over a compact base with boundary, prescribe the
+flat vertical connections of $\mathfrak s_V$ at the boundary.
+Then $\surfcharge$ is independent of the extending connection. This also holds
+over $\Band$ for exponential convergence to the same pullbacks
+in fixed end charts.
+
+For a smooth disk $u$ in $\Target$ with boundary in $\Rep$ take
+the surface family $V_u$ of Proposition~\ref{prop:periods}, using the
+flat framed boundary values to prescribe the vertical connections.
+Then
+\begin{equation}\label{eq:charge-period}
+       \surfcharge(V_u)=A(u)-\theta d(u),\qquad
+       A(u)=\int u^*\Kform,\qquad d(u)=\Divi\cdot u.
+\end{equation}
+There is a smooth closed two-form $\tau$ on $\Target$, zero near
+$\Rep$, integrating to $d$ on these disks and on closed cycles.
+\end{lemma}
+
+\begin{proof}
+Interpolate two extending connections affinely in the fixed
+bundle. The induced connections $B_t$ satisfy
+\[
+ \partial_t\trc(F_{B_t}\wedge F_{B_t})=
+                         2d\trc(\dot B_t\wedge F_{B_t}).
+\]
+On a side $\dot B_t$ has only a base component. Since that
+side has only one base direction, only vertical curvature could
+contribute, and it vanishes. On the two cuts truncating a strip
+the integrals tend to zero by exponential convergence in the
+common end charts. This proves independence.
+
+At a point of $\Rep$, Theorem~\ref{thm:cut} gives a flat
+Chern metric for the vertical holomorphic bundle making the
+projective frame unitary up to scale. It is unique up to scale.
+Indeed in local parallel frames for two such metrics the identity
+map has holomorphic entries. The Laplacian of its squared norm
+is a positive multiple of the sum of squared derivatives.
+Integration makes it parallel, so proportionality at $o$ gives
+proportionality on $\Surf$, also at reducible holonomy. This
+fixes the vertical connection in the corrected family.
+
+Use the connection on $\Full\times\Surf$ from the open period
+calculation of Proposition~\ref{prop:periods}. Its vertical
+restrictions on $\Rep$ are the prescribed flat ones, since there
+the disk fill has $T=0$. By the mixed curvature calculation there,
+fiber integration of the form in \eqref{eq:surface-charge} gives
+$\Kform$ on $\Full$.
+
+Extend this connection from a neighborhood of the compact set $\Rep$
+to the whole corrected bundle on $\Target\times\Surf$, cutting off
+inside $\Full$. One can extend the metric first by positive
+interpolation, then interpolate unitary connections where the metrics
+agree. Let $\rho$ denote the fiber integral for this extension.
+It is closed by Bianchi and Stokes. Its integral on any closed
+oriented surface in $\Target$ is
+\[
+ \frac14\int c_2(\mathfrak s_V)
+ =\int\big(c_2(V)-\tfrac14 c_1(V)^2\big)=n ,
+\]
+by Theorem~\ref{thm:chern-weil} and the determinant computation
+in Proposition~\ref{prop:periods}. Thus
+\[
+                         \tau=(\Kform-\rho)/\theta
+\]
+has periods $d$ on closed cycles and vanishes near $\Rep$.
+
+For a disk $u$ in $\Full$ with boundary in $\Rep$, independence
+on the fixed bundle gives $\int u^*\rho=A(u)$ by comparison
+with the open connection. For a general disk keep its boundary
+collar and replace the interior by a disk $u_0$ in $\Full$.
+This is possible by simple connectivity of $\Full$ in the proof
+of Proposition~\ref{prop:classes}, smoothing relative to a thinner
+collar. The difference sphere has intersection $d(u)$, so
+$\int u^*\tau=d(u)$ and
+$\surfcharge(V_u)=\int u^*\rho=A(u)-\theta d(u)$.
+The same argument works on a rectangle with corners, hence on
+a strip compactified at its exponential ends by $1/|s|$.
+\end{proof}
+
+\subsubsection{Division of the marked frame}
+
+\begin{lemma}\label{lem:contact}
+For regular boundary data, every exponential $\Jcut$-holomorphic
+strip $u$ in $\Target$ with intersection $d$ with $\Divi$ admits
+a $\Jcut$-holomorphic strip $v$ in $\Full$ with the same limiting
+orbits, the same boundary conditions and exponential convergence.
+It satisfies
+\[
+ \surfcharge(V_u)=\surfcharge(V_v),\qquad
+ A(u)-A(v)=\theta d,\qquad
+ \istr(u)-\istr(v)=\jstr(u)-\jstr(v)=4d .
+\]
+The division and the equalities for charge and area also hold for
+moving boundaries in $\Rep$ invariant under frame rotations, with
+limits of the same type.
+\end{lemma}
+
+\begin{proof}
+For either kind of boundary the faces and ends miss $\Divi$.
+The holomorphic determinant therefore has finitely many interior
+zeros and their orders sum to $d$. Write $u=(E,[F])$ locally.
+At a contact $p$ choose a unitary basis
+of $\CC^2$ with second vector spanning $\ker F(p)$. For $z=s+it$ put
+\[
+ \beta(z)=\frac{e^{\pi z}-e^{\pi p}}{e^{\pi z}-\overline{e^{\pi p}}},
+ \qquad h(z)=\operatorname{diag}(1,\beta(z)).
+\]
+The exponential maps the interior biholomorphically to the upper
+half-plane. Thus $\beta$ has one simple zero at $p$, modulus one
+on both faces and exponential limits of modulus one. Change the
+frame on the right by setting $F'=Fh^{-1}$. Its second column
+extends holomorphically across $p$, since the old second column
+vanishes there. The unchanged first column spans the old image
+at $p$. Thus $F'$ is nonzero and, if it still has rank one, its
+image satisfies the incidence condition. This gives an admissible
+strip $u'$ by Definition~\ref{def:cut}. The change on each face
+is projectively unitary at every $s$, also for moving boundaries.
+The limiting rotations at the two ends can differ.
+
+To compare charges, use the same vertical representatives for
+both strips. In nonvanishing lifts write $F'_j=F_jh^{-1}$.
+The identities
+\[
+ u_{kj}(o)F_j=a_{kj}F_k,\qquad
+ u_{kj}(o)F'_j=a_{kj}F'_k
+\]
+hold also at the contact by holomorphic extension. The corrected
+transitions $a_{kj}^{-1}u_{kj}$ therefore agree on the whole
+rectangle. Rescaling either list of lifts changes the transitions
+only by scalars, which act trivially on $\mathfrak s_V$.
+Along all four edges the same flat vertical metric makes both
+frames unitary up to scale. The uniqueness in
+Lemma~\ref{lem:surface-charge} identifies their prescribed
+vertical connections in this common bundle. This comparison uses
+the unitary multiplier directly, even though $\det h$ winds once
+around the boundary.
+
+It follows that $\surfcharge$ stays fixed. Since $\det F'=\det F/\beta$
+and $\det F$ is a local defining equation pulled back from $\Divi$,
+the intersection drops by one. Equation~\eqref{eq:charge-period}
+gives the area drop $\theta$. With stationary boundaries
+Proposition~\ref{prop:classes} then gives the same $n$ and a
+drop of four in $\jstr$, hence also in $\istr$. Repeating with
+the kernel of the \emph{current} frame at each remaining zero
+gives the asserted strip $v$.
+\end{proof}
+
+The distinction between changing the frame and changing the bundle
+will enter the open comparison. With differences measured as new
+minus old, the two formulas are
+\[
+ \begin{aligned}
+ \text{division of a frame column}\qquad
+   &(\Delta\surfcharge,\Delta d,\Delta A,\Delta\jstr)
+       =(0,-1,-\theta,-4),\\
+ \text{retaining a line of degree } k>0\qquad
+   &(\Delta\surfcharge,\Delta E,\Delta\iad)
+       =(-k,-4\pi^2k,-8k).
+ \end{aligned}
+\]
+The first line is for a stationary strip. The second is the
+bundle modification of Proposition~\ref{prop:modification} for
+an instanton, with its adjusted trajectory index comparison when
+at least one end is irreducible.
+
+\subsubsection{The projected configurations}
+
+Write $N\to\Divi$ for the holomorphic normal line. The projections
+of components in its projective completion will enter all area
+and index sums.
+
+\begin{definition}\label{def:relative}
+A \emph{relative structure} near $\Divi$ uses a fixed equivariant
+symplectic tubular chart on $N$ with its Chern connection.
+In the chart the almost complex structure is the horizontal and
+vertical complex structure. Write $\Jrel$ for the compatible
+invariant structures of Theorem~\ref{thm:exclusion} and $J_0=\Jcut$.
+
+For the chosen structure take a finite nonempty chain of strips
+with boundaries $L_0,L_1$, matching the actual points at successive
+ends. Attach finite trees of disks with boundary on a single $L_l$
+and spheres, allowing constant components and normal levels. Maps
+to $\Target$ are pseudoholomorphic for the chosen structure. On
+normal levels use holomorphic spheres in $\mathbb P(N\oplus\CC)$
+and project by the holomorphic projection to $\Divi\subset\Target$.
+Require equality at the nodes after projection. The total relative
+class and area $A_{\rm tot}$ are the sums in $\Target$ after
+projection. With $\mu$ and $c$ also taken after projection, set
+\[
+ \begin{aligned}
+ j_{\rm tot}&=\sum_{\rm strips}\jstr+\sum_{\rm disks}\mu+
+                          2\sum_{\rm spheres}c,\\
+ d_{\rm tot}&=\Divi\cdot\text{(total class)} .
+ \end{aligned}
+\]
+The configurations are unmarked. For stability require finite
+automorphism groups with just the nodes and strip ends as special
+points, allowing one common complex scaling on each normal level.
+In particular constant components must be stable.
+\end{definition}
+
+Here we use the projections, tree structure and node matching of
+\cite[Defs.~3.11--3.13, 3.80, 3.94, 3.105 and (3.107)--(3.108)]{daemi2022a}.
+A meromorphic normal section gives a graph over its base map,
+which rescaling preserves. The class in $\Target$ records just
+that base map. The extra point at a disk attachment is the
+matching node in the unmarked count
+\cite[(2.14), (2.40)--(2.41)]{daemi2022c}.
+We forget auxiliary points as in the stabilization data of
+\cite[Def.~8.16]{daemi2022b} before testing stability.
+We apply these conventions to clean ends and prove the estimate
+for all the indicated configurations, independently of smoothability.
+
+\subsubsection{Compactness under uniform convergence of the structures}
+
+\begin{lemma}\label{lem:concentration}
+Fix regular boundary data and a strict radius. Let $J_n$ tend
+uniformly to $\Jcut$ and agree with it on a fixed neighborhood of
+the Lagrangians. Let $u_n$ be nonconstant $J_n$-holomorphic strips
+in $\Target$ with these boundary conditions, point limits and
+bounded $\Kform$-area. After passage to a subsequence there are
+finitely many ordered translates, with successive centers separating
+to infinity, and limiting $\Jcut$-strips $v$ with exponential ends
+and matching points. On each translate the area measures converge
+locally weakly to a measure $\mu_v$ dominating $v^*\Kform$.
+Convergence of the maps is locally uniform and weak in $H^1$
+away from finitely many concentrations, possibly on the faces.
+In particular, summing the positive atomic masses $m_q$ on all
+the translates gives
+\[
+          \liminf_n A(u_n)\ \ge\ \sum_v A(v)+\sum_q m_q .
+\]
+Each translate has positive limiting mass on its central two-unit
+window. Outside enlarging windows the images approach the matching
+or outer points in the iterated limit. There is a uniform positive
+lower area bound for nonconstant strips for all sufficiently
+large $n$.
+\end{lemma}
+
+\begin{proof}
+Pass to a subsequence with areas converging to the lower limit
+and bounded by $M$. Use the form $\tau$ of
+Lemma~\ref{lem:surface-charge}. On a closed cycle, if both the
+absolute $\tau$-integral and the absolute $\Kform$-integral
+are less than one, the former vanishes by integrality of $d$.
+Then the latter is an integer by Proposition~\ref{prop:periods}
+and also vanishes. This order of the two tests works for arbitrary
+strict $\theta$, including irrational radii.
+
+\smallskip\noindent\emph{Small area and oscillation.}
+Uniform convergence on the compact target makes the forms
+$\Kform(\cdot,J_n\cdot)$ uniformly positive on the diagonal for
+large $n$. In conformal coordinates the equation
+$\partial_t u_n=J_n\partial_s u_n$ therefore gives, in a fixed
+metric,
+\[
+ |du_n|^2+|\tau(\partial_s u_n,\partial_t u_n)|
+      \le C\Kform(\partial_s u_n,\partial_t u_n).
+\]
+The same estimate holds for $\Jcut$. The constants here and in
+the following small-area bounds use only this estimate and the
+fixed target, forms and boundary conditions.
+Let $E(r)$ denote area on a disk of radius $r<1/4$ or
+a half disk centered on a face. The image length $\ell$ of the
+circular part satisfies $\ell^2\le C r E'(r)$ by Cauchy--Schwarz.
+For suitable uniform $\epsilon,K>0$ we have
+\[
+                  E(r)\le K r E'(r)\qquad(E(r)\le\epsilon).
+\]
+For short arcs use coordinates about an endpoint, straightening
+$L_l$ at a face. In the half-disk case close the arc by a segment
+of length $O(\ell)$ in $L_l$. Cone off the resulting short loop.
+Its diameter and length are $O(\ell)$, so both form integrals
+on the cone are $O(\ell^2)$. The charts and thresholds can be
+chosen uniformly by compactness. Glue with the reversed cone and
+fill the remaining face loop in the simply connected $L_l$,
+where both forms vanish. For sufficiently small $\epsilon$ and
+length threshold, the two integrals on this closed cycle have
+absolute value less than one. The two tests above identify the
+original area with the signed cone area. For longer arcs use
+$E(r)\le\epsilon\le C\ell^2$. Thus in either case $E(r)\le C\ell^2$,
+as required.
+
+Integration gives $E(r)\le(r/r_*)^{1/K}E(r_*)$ for $r<r_*$ if $E(r_*)\le\epsilon$.
+In a ball of radius $12r_*<1/4$ intersected with $\Band$, of area
+$A\le\epsilon$, we obtain on the concentric $r_*$ ball, for
+$0<2\alpha<\min(1,1/K)$,
+\begin{equation}\label{eq:divisor-oscillation}
+ \operatorname{dist}(u_n(x),u_n(y))\le C\sqrt A\,(|x-y|/r_*)^\alpha .
+\end{equation}
+Indeed for any center in the $2r_*$ ball the area of the
+intersection with an $r$-ball is at most $CA(r/r_*)^{2\alpha}$
+when $r\le r_*$. At height $h<r_*$ use the half disk centered
+at the projection to the face of radius $2r$ for $r\ge h$.
+For $r<h$ apply interior growth from the bound at $h$.
+For $h\ge r_*$ just use interior growth.
+
+To pass to point values, let $f$ be the distance from $u_n$
+to a fixed target point. On a square $Q_r$ of side $r$ centered
+in the strip and truncated by a face, the Poincaré estimate gives
+\[
+ \frac{1}{|Q_r|}\int_{Q_r}|f-f_{Q_r}|^2
+       \le C\int_{Q_r}|du_n|^2 \le CA(r/r_*)^{2\alpha},
+ \qquad f_{Q_r}=\frac{1}{|Q_r|}\int_{Q_r} f .
+\]
+The constants are uniform since each side length is between $r/2$
+and $r$. Successive averages on halved squares thus differ by
+at most $C\sqrt A(r/r_*)^\alpha$. Sum the geometric series to
+the point values and compare the two averages at scale
+$2|x-y|$ using a common larger square, subdividing longer segments.
+Taking the target point $u_n(y)$ gives \eqref{eq:divisor-oscillation}.
+
+\smallskip\noindent\emph{Boundary regularity for $\Jcut$.}
+On a half disk let $v$ be holomorphic inside with $\alpha$-Hölder
+seminorm $K_\alpha\le1$ and trace in $L_l$. In holomorphic coordinates
+extend a parametrization $f$ of $L_l$ for any integer $m\ge1$ by
+\[
+ \Phi(x+iy)=\sum_{k=0}^m i^k d^k f(x)[y,\ldots,y]/k! .
+\]
+Total reality gives a local inverse. Adjacent terms cancel through
+degree $m-1$ in $\bar\partial\Phi$, hence $\bar\partial\Phi^{-1}$
+vanishes to order $m$ along $L_l$. More explicitly, the antiholomorphic part of the derivative of
+the inverse is obtained from that of $\Phi$ by the inverse
+derivative on the two sides, so derivatives of order $j\le m$
+are $O(\operatorname{dist}(\cdot,L_l)^{m-j})$.
+At height $h$ the distance to $L_l$ is $O(K_\alpha h^\alpha)$ and Cauchy estimates give
+$|\nabla^k v|\le C_k K_\alpha h^{\alpha-k}$ for $k\ge1$.
+The chain rule on smaller patches gives
+\[
+ |\nabla^k\bar\partial(\Phi^{-1}\circ v)|
+ \le C_{k,m} K_\alpha h^{(m+1)\alpha-1-k}\qquad(0\le k\le m).
+\]
+Indeed each derivative on the inverse coefficient loses at most
+one power of distance and introduces a derivative of $v$.
+Reflect $\Phi^{-1}\circ v$ by conjugation across its real trace.
+Continuity cancels the jump term. For fixed $k$ take $m$ so large
+that $(m+1)\alpha>1+k$. The reflected right side is $C^k$ with
+norm $O(K_\alpha)$ because all its derivatives through order $k$
+vanish at the edge. After subtracting a real boundary value,
+the Fourier estimate for $\bar\partial$ with successive cutoffs
+gives an $H^{k+1}$ bound $O(K_\alpha)$ on smaller patches.
+Sobolev embedding and composition now give $O(K_\alpha)$ for
+each positive derivative of $v$, with constants depending on the
+order. For smoothness alone one can first rescale the domain.
+
+\smallskip\noindent\emph{Translated measures.}
+After any sequence of translations extract a local weak limit
+$\mu_v$ of the area measures on the strip including its boundary.
+Away from the finitely many atoms of mass at least $\epsilon$,
+each point has a small closed neighborhood of limiting mass below
+$\epsilon$, hence of area below $\epsilon$ for all large $n$.
+By \eqref{eq:divisor-oscillation} and the energy bound we can
+extract locally uniform and weak $H^1$ limits in charts there.
+Uniform convergence of the coefficients passes the equation to
+the limit in distributions. In holomorphic charts the limit $v$
+is holomorphic inside by interior regularity. Its trace is in
+$L_l$, so it is smooth up to the faces by the preceding argument.
+
+In fact $\mu_v=v^*\Kform$ on these neighborhoods. Use a local
+primitive $\lambda$ of $\Kform$ on a target chart containing the
+images of a sufficiently small domain patch. At a face subtract
+an exact form to arrange $\lambda|_{TL_l}=0$, possible because
+the restriction is closed on the local Lagrangian disk. For a
+test cutoff $\chi$ in the patch, allowing support up to the face,
+\[
+ \begin{aligned}
+ \int\chi\,u_n^*\Kform
+     &=-\int d\chi\wedge u_n^*\lambda\\
+     &\longrightarrow-\int d\chi\wedge v^*\lambda
+       =\int\chi\,v^*\Kform .
+ \end{aligned}
+\]
+Here the translated maps are still denoted by $u_n$.
+The middle limit uses uniform convergence of the coefficient
+and weak convergence of the first derivatives. This gives
+finite area on the punctured strip.
+
+\smallskip\noindent\emph{Interior and boundary removal.}
+At a puncture choose inner radii tending to zero with image arc
+lengths tending to zero. This is possible since
+$\int\ell^2\,dr/r<\infty$ by finite area. Apply the two period
+tests to the annulus or half annulus, using short paths in the face
+and cones for both circular boundaries. At a boundary puncture the
+remaining loop lies in the single $L_l$ and hence bounds there.
+For small outer radius and short outer arc, both form integrals
+on the closed cycle are small by the area bound on the annulus
+and the two cone estimates. The inner cone costs $o(1)$.
+Let the inner radius decrease to zero and treat long outer arcs
+by the small area bound. This gives $E(r)\le Kr E'(r)$ centered
+at the puncture, hence $E(r)=O(r^{2\alpha})$. For a nearby
+center use the growth argument down from a radius comparable
+to its distance to the puncture, using containment in a larger
+ball about the puncture above this scale. The same projected
+half disks work near a face, choosing the comparison radius
+less than one fourth of that distance.
+
+Almost all coordinate lines miss the puncture, so integration
+along segments still gives the square estimate. We obtain a
+Hölder extension, with trace in $L_l$ at a boundary puncture.
+Bounded holomorphic coordinates give interior removal, and the
+preceding reflection argument gives smooth boundary removal.
+The measure difference $\mu_v-v^*\Kform$ is now nonnegative
+everywhere, since the smooth pullback has no atoms.
+
+\smallskip\noindent\emph{Exponential bounds on gaps and ends.}
+Choose $\delta\in(0,\epsilon)$ small. When the area on
+the window $[s-1,s+1]\times[0,1]$ is below $\delta$, a fixed chain of
+balls in \eqref{eq:divisor-oscillation} bounds the central slice diameter
+by $C\sqrt\delta$. By compactness and the boundary conditions such slices
+lie in a small tube of $L_0\cap L_1$ missing $\Divi$, where the equation
+is fixed.
+
+On this tube $\Kform$ has a primitive $\xi_0$ vanishing on both
+tangent traces, of size $O(\operatorname{dist}(\cdot,L_0\cap L_1))$.
+Indeed the normal bundle of the intersection splits into normals
+within the $L_l$ and a complement by cleanness. In ambient exponential
+coordinates add the two Lagrangian exponential displacements to the
+remaining normal vector. This gives a chart by invertibility along
+the zero section. Integrating $\Kform$ along radial contraction
+gives $\xi_0$ since contraction preserves both loci. In this chart
+short joining paths stay within a constant times their length of the
+intersection.
+
+On an interval $I$ of such slices let
+\[
+ \mathfrak a(s)=\int_0^1\xi_0(u_t)\,dt,\qquad
+ e(s)=\int_0^1\Kform(u_s,u_t)\,dt .
+\]
+The two properties of the primitive give
+\[
+                  \mathfrak a'=e,\qquad |\mathfrak a|\le Ce .
+\]
+Indeed the endpoint terms in differentiation vanish. The path
+bound gives a quadratic estimate in the length for short paths,
+and boundedness of $\xi_0$ gives the same estimate for longer
+paths. Cauchy--Schwarz bounds squared length by $Ce$. At infinite
+ends $\mathfrak a$ tends to zero by monotonicity and integrability
+of $e$. Thus $I=\RR$ forces zero area. Otherwise let $P(r)$ be
+the area remaining after trimming distance $r$ from each finite
+end of $I$. This area is the difference of the two end actions
+on the remaining interval, and $-P'(r)$ is the sum of the finite
+end densities. Hence
+\[
+                  P(r)\le -CP'(r),\qquad P(r)\le Me^{-r/C}.
+\]
+At distance $>r+2$ for large $r$, \eqref{eq:divisor-oscillation}
+on fixed small patches gives Hölder bounds $O(\sqrt M e^{-r/(2C)})$
+for oscillation. Since the equation here is fixed, the interior
+and reflected estimates give this bound on each positive derivative
+as well. Integrate from the midpoint towards either side, or from
+infinity on a tail, using the estimate at the actual distance
+from the nearer finite end. The diameter of the image of the
+trimmed interval is $O(\sqrt M e^{-r/(2C)})$, uniformly in the
+length of the interval. This controls motion along the whole
+intersection orbit. Applied to the tails of $v$ the estimates
+give exponential limits with all derivatives.
+
+\smallskip\noindent\emph{Selection and matching of centers.}
+Every nonconstant strip has a two-unit window of area at least
+$\delta$, since otherwise $I=\RR$ in the preceding argument.
+This gives the uniform lower area bound on the original sequence,
+using only the uniform estimates for large $n$.
+On each strip choose a maximal $3$-separated set of centers of
+such windows. Disjointness bounds its size by $M/\delta$.
+Pass to fixed size and to a subsequence on which all ordered
+center differences converge in $[0,\infty]$. Group the centers
+whose separation stays bounded. Translate at one center per
+group and extract limits as above, retaining also a constant
+map if its translate carries concentration. Each limiting measure
+has mass at least $\delta$ on the central closed window, by weak
+convergence on compact sets.
+
+By maximality every high-area window has center within bounded
+distance of a chosen translate. Remove fixed neighborhoods of
+these translates large enough to contain all such centers.
+The intervening intervals and exterior tails satisfy the
+exponential estimates. In particular the diameter on each gap
+outside radius-$R$ windows tends to zero, taking the sequence
+limit superior first and then $R\to\infty$. Compare the two
+slices at distance $R$ from adjacent centers, choosing $R$
+beyond all concentrations of the limits. At fixed $R$ the
+slices converge to the corresponding slices of the two limits.
+Letting $R$ tend to infinity shows equality of the limiting
+points. The same argument on exterior tails gives convergence
+of the outer points.
+
+At common continuity radii the windows of the finitely many
+translates are eventually disjoint. Integrate over them, pass to
+the sequence limit and exhaust each limiting strip. Positivity
+of the measures gives the claimed lower bound, including the
+atomic masses.
+\end{proof}
+
+\subsubsection{Construction of the relative structures}
+
+Fix $\theta$ and the regular displacement. We construct the
+relative structures of Definition~\ref{def:relative} in a tube
+disjoint from both $L_l$, starting with a fixed model independent
+of the size of the later modification.
+
+\smallskip\noindent\emph{A fixed symplectic tube.}
+Give $N$ the quotient metric of $\Kform(\cdot,\Jcut\cdot)$.
+The Chern horizontal distribution is complex, given in a holomorphic
+fiber coordinate $z$ of squared metric factor $h$ by
+$dz+z\,\partial\log h=0$. For fiber length $r$, projection $\pi_N$
+and angular connection form $\alpha_N$ of period $2\pi$, take on
+$\mathbb P(N\oplus\CC)$ the form
+\[
+ \omega_N=\pi_N^*(\Kform|_{\Divi})+d(\varphi(r)\alpha_N).
+\]
+For small $\rho>0$ take $\varphi(0)=0$ and interpolate $\varphi'$ by
+a smooth convex combination from $r$ for $r\le\rho$ to $\rho^4/r^3$
+for $r\ge2\rho$. Then $\sup\varphi=O(\rho^2)$. Near zero
+$\varphi=r^2/2$ and $r^2d\arg z$ is smooth. At infinity
+$\varphi=\varphi(\infty)-\rho^4/(2r^2)$ and the dual angular form
+is $-\alpha_N$. In the dual fiber length $t=1/r$ the variable
+part of the form is $d(\rho^4 t^2(-\alpha_N)/2)$. Thus
+$\omega_N$ extends with positive vertical part at both sections.
+Horizontal transport preserves $r$ and kills
+$\alpha_N$, so there are no mixed terms. The horizontal correction
+is small of type $(1,1)$ by the Chern curvature, giving an invariant
+Kähler form.
+
+Identify $N$ with the orthogonal normal. The metric exponential pulls
+$\Kform$ back to $\omega_N+\Delta$ with $\Delta$ vanishing on all
+vectors at the zero section. Differentiating along fiber dilations
+$h_\tau$ with radial field $\mathcal E$ gives the primitive
+$\xi_N=\int_0^1 h_\tau^*(\iota_{\mathcal E}\Delta)\,d\tau/\tau=O(r^2)$
+of $\Delta$. Flow the fields with contraction against
+$\omega_N+\tau\Delta$ equal to $-\xi_N$. On a smaller tube the forms
+are nondegenerate and the quadratic vanishing gives existence to time
+one with identity derivative along $\Divi$. The pulled-back forms
+are constant in time, so composition with the exponential gives an
+equivariant symplectic chart.
+
+\smallskip\noindent\emph{Interpolation.}
+The transported complex structure agrees with $\Jcut$ on
+$T\Target|_{\Divi}$ because the differential of the tubular
+chart there is the orthogonal splitting. The two compatible
+metrics therefore differ by $O(r)$. Interpolate them by a smooth
+cutoff in $r/\eta$, using the bundle metric for $r\le\eta$ and
+the original one for $r\ge2\eta$. For the resulting metric
+$g_\eta$ put
+\[
+  g_\eta(T\xi,\xi')=\Kform(\xi,\xi'),\qquad
+                   \Jrel=T(-T^2)^{-1/2}.
+\]
+Skew-adjointness gives compatibility since
+$\Kform(\xi,\Jrel\xi)=g_\eta(\xi,(-T^2)^{1/2}\xi)$.
+This smooth operation preserves both endpoints and invariance.
+On $\eta\le r\le2\eta$ the derivative of the cutoff is
+$O(\eta^{-1})$, multiplied by a difference $O(\eta)$.
+Consequently the structures are uniformly Lipschitz and converge
+uniformly to $\Jcut$. They are relative in the inner tube, with
+holomorphic fiber scaling there.
+
+\smallskip\noindent\emph{Comparison of indices.}
+For sufficiently small $\eta$, uniform closeness gives an
+invertible bundle map
+$P_\eta=(1-\Jrel\Jcut)/2$ satisfying $P_\eta\Jcut=\Jrel P_\eta$.
+On each exponential strip it is identity near the faces and on
+the tails. Conjugating the $\Jrel$ operator by this map gives the
+$\Jcut$ principal part, with only a zeroth order difference on
+a compact substrip, compact from $H^1_\delta$ to $L^2_\delta$
+by Rellich's theorem. This proves equality of indices on the same
+configuration, including the cutoff columns. In particular
+Proposition~\ref{prop:classes} applies to the indices for these
+structures. We will apply holomorphic frame division only to the
+limiting $\Jcut$ equation.
+
+\subsubsection{The loss on the whole chain}
+
+\begin{lemma}\label{geom:loss}
+Let $\eta_i\to0$, allowing $\eta_i=0$. Consider projected
+configurations of Definition~\ref{def:relative} for $J_{\eta_i}$
+with exponential strip ends, $d_{\rm tot}=0$ and $j_{\rm tot}$
+bounded above. After passing to a subsequence, the outer labels,
+total area and total index are fixed. Omit constant strips and
+extract on every remaining strip as in Lemma~\ref{lem:concentration}.
+For the entire ordered list of limits $v$, let $v^\circ$ be the
+result of Lemma~\ref{lem:contact}. The area lost in passing to
+the $v^\circ$ is a nonnegative integer, denoted here by $N$,
+and
+\[
+                  j_{\rm tot}=\sum_v\jstr(v^\circ)+8N,
+                  \qquad \jstr(v^\circ)\ge0 .
+\]
+If $j_{\rm tot}<8$, there is no loss. Each selected limit is
+nonconstant, misses $\Divi$ and retains its actual matching points.
+The original strips on the subsequence stay uniformly away from
+$\Divi$ for all large $i$, and all extra projections are then
+constant.
+\end{lemma}
+
+\begin{proof}
+We first bound the positive areas of extra projections from below.
+For a projected sphere, or a disk capped in its simply connected
+Lagrangian, write $c$ for the Chern number ($\mu/2$ for the disk).
+Proposition~\ref{prop:periods} gives
+\[
+ A=n+\theta d,\qquad 2c=8n+4d,\qquad n,d\in\ZZ .
+\]
+The density estimate in Lemma~\ref{lem:concentration} holds
+uniformly for small $\eta$, including zero. On normal levels
+the projection is holomorphic in $\Divi$ for its fixed structure.
+The cap contributes zero to both form integrals. Thus for a
+constant $C>0$ independent of the projection,
+\[
+               |d|=\left|\int u^*\tau\right|\le CA .
+\]
+If $A<\epsilon_*=\min(1,1/C)$ then $d=0$, hence $A=n=0$
+and the projection is constant. This applies also to projections
+in $\Divi$ with negative $d$.
+
+\smallskip\noindent\emph{A finite list of original strips.}
+For each strip $a\to b$ we have
+\[
+ \jstr=r_b-r_a+8n+4d,\qquad
+ A=e_b-e_a+n+\theta d,\qquad n,d\in\ZZ .
+\]
+Add these identities and the closed or capped identities for
+\emph{all} extra projections. For outer labels $x,y$ the intermediate
+reference terms cancel, and $d_{\rm tot}=0$ gives
+\[
+       \frac{j_{\rm tot}-r_y+r_x}{8}=A_{\rm tot}-e_y+e_x\in\ZZ .
+\]
+There are finitely many labels. The index bound above and
+$A_{\rm tot}\ge0$ leave only finitely many possible integers.
+Pass to fixed outer labels and totals. Let $B_i$ be the sum
+of all extra projected areas in configuration $i$, and pass to
+$B_i\to B\ge0$.
+
+Temporarily omit constant strips. Their labels agree and they
+contribute zero index, intersection and area. The uniform window
+bound in Lemma~\ref{lem:concentration} bounds the number of
+remaining strips. Indeed otherwise one could select nonconstant
+strips of area tending to zero. Pass to a fixed number and ordered
+list of labels, and to limits of the individual strip areas.
+Extract simultaneously on each original nonconstant strip by
+Lemma~\ref{lem:concentration}. If all original strips were constant,
+$x=y$ and all the strip sums below are empty.
+
+\smallskip\noindent\emph{Subtraction after division.}
+Let $v$ run over the translates selected on all these strips,
+including any constant limit carrying mass. Write
+\[
+              \Lambda_v=\mu_v-v^*\Kform\ge0
+\]
+for the difference of the translated measure limit and the smooth
+area measure. For $R>0$ let $O_{i,R}$ be the complement on the
+original strips of all the windows of radius $R$ at the selected
+centers. For common continuity radii these windows are eventually
+disjoint on each strip. First take the sequence limit and then
+exhaust the limiting strips, obtaining
+\[
+  L_\infty=\lim_{R\to\infty}\lim_i A(O_{i,R})
+           =A_{\rm tot}-B-\sum_v\mu_v(\Band)\ge0 .
+\]
+Nesting gives the same outer limit with the inner limit superior
+and arbitrary radii.
+
+By Lemma~\ref{lem:contact}, $A(v^\circ)=A(v)-\theta d(v)$
+and $d(v^\circ)=0$. Division may change the two endpoint
+representatives independently. It preserves their labels, which
+suffice for cancellation in the sum of the open period formulas.
+This gives
+\[
+ \frac{\sum_v\jstr(v^\circ)-r_y+r_x}{8}
+     =\sum_v A(v^\circ)-e_y+e_x\in\ZZ .
+\]
+Subtracting this equality from the total one and then expanding
+the difference of areas yields
+\begin{equation}\label{eq:strip-loss}
+ \begin{aligned}
+ N&=\frac{j_{\rm tot}-\sum_v\jstr(v^\circ)}8
+       = A_{\rm tot}-\sum_v A(v^\circ)\in\ZZ,\\
+ N&=B+L_\infty+\sum_v\Lambda_v(\Band)+\theta\sum_v d(v)\ge0 .
+ \end{aligned}
+\end{equation}
+The last intersections are nonnegative because each $v$ is
+$\Jcut$-holomorphic with faces and ends outside $\Divi$.
+Thus all terms on the second line are nonnegative. Integrality
+comes from the subtraction on the first line at the level of the
+entire configuration.
+
+\smallskip\noindent\emph{The bound on the divided indices.}
+For equal limiting labels, Proposition~\ref{prop:classes} gives
+\[
+        \jstr(v^\circ)=8A(v^\circ)\in8\ZZ_{\ge0},
+\]
+with zero exactly for constants. For distinct labels $v^\circ$
+is regular by Definition~\ref{def:regular} for the prescribed $H$.
+At least one end is free, so the three infinitesimal rotations
+are independent there. The translation field is nonzero and
+decays there. These four
+kernel elements give $\istr(v^\circ)\ge4$, hence
+\[
+ \jstr(v^\circ)\ge 4-m_a=
+ \begin{cases}
+       1 &\text{for free input }a,\\
+       4 &\text{for }a=\Triv .
+ \end{cases}
+\]
+This proves the index bound.
+
+\smallskip\noindent\emph{Consequences of zero loss.}
+If $j_{\rm tot}<8$, \eqref{eq:strip-loss} now gives
+$0\le N\le j_{\rm tot}/8<1$, hence $N=0$. In particular
+$L_\infty=0$ and each $\Lambda_v$ vanishes. There are no
+concentrations. Each selected central window has positive
+limiting mass, which is now the area of its smooth limiting map,
+so every selected limit is nonconstant. All $d(v)$ vanish since
+$\theta>0$. Thus no division was made. The point matching from
+the extraction is unchanged, including at the ends of different
+original strips, where the original points agreed. Finally
+$B_i\to0$, so the bound $\epsilon_*$ forces every extra projection
+to be constant for large $i$.
+
+The finitely many compactified limiting strips lie in $\Full$.
+Local uniform convergence without concentrations gives positive
+separation from $\Divi$ on any fixed collection of windows.
+Choose these windows large enough that the remaining gaps and
+tails lie close to their matching and outer points by
+Lemma~\ref{lem:concentration}. These points and the temporarily
+omitted constant strips lie in the compact intersection disjoint
+from $\Divi$. This gives a positive separation on the entire
+subsequence for large $i$.
+\end{proof}
+
+\subsubsection{Uniform separation and stability}
+
+\begin{theorem}\label{thm:exclusion}
+For fixed regular boundary data and strict radius there are smooth
+$\Kform$-compatible invariant relative structures $\Jrel$ for
+$0<\eta\le\eta_0$, equal to $\Jcut$ on $T\Target|_{\Divi}$ and
+outside a shrinking tube, uniformly Lipschitz and converging uniformly
+to $\Jcut$. For these structures and $\Jcut$, in every projected
+configuration of Definition~\ref{def:relative} with exponential strip ends,
+$j_{\rm tot}<8$ and $d_{\rm tot}=0$, the strips stay a uniform positive
+distance from $\Divi$. Every extra projected disk or sphere is constant.
+The strip equations and linearizations there agree with those for $\Jcut$.
+Every nonconstant strip joins distinct labels, is regular and has
+$\jstr\ge1$, with $\jstr\ge4$ for input $\Triv$.
+In stable unmarked configurations no trees or constant strips remain.
+\end{theorem}
+
+\begin{proof}
+Use the relative structures just constructed. Suppose no pair of
+positive constants $\epsilon,\eta_0$ gives both separation by
+$\epsilon$ and constancy of all extra projections for
+$0\le\eta\le\eta_0$. Then we could choose
+$0\le\eta_i\le1/i$ and configurations in the stated range with
+some strip at distance less than $1/i$ from $\Divi$ or with a
+nonconstant extra projection. Lemma~\ref{geom:loss} contradicts
+this on a subsequence. Thus we have both conclusions uniformly,
+including at $\eta=0$.
+
+Shrink $\eta_0$ so that the support of every change of structure
+lies within half the separation distance of $\Divi$. The equations
+and their linearizations agree near all surviving strips, in
+both directions between $\Jcut$ and $\Jrel$. All nonconstant
+strips are now open $\Jcut$-strips. The index bounds for the
+divided strips in Lemma~\ref{geom:loss} apply directly.
+After omission of constants no label can repeat. Indeed the
+intervening subchain would have positive index divisible by eight
+by the open period identities, and every other term in the total
+index is nonnegative. Thus each nonconstant strip is regular by
+Definition~\ref{def:regular} and has the asserted lower bound.
+
+Along each attached tree, equality at the nodes propagates the
+strip value to every constant projection. That value lies outside
+$\Divi$. Every normal level, including a purely vertical component,
+projects into $\Divi$, so none occurs. Any remaining nonempty
+finite tree has a terminal constant disk or sphere with one node.
+Its automorphism group is infinite. After removal of the trees
+a constant strip admits all translations. Unmarked stability
+therefore leaves exactly the nonconstant strips.
+\end{proof}
+
+Example~\ref{ex:threshold} shows that the strict bound on
+$j_{\rm tot}$ is sharp for projected configurations.

@@ -1,0 +1,1509 @@
+\section{Identification of the ordinary group}\label{sec:16-comparison}
+
+We keep the metric on $\Closed$ and the stationary potential $p=h+q$
+at the input of Theorem~\ref{thm:triangular}. There are two steps in
+identifying the resulting homology. The ordinary group of Daemi and
+Miller Eismeier is independent of the regular data at fixed signature.
+We identify its complex at $p$ by evaluating one frame. To recognize
+the group as Floer's, we evaluate the same prescription at a small
+perturbation regular in every cylinder class. Only this last step
+uses such a perturbation.
+
+\subsection{The ordinary invariant at fixed signature}
+
+Write $d_a=\dim\Orbit a=3-\Stab a$. A free orbit here means
+an irreducible critical orbit. We use the second arXiv version
+of \cite{daemi2026} and the third of \cite{miller2025}.
+
+\begin{definition}\label{def:fiber}
+Fix the trivial determinant connection, a base point in $\Closed$ and
+its product line in $\RR\times\Closed$. For a stationary holonomy
+potential $p$ use the functional
+\[
+ \frac{\CSf(A)+p(A)}{4\pi^2}\pmod{\ZZ},\qquad
+ \CSf(A)=-\frac12\int_\Closed\trc
+        \bigl(A\wedge dA+\tfrac23 A\wedge A\wedge A\bigr)
+\]
+and the $L^2$ metric scaled by $1/(4\pi^2)$. Use determinant-one
+gauges and an oriented orthonormal adjoint frame at time zero,
+transported along the base line. Denote the two evaluations by $e_-,e_+$.
+Write $k=i(\zeta)$ for the index of a class $\zeta$ from $a$ to $b$
+with the gauge directions removed and middle cohomology positive,
+and put
+\[
+                    \widetilde k=k+\Stab a .
+\]
+This is the input fiber index, before division by translation
+\cite[Definition~3.10]{daemi2026}.
+
+For regular data the ordinary complex $C^{\rm irr}(p)$ of
+\cite[\S7.1]{daemi2026} has one rational orientation line for each
+free orbit. Choosing an orientation gives a generator, whose sign
+changes upon reversal. Its coefficient from $a$ to $b$ counts the
+oriented points of $e_-^{-1}(x)/\RR$ at $\widetilde k=1$, for
+$x\in\Orbit a$, with the output allowed to range over $\Orbit b$.
+The orientation order is input orbit, positive translation, reduced
+fiber. The degree of $a$ minus that of $b$ is
+$\widetilde k\bmod 8$.
+\end{definition}
+
+\paragraph{The sign of the cylinder equation.}
+Transgression of $\trc(F\wedge F)/(8\pi^2)$ from $A$ to zero, as in
+\cite[p.~9]{daemi2026}, gives $\CSf(A)/(4\pi^2)$. Since
+\[
+ d(\CSf+p)_A b=\int_\Closed\langle b\wedge(F_A+\tau_p(A))\rangle ,
+\]
+the function added to the normalized functional is
+$\pi_p=p/(4\pi^2)$ and $\nabla\pi_p=*_{\Closed}\tau_p$.
+For a Lie algebra metric $c_B\langle\, ,\,\rangle$ one uses
+$c_B p$ as the added function to get the same gradient.
+With $ds$ first, $*_4(ds\wedge *_\Closed\tau_p)=\tau_p$.
+Thus for $\Xi=A+\Phi\,ds$ the descending equation is
+\begin{equation}\label{s09:descent}
+ F_\Xi^++(ds\wedge\nabla\pi_p)^+=(F_\Xi+\tau_p)^+=0
+ \quad\Longleftrightarrow\quad
+ \dot A-d_A\Phi+*_\Closed(F_A+\tau_p(A))=0 .
+\end{equation}
+This is the gradient convention of
+\cite[\S2.6, (4.1), pp.~38--39]{miller2025}.
+In the subtraction notation of \cite[(3.9), \S3.3]{daemi2026}
+the term to be subtracted is $-(ds\wedge\nabla\pi_p)^+$,
+with the prescribed cutoff on a continuation end and no cutoff on
+a stationary cylinder. We use this sign also on differentiation.
+It gives a section with values in the decaying target because the
+\emph{sum} vanishes at each stationary limit $C$ with
+$F_C+\tau_p(C)=0$. The sign of the linearized evolution agrees
+with the $+*_\Closed d_C$ block of \cite[\S3.1]{daemi2026}.
+
+\begin{theorem}[Daemi--Miller Eismeier, ordinary group assertion]%
+\label{thm:closed-invariance}
+Let $\Closed$ be an integral homology sphere with trivial determinant.
+Use holonomy perturbations vanishing on the abelian locus and in a
+neighborhood of the central locus. Assume all critical orbits
+nondegenerate and the equation linearization surjective at every
+cylinder solution with $k\le8$, for all pairs of ends at a sufficiently
+small common positive weight. In the descending convention
+\eqref{s09:descent} the homology of $C^{\rm irr}(p)$ is
+\[
+             I_*(\Closed,\varnothing,\sigma_\varnothing)
+                     \otimes_\ZZ\QQ ,
+\]
+independent of these data with its relative grading. Here
+$\sigma_\varnothing$ is the empty signature.
+\end{theorem}
+
+This is the group assertion of \cite[Corollary~7.2]{daemi2026},
+with the cylinder regularity of \cite[\S3.3, p.~27]{daemi2026}
+and the truncation of \cite[Lemma~4.10, \S4.3]{daemi2026}.
+We spell out the relevant dimensions in
+Subsection~\ref{s09:range}.
+The pair $(\Closed,\varnothing)$ is weakly admissible since $b_1=0$.
+Reducible flat holonomy factors through $H_1(\Closed;\ZZ)=0$,
+so $\Triv$ is the only such class and there is no noncentral abelian
+label on which to specify a signature \cite[Lemma~2.1, pp.~9--10]{daemi2026}.
+On the product $[0,1]\times\Closed$, integral $H^2$ vanishes.
+There is no pair of distinct summand classes and $b^+=0$.
+Thus both directions of continuation are unobstructed
+\cite[Proposition~3.21, Definition~3.27]{daemi2026}. Use the
+product base line and the homology orientation of the zero space.
+These are the products in the equal-signature argument of
+\cite[Theorems~3.30(i) and~4.21]{daemi2026}.
+
+\begin{proposition}\label{prop:closed-identification}
+Let $h$ be the filling potential for the given regular displacement
+and choose $q$ with the cutoff $\beta$ and $N=8$ in
+Theorem~\ref{thm:stationary}. Then $p=h+q$ satisfies
+Theorem~\ref{thm:closed-invariance} and $k=\iad$.
+With matched orientations the rigid input fiber counts agree
+point by point with the signed unframed counts. With the orientations
+of Theorem~\ref{thm:triangular} there are relatively graded
+isomorphisms over $\QQ$
+\[
+  \Cclosed(h+q)\cong C^{\rm irr}(h+q)
+  \quad\text{as complexes},\qquad
+  H_*(\Cclosed(h+q))\cong \IrrHF(\Closed;\QQ).
+\]
+\end{proposition}
+
+\subsection{Holonomy data and the closed quotient}
+
+\paragraph{The prescribed potential.}
+Each term of $h$ in Theorem~\ref{thm:filling} and of $q$ in
+Theorem~\ref{thm:stationary} is separated as in
+Definition~\ref{def:cylinder}. The time-dependent terms of
+Theorem~\ref{thm:window} are supported off the stationary end.
+The thickened circles are embeddings, with the same parametrized
+germ along the initial disk within each tuple. They define
+$\SU$ cylinder functions as in \cite[\S3.1]{miller2025} and
+\cite[p.~20]{daemi2026}, with determinant square root one.
+For based holonomies transport to the disk center and then along
+radii. At each disk point this conjugates the whole tuple by one
+element. Invariance gives equality as functions of the connection
+and hence equality of all variations. The initial disks may differ
+between tuples. At a reducible the holonomies of each tuple commute.
+By compactness of the sampling disks the finite sum vanishes on a
+neighborhood of each reducible. This is the situation of
+\cite[Remark~3.6]{daemi2026}, allowing arbitrary size on the
+three-manifold.
+
+One fixed disk measure suffices for the generating family of
+\cite[pp.~25--27]{miller2025}. Choose a smooth probability form
+$\alpha$ positive in an open subdisk containing the finitely many
+density supports and zero outside its closure in the interior.
+Compress its support into that subdisk by an orientation-preserving
+diffeomorphism $g$ of the parameter disk. For any one of the given
+probability forms $\gamma$ write
+$\gamma-g_*\alpha=d\zeta$ with $\zeta$ compactly supported in
+the subdisk. Indeed, in plane coordinates subtract from the
+coefficient its first-coordinate integral times a bump of mass one
+in that coordinate. Integrate the remainder in the first coordinate
+and the subtracted term in the second, using zero total integral.
+On a compact neighborhood of the support of $\zeta$ solve
+\[
+       \iota_{V_t}(\alpha+t\,d\zeta)=-\zeta
+\]
+for small $t$ and extend $V_t$ by zero. Differentiating the pullback
+by its flow $\phi_t$ gives $\phi_t^*(\alpha+t\,d\zeta)=\alpha$, so
+\[
+            \gamma=t^{-1}(\phi_t)_*\alpha-t^{-1}\alpha+g_*\alpha .
+\]
+Reparametrize every member of a tuple together and absorb the real
+coefficients in the invariant functions. Include the resulting finite
+list in the countable family. This rewriting is made after selection
+of $q$. Graph avoidance in Theorem~\ref{thm:stationary} uses the
+original supports. The rewritten sum has exactly the same germs.
+
+By Proposition~\ref{prop:diagonal} and Theorem~\ref{thm:stationary}
+the criticals are the finite list for $h$, with unchanged germs.
+For later use put
+\[
+ T_A= *_\Closed\bigl(d_A+d\tau_p(A)\bigr),\qquad
+ \mathcal H_A(v,\phi)=(T_Av-d_A\phi,-d_A^*v),\qquad
+ \mathfrak h_A=\ker(d_A|_{\Omega^0}).
+\]
+At a critical $C$ the symmetric $T_C$ annihilates the gradients by
+gauge covariance and has precisely this kernel by nondegeneracy.
+Orthogonality in the first row then gives
+$\ker\mathcal H_C=0\oplus\mathfrak h_C$. This is normal
+nondegeneracy of the framed orbit in
+\cite[pp.~18--19]{daemi2026} and \cite[Definition~3.4]{miller2025}.
+Every reducible critical is flat, hence represents $\Triv$.
+
+\paragraph{Drop and relative classes.}
+Integration of \eqref{s09:descent} using gauge invariance gives
+\[
+ E=\tfrac12\|F_\Xi+\tau_p\|_2^2
+   =\int_\RR\|\dot A-d_A\Phi\|_{L^2(\Closed)}^2\,ds
+   =(\CSf+p)(A_-)-(\CSf+p)(A_+)
+\]
+on a lift. The two squares in the first norm are equal by the
+equation. For a change $u$ of the input representative the increase
+in this drop is
+\[
+ 4\pi^2 n(u),\qquad n(u)=\frac{1}{24\pi^2}
+                \int_\Closed\trc\bigl((u^{-1}du)^3\bigr).
+\]
+Indeed $\CSf(u^*A)-\CSf(A)$ has zero derivative and at $A=0$
+the formula follows from Maurer--Cartan. The output contributes
+the opposite sign. Here $n$ is minus quaternionic degree, as in
+Proposition~\ref{prop:diagonal}. The same drop defines an action on
+configurations. We use its equality with energy only on solutions.
+
+\begin{lemma}\label{s09:quotient}
+For fixed smooth limiting representatives use $H^5_\delta$ remainders
+and gauges whose derivative relative to the reference connection is
+in $H^5_\delta$. Their infinitesimal space is
+\[
+ H^6_\delta\ \oplus\ \chi_- \mathfrak h_{A_-}\
+               \oplus\ \chi_+ \mathfrak h_{A_+},
+\]
+where $\chi_\pm$ are disjoint end cutoffs. Solutions have smooth
+temporal representatives with exponential limits. Taking all pairs
+of representatives modulo simultaneous extendible change gives the
+temporal quotient by spatial gauge for trajectories decaying faster
+than the chosen rate. The relative classes form a torsor for $\ZZ$,
+with coordinate increasing by $n(u)$ on an input change.
+\end{lemma}
+
+\begin{proof}
+The space $H^m_\delta=w^{-1}H^m$ uses $w=e^{\delta|s|}$ on the
+tails. We smooth the logarithm with $|(\log w)'|\le\delta$.
+Thus the decaying factor in the space of
+\cite[p.~23]{daemi2026} gives the growing multiplier in the norm
+of \cite[\S2.8]{miller2025}. Weighting each covariant derivative
+gives equivalent norms by the product rule.
+
+\emph{End gauges.}
+If $d_\Xi\xi\in H^5_\delta$, integrate the time equation on each
+tail. Its coefficient $\Phi$ is in $L^1_s H^5(\Closed)$ by
+Cauchy--Schwarz. The algebra estimate and Gronwall give a uniform
+spatial $H^5$ bound, then $\partial_s\xi\in L^2_\delta H^5(\Closed)$.
+There is an $H^5$ limit. Integration from it bounds the remainder
+in the same weighted $L^2_s H^5$ norm by convolution with
+$e^{-\delta r}{\bf1}_{r\ge0}$. The spatial equation along slices
+of vanishing error implies parallelism. Subtracting this limiting
+equation supplies the additional spatial derivative. Successively
+differentiating the two first-order equations gives the mixed
+derivatives through order six, using multiplication by $H^5$
+coefficients on unit slabs in orders through five. Conversely both
+cutoff parallel terms have weighted derivative. This also identifies
+the space using a smooth reference constant on the tails.
+
+The equation $du=u\Xi'-\Xi u$ gives the group version, with the
+two limits in the stabilizers for fixed representatives. Both
+limits are allowed independently. The stabilizers are connected at
+$\Triv$ and central signs at free ends, and each of their elements
+is homotopic as a spatial gauge to the identity. Extend the two
+homotopies on disjoint collars.
+
+\emph{Smoothing.}
+On decaying scalars $d_\Xi^{*,w}d_\Xi=w^{-2}d_\Xi^* w^2d_\Xi$
+is invertible from $H^{m+1}_\delta$ to $H^{m-1}_\delta$ for
+$1\le m\le5$. Indeed integration in parallel frames from infinity
+bounds the weighted $L^2$ norm on each tail by $\delta^{-1}$ times
+the derivative norm, initially on compactly supported scalars.
+Integrating from a unit tail interval controls the middle. This
+gives coercivity, hence the weak inverse. After conjugation, elliptic
+estimates on overlapping slabs give the higher orders, since the
+lower coefficients are uniformly $H^5$ and $H^4$. On two free ends
+one may set $\delta=0$ by the spatial Poincar\'e inequality far out
+and the same middle estimate.
+
+Apply the implicit function theorem for weighted Coulomb gauge at
+the identity, first with the solution as reference, then with a
+nearby smooth reference constant far out, obtained by approximating
+the remainder. In this slice the elliptic pair gains one derivative
+on smaller slabs. Here is the estimate for the spatial term.
+On each cut tube take time among the transverse variables.
+For $m\ge5$ the ordered transport series has majorant
+\[
+ \exp\!\left(C_m\|A_\vartheta\|_{L^1_\vartheta
+                                      H^m_{\rm trans}}\right)
+\]
+in $L^\infty_\vartheta H^m_{\rm trans}$ by the transverse algebra
+inequality. The transport equation $\partial_\vartheta P=-A_\vartheta P$
+gives the remaining mixed derivatives through $m$ by differentiation
+and multiplication. The same estimates hold for variations, by
+inserting the varying factors in the ordered integrals. The sum of
+gradient contributions matches across the cut by the conjugation
+identity following Definition~\ref{def:cylinder}. Thus the gradient
+preserves $H^m$ on bounded sets of whole slabs. In differences from
+a stationary limit one factor is the remainder, so squared slab
+estimates sum with the weight. Iteration gives smoothness and
+weighted estimates in all orders. The spatial argument smooths
+criticals on a compact section as well, using the scalar inverse
+modulo parallels. A reducible critical here is flat and admits an
+$H^6$ parallel frame.
+
+Integrate the smooth time component to pass to temporal gauge.
+The end estimates above in each order give smooth limiting gauges
+with exponential remainders. Conversely a smooth trajectory with
+faster exponential limits lies in the weighted charts. Gauges
+between temporal representatives are spatial and are smooth by
+their equation. Finally two spatial changes extend together
+precisely when homotopic. Since $\SU=S^3$ is two-connected,
+$[\Closed,\SU]=H^3(\Closed;\ZZ)=\ZZ$ by degree. Stabilizers have
+degree zero and the space of connections with given limits is
+affine. This proves the class assertion and the quotient description
+of \cite[pp.~22--24]{daemi2026}.
+\end{proof}
+
+\subsection{Two gauge rows and the input fiber}
+
+Let $L_\Xi$ be the linearization of the first row in
+\eqref{s09:descent}. Identify a self-dual target with twice its
+contraction by $\partial_s$. On decaying one-forms set
+\[
+       \asdl_{\Xi,w}=(L_\Xi,-d_\Xi^{*,w}),\qquad
+       Q_\Xi=(L_\Xi,-d_\Xi^*).
+\]
+The ordinary adjoint in $Q_\Xi$ is used with the same weight in
+source and target. This is the pair of \cite[\S4.2]{miller2025}
+after a fixed target identification including the scalar sign.
+We transport columns and cokernels by this identification as well.
+
+\begin{lemma}\label{s09:indices}
+On a product with nondegenerate critical ends, for small positive
+rates below the nonzero absolute extended gaps,
+\[
+ k=\indop Q_\Xi=\indop\asdl_{\Xi,w}-\Stab a-\Stab b,\qquad
+ \widetilde k=k+\Stab a .
+\]
+The second index adds under concatenation. At solutions $k$ is the
+index of the extended deformation complex. Surjectivity of $L_\Xi$
+is equivalent to surjectivity on the ordinary Coulomb slice and
+to surjectivity of $\asdl_{\Xi,w}$.
+\end{lemma}
+
+\begin{proof}
+\emph{The indices on configurations.}
+Use smooth representatives constant on the tails by homotopy.
+In temporal coordinates the ordinary pair before weighting has
+model $\partial_s+\mathcal H_C$. The perturbation derivative on
+each slice is symmetric after the spatial star, bounded on $L^2$
+by unitarity and integration on the tubes. Thus $\mathcal H_C$ is
+self-adjoint on $H^1$ with compact resolvent. After conjugation
+the ordinary pair has end operators
+$\partial_s+\mathcal H_{A_-}+\delta$ and
+$\partial_s+\mathcal H_{A_+}-\delta$.
+Changing to the weighted adjoint adds $2(\log w)'$ on the time
+component. On the parallel scalars the shifts consequently are
+\[
+\begin{array}{c|cc}
+ & -\infty & +\infty\\ \hline
+ Q_\Xi & +\delta & -\delta\\
+ \asdl_{\Xi,w}&-\delta&+\delta
+\end{array}
+\]
+and on the orthogonal complement the change from the unshifted
+model has norm at most $\delta$ in either row. The limit operators
+are invertible on full lines by spectral resolution. Patching their
+inverses to an elliptic interior parametrix gives Fredholmness as in
+Theorem~\ref{thm:free-ends}(i). The whole limiting spatial Hessian
+is included in the model. On bounded slabs its order-zero part
+factors through compact restriction $H^1\to L^2$, and on a tail
+the difference from the limiting coefficient tends to zero in
+operator norm.
+
+To pass from $Q_\Xi$ to $\asdl_{\Xi,w}$, insert a transition before
+the initial model and one after the terminal model. Each connects
+the indicated shifts in path order. Indices add at equal invertible
+limits by rotation on a common collar, as in
+Theorem~\ref{thm:free-ends}(iii). Indeed the spare constant line
+is invertible and the commutator is multiplication by the derivative
+of the angle. On the complement of parallel scalars the unshifted
+inverse absorbs the interpolated shift by the gap. On each parallel
+scalar both insertions run from $-\delta$ to $+\delta$.
+For $\partial_s+\sigma(s)$ with these limits the solution
+$\exp(-\int_0^s\sigma)$ spans the kernel, and its reciprocal,
+the adjoint solution, is excluded. Each insertion therefore
+contributes the corresponding $\Stab a$ or $\Stab b$.
+The interpolated and desired operators have the same ends and
+differ, after positioning the transitions, by compactly supported
+lower terms. Similarly, joining two ordinary pairs at $c$ inserts
+the transition from $-\delta$ to $+\delta$ there and adds $\Stab c$
+to their index sum. This proves the asserted additivity for
+$\widetilde k$, in agreement with
+\cite[Definition~4.10, pp.~46--47]{miller2025}.
+This calculation defines the indices off the solution space by
+Fredholm pairs.
+
+\emph{The complex at a solution.}
+Here $L_\Xi d_\Xi=0$ by covariance. The scalar inverse in
+Lemma~\ref{s09:quotient} fills the weighted gauge row by decaying
+gradients, so the obstruction is precisely the cokernel of $L_\Xi$.
+Adding both cutoff spaces to the degree-zero term subtracts
+$\Stab a+\Stab b$ from the index with middle cohomology positive,
+including when a combination stabilizes the solution. This proves
+the comparison with \cite[Definition~3.10]{daemi2026} and
+\eqref{eq:free-index}. At the constant $\Triv$ the nonzero
+modes give isomorphisms. The weighted scalar row has three kernel
+directions after conjugation, spanned by $w^{-1}$ times constants.
+Thus the decaying index is three, $k=-3$ and $\widetilde k=0$.
+The extended complex has three global parallel functions in degree
+zero and vanishing middle and last cohomology.
+
+To check the normal slice in \cite[pp.~44--45]{miller2025}, split
+the one-forms into $\ker d_\Xi^{*,w}$ and gradients of decaying
+scalars. In these coordinates both pairs are block lower triangular,
+with first diagonal block $L_\Xi|_{\ker d_\Xi^{*,w}}$, Fredholm by
+the weighted scalar isomorphism. The second block for $Q_\Xi$ is
+$-d_\Xi^*d_\Xi$ on decaying scalars. It is Fredholm of index
+$-\Stab a-\Stab b$ by the index difference, since a parametrix
+of the first block eliminates the lower left entry modulo finite
+rank. Add the independent parallel limits to its domain. The
+index is now zero and the kernel consists of the global parallel
+functions by integration by parts with bounded limits and decaying
+derivative. These functions also annihilate the range in unweighted
+pairing and hence exhaust its annihilator. They annihilate
+$d_\Xi^*v$ for every decaying variation $v$, by the same integration
+with cutoffs on unit end slabs. We can solve
+\[
+             d_\Xi^*d_\Xi\xi=d_\Xi^*v
+\]
+in the extended domain. Then $v-d_\Xi\xi$ has unchanged equation
+row and lies in ordinary Coulomb gauge. A gradient in that slice
+is zero by the kernel calculation. This proves the last assertion
+also at central ends.
+\end{proof}
+
+\paragraph{The weight at the prescribed data.}
+First compute at an individual small rate, available by
+Theorem~\ref{thm:stationary}. For $p=h+q$,
+Lemma~\ref{s09:indices} gives $k=\iad$ and
+Theorem~\ref{thm:action-index} gives on configurations
+\[
+ \widetilde k\equiv\mu_a-\mu_b\pmod8,\qquad
+ \widetilde k=\heightf_a-\heightf_b+2\mathfrak a/\pi^2 .
+\]
+In particular, on free pairs the degree difference is
+$r_b-r_a\bmod 8$ by \eqref{eq:common-height}. The addition $q$
+has zero critical values. Thus on solutions
+\[
+        2E/\pi^2=k+\Stab a-\heightf_a+\heightf_b
+                    \le 11+\operatorname{osc}\heightf
+                      \qquad(k\le8).
+\]
+Apply Lemma~\ref{lem:regularity-decay} in this energy bound, then
+choose a common smaller positive rate below the nonzero gaps of the
+finite critical list. Theorems~\ref{thm:finite-cylinder}
+and~\ref{thm:stationary}, with the order and rate comparison of
+Theorem~\ref{thm:free-ends}, give surjectivity in order five for
+all these solutions. By Lemmas~\ref{s09:quotient}
+and~\ref{s09:indices} this covers every solution in the regularity
+hypothesis of Theorem~\ref{thm:closed-invariance}, including both
+central ends. In particular a charge-one return at $\Triv$ has
+$(k,\widetilde k)=(5,8)$ and is included.
+
+\paragraph{The evaluations.}
+Every adjoint gauge lifts since $H^1(\Closed;\ZZ/2)=0$, also on
+the product. The two central signs act identically on an adjoint
+frame. Thus the effective quotient agrees with the even gauge
+quotient of \cite[\S2.8]{miller2025}. Above an unframed trajectory
+with free input both the available frames and the input orbit
+are $\Rot$-torsors. Parallel transport gives an equivariant
+diffeomorphism between them. It depends smoothly on the field,
+since the $H^5_\delta$ norm controls the $L^1$ norm along the base
+line by summing slab bounds. If $e(s)$ is the parallel frame,
+pullback by $s\mapsto s+t$ gives $e(s+t)$, hence $e(t)$ at zero.
+Equivalently, transport from $-t$ to zero in the pulled-back
+connection. This intertwines the gauge actions and preserves both
+evaluations \cite[Remark~3.8, \S3.3]{daemi2026},
+\cite[Definition~2.9]{miller2025}.
+
+At a regular irreducible solution the framed dimension is $k+3$,
+and fixing $e_-$ costs $d_a$ by equivariance. Translation of a
+nonconstant solution gives a nonzero class modulo gauges, since
+in temporal gauge $d_A^*\dot A=0$ by invariance and $\dot A$
+is nonzero somewhere. A nonzero translation stabilizing the
+class would make the speed periodic. Hence for free ends at
+$k=1$ the dimensions before constraints, on the input fiber and
+after translation are $4,1,0$. Each rigid unframed trajectory
+occurs once.
+
+\subsection{A common small perturbation}
+
+We now use the completion $P_E$ of holonomy perturbations of
+\cite[\S3.1]{miller2025}. When comparing norms, absorb the fixed
+metric factor $c_B$ into the functions. Our notation for a potential
+continues to use the units of \eqref{s09:descent}.
+
+\begin{lemma}\label{s09:common}
+On the same Riemannian homology sphere with the same base point
+and trivial determinant there are arbitrarily small holonomy
+perturbations $p_{\rm ref}$ in a sufficiently large $P_E$ with the
+following properties.
+\begin{enumerate}
+\item They vanish on the abelian locus and near $\Triv$. Their
+critical orbits are finite in number and nondegenerate.
+\item For some $\delta>0$ they belong, in the corresponding units,
+to $P_{E,\delta}$ of \cite[Definition~4.7, p.~49]{miller2025}.
+Every finite-energy trajectory has exponential limits at a rate
+greater than $\delta$.
+\item All cylinder classes are regular at this weight, both in the
+extended gauge formulation of Theorem~\ref{thm:closed-invariance}
+and in the framed normal formulation of
+\cite[\S4.2, Theorem~4.49]{miller2025}.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+We construct the perturbation inside the space of functions obeying
+the abelian restriction of \cite[pp.~10, 19--20, 27]{daemi2026}.
+First vary finitely many coefficients at flat connections. Then
+hold the critical germs fixed and vary a summable family of tests.
+
+\emph{The family and its estimates.}
+Take the countable dense data of \cite[p.~27]{miller2025}, with
+the specified measure $\alpha$, including the finite list above.
+For every tuple length include dense choices of embedded tubes
+with common initial germ, allowing arbitrarily thin tubes about
+their cores. In addition to the functions in the ambient dense
+family, include smooth invariant functions supported in the locus
+of tuples containing a noncommuting pair, with the following
+support control. In the free tuple quotient take all finite unions
+of relatively compact members of a countable basis and for each
+take a countable dense set of smooth functions compactly supported
+there. Pull back and extend by zero. One can use compact exhaustions
+inside these unions and separability in the smooth topology.
+Take all combinations with the countably many tube choices.
+Separability for the tubes follows from that of smooth maps of
+compact domains, using countably many widths of the common germ.
+A prescribed finite test with strict margins can thus be approximated
+with its support in any specified open neighborhood in the free
+locus. Thin tubes allow averaging with the one fixed measure.
+
+For generator $f_j$ write $G_j=\nabla f_j$ in the unscaled metric.
+There are constants $b_j$ independent of $A$ with
+\[
+ |f_j(A)|+\|G_j(A)\|_\infty+
+                 \|DG_j(A)\|_{L^2\to L^2}\le b_j .
+\]
+Indeed transport is unitary, and each differentiated transport
+is bounded by a constant times the integral of the input along
+its circle. Apply Cauchy--Schwarz there and integrate in the disk
+using the bounded coordinate Jacobians. For immersed tubes one
+uses a finite subdivision into sheets. Two insertions give the
+bound $C_j\|v\|_4\|v'\|_4$ in $L^2$ by the same argument and
+H\"older in the transverse variables. The argument applies also
+on unit time slabs since all samples have the same time.
+
+Use increasing weights $K_j$ for the norm
+$\|a\|_{P_E}=\sum_j K_j|a_j|$. Enlarge them to dominate $1+b_j$,
+the two-insertion constant, the bounds of
+\cite[Theorem~3.1, pp.~25--26]{miller2025} and, for term $j$,
+the first $j$ of the following countable collection of bounds.
+On spatial sections and on whole unit slabs take the suprema on
+integer-radius balls of all fixed derivatives of $G_j$ as a map
+in $H^m$ for $m\ge5$ and in $C^{m,1/4}$ for $m\ge0$. Include
+also the bounds of $DG_j$ on $H^l$, $l\ge0$, at backgrounds bounded
+in $C^{l+1}$. Each bound is finite. The ordered series in
+Lemma~\ref{s09:quotient} and its differentiated equations give
+the Sobolev bounds. Taking differences of the transported products
+gives the H\"older bounds, and differentiating the one-insertion
+formula up to $l$ times gives the linear bounds with smooth
+coefficients. Sum over the common germ before taking norms across
+the cut. Consequently, for every one of these bounds $B$,
+\[
+             \sum_j |a_j| B(f_j)\le C_B\|a\|_{P_E}
+\]
+by treating a finite initial segment separately. This gives locally
+uniform convergence with all indicated derivatives, including joint
+smoothness in the parameter and the field. Finite directions are
+still available. We use this summable class in the sense of
+\cite[pp.~25--27]{miller2025}, the holonomy perturbation space
+underlying the cylinder regularity discussion in
+\cite[Remark~3.6, \S3.3]{daemi2026}.
+
+\emph{First choice at the criticals.}
+Use only the indicated separated generators. At an irreducible
+flat $A$ the gradient on a spatial Coulomb slice has self-adjoint
+Fredholm derivative, with cokernel represented by its finite-dimensional
+smooth kernel. Lemma~\ref{lem:regularity-tests} gives
+finitely many differentials spanning the dual of this kernel.
+Indeed one can shrink the tube images about the detecting cores
+and approximate the functions keeping the noncommuting supports.
+Surjectivity of the parameterized equation persists on a
+neighborhood in the slice. Here the gradient takes values in
+$\ker d_{A'}^*$ at $A'$ by invariance. Projection to the fixed
+slice identifies these spaces near $A$ by the scalar inverse
+there, and at a zero the differentiated projection contributes
+nothing.
+
+The trivial flat is isolated modulo gauge by $H^1(\Closed;\RR)=0$.
+Take a finite cover of the remaining compact flat set and combine
+the finite lists. The terms vanish near $\Triv$. For all sufficiently
+small coefficients every critical is in the chosen neighborhoods,
+by critical properness \cite[Lemma~3.3]{miller2025} in spatial
+order five. Near $\Triv$ one may shrink the neighborhood after
+choosing the list, then use the same properness. The universal
+zero manifolds in the free slices are finite dimensional.
+Sard's theorem for their projections supplies arbitrarily small
+coefficients making every critical nondegenerate. Isolation and
+properness give finiteness. Call this finite potential $p_0$.
+We may arrange $p_0\ne0$ as a function, including when the only
+flat is $\Triv$. Include one nonzero separated generator in the
+list, realized by prescribing two noncommuting transports on
+disjoint remote arcs of a tuple and using a nonnegative function
+positive there. The condition of nonzero sum is open and dense
+in the coefficients.
+
+\emph{Fixed neighborhoods.}
+Choose small spatial $H^5$ balls about one smooth representative
+of each critical and let $O$ be the union of their disjoint gauge
+saturations. Let $K$ be the union of the $C^1$ closures of the
+balls before saturation. It is compact by Sobolev embedding.
+Choose the balls so that $(\CSf+p_0)/(4\pi^2)$ on $K$ modulo
+one lies in disjoint closed short arcs, one about each distinct
+critical value. Each arc has length less than one.
+
+Retain as variable coordinates just those separated generators
+whose tuple function support misses, with positive distance, all
+simultaneous conjugates of the tuples sampled on $K$ over the
+whole disk. They span a closed coordinate subspace of the
+weighted $\ell^1$ space when all summable coefficients are allowed.
+For its elements $v$, the added function $p_v$ is zero on $O$ and
+on $K$. In a small open ball of these parameters
+\[
+                              p'=p_0+p_v
+\]
+has the same criticals, values and germs. Otherwise new criticals
+for $v\to0$ would converge modulo gauge into $O$ by the same
+properness. Each summand vanishes with its derivatives at every
+reducible, and $O$ gives a single neighborhood of $\Triv$ for
+the whole sum.
+
+For the spectral conditions take a connected ball about zero
+in the ambient $P_E$ small enough for
+\cite[Propositions~3.5 and~3.7]{miller2025}. There is one component
+of the circle-fixed locus since $H^2(\Closed;\ZZ)=0$, and the only
+reducible critical orbit is $\Triv$. The Hessian there is unchanged
+throughout the ball by vanishing of the jets of all generators
+and convergence of the derivatives. Take $\epsilon$ below its
+nonzero gap. Choose $p_0$ and the parameter ball inside this
+neighborhood, avoiding the zero function. Take $0<\delta\ll\epsilon$
+below all the normal and nonzero absolute extended gaps of the
+finite critical list. These are the reducible and normal conditions
+of \cite[Definitions~3.4 and~4.7, pp.~44, 49]{miller2025}, with
+parallel scalars split off in the normal condition.
+
+\emph{The tails for a summable perturbation.}
+We decrease $\delta$ once more before transversality. For any
+finite-energy solution translate windows of fixed length to either
+end. Their modified energies go to zero. The uniform bound on the
+forcing gives on a ball of radius $r$ in such a window
+\[
+       \|F_\Xi\|_{L^2(B_r)}\le (2E_{\rm window})^{1/2}+Cr^2 .
+\]
+Thus the interior Coulomb estimates of
+Lemma~\ref{lem:regularity-extraction} give local $W^{1,6}$ bounds
+in gauges on smaller balls, with no exceptional points. Up to this
+step only small curvature on the rescaled balls and a uniform
+bound on $F_\Xi^+$ enter. We detail the passage to whole sections
+for the sum. On a finite cover take a subsequence with locally
+uniform limits of the fields and transition gauges. The gauge
+equation gives one additional derivative on transitions, with
+$C^{0,1/4}$ field bounds by embedding. On compact subwindows
+the local identifications with the limiting bundle can be combined
+by averaging with a partition of unity and normalizing as unit
+quaternions. In each chart the transition products converge to
+the identity, so normalization is defined with uniform
+$C^{1,1/4}$ bounds. One may use a smooth trivialization after
+smoothing limiting frames, since a bundle on the window retracts
+to one on $\Closed$. For the forcing, each finite set of tubes
+converges by transport in these gauges, and the omitted tail is
+bounded independently of the connection by $\sum_{j>J}|a_j|b_j$.
+The whole-slab $C^{0,1/4}$ estimate gives the same regularity
+for the full forcing, also in the local gauges by covariance.
+Interior estimates for the Coulomb pair and then the transition
+equation raise the orders by one. Repeating on smaller whole
+windows with the summed estimates gives smooth subsequential
+convergence to a zero-energy solution, hence to a stationary
+critical modulo gauge.
+
+It follows that all sufficiently distant slices are in $O$, in
+one of its components on each end. There the equation is exactly
+the finite $p_0$ equation. Cut the tails far enough out to have
+energy at most one. Lemma~\ref{lem:regularity-decay} for $p_0$
+gives a common exponent for the velocity, with the last marked
+slab allowed to depend on the trajectory. Integrating in temporal
+gauge gives exponential limits with derivatives. Indeed from a
+fixed cut one first integrates the bound on velocity, then uses
+the resulting bound on the connection to convert covariant to
+ordinary derivatives, inductively. Choose $\delta$ smaller than
+this exponent. This choice works for all parameters and all
+classes. Conversely an order-five weighted solution bootstraps
+as in Lemma~\ref{s09:quotient} by the summed estimates, before
+one uses membership of spatial slices in $O$.
+
+\emph{Detection on a slice away from $K$.}
+Fix a nonconstant trajectory of $p'$ in temporal gauge. There
+is an open interval of times with normalized action outside
+the chosen closed arcs. Indeed a continuous lift contained in
+their inverse image would stay in one lifted arc, whose two
+limiting critical values must then agree as real numbers.
+This contradicts positive drop. On this interval no slice is
+gauge equivalent to an element of $K$.
+
+The closed-section uniqueness argument of
+Lemma~\ref{lem:propagation} holds for the sum. In the difference
+equation the remainder has $L^2$ norm at most
+$C\|A_1-A_2\|_2$ by integrating the summed derivative along
+the connecting segment. Its adjoint has the same bound. Thus
+the logarithmic norm inequality there applies unchanged.
+Consequently no slice is critical and no two slices are gauge
+equivalent, since a repeat would make the speed periodic.
+A stabilizer persists along the entire trajectory. This gives
+irreducibility at every slice when either limit is free.
+If the limits are $0$ and $g^*0$, a noncentral stabilizer would
+intertwine two constant noncentral elements by $g$, putting the
+image of $g$ in a coset of a circle. Its degree would be zero,
+contrary to positive drop. This covers the remaining case.
+
+Represent a nonzero first-row annihilator in unweighted pairing
+by $ds\wedge y+*_\Closed y$ with $w^{-1}y\in L^2$. It is smooth
+by the interior elliptic estimate for $d_\Xi^{+*}$ on self-dual
+forms, first with the bounded spatial adjoint on the right and
+then with the higher linear estimates on smaller whole slabs.
+Here the spatial gradient derivative is symmetric. The time
+component tests give $d_A^*y=0$. Put $x=\dot A$. Testing on
+$\chi(s)x$ with $\chi$ compactly supported gives
+$\int \chi'(y,x)_{L^2(\Closed)}\,ds=0$ by translation invariance.
+This constant pairing is zero since $wx,w^{-1}y\in L^2$.
+Adjoint uniqueness ensures that $y$ is nonzero on the chosen
+interval. Thus $x,y$ are independent modulo gradients there.
+
+Use the core loops of Lemma~\ref{lem:regularity-tests} at one
+such time to detect $x,y$ independently in the free tuple quotient.
+A coordinate on the resulting short trajectory arc is strictly
+monotone. Enlarge the tuple to separate the center from $K$ and
+the compactified complementary trajectory, including both limits.
+For the $C^1$ set $K$ the same separation proof applies. A common
+intertwiner of all based transports gives a gauge by transport along
+paths, and the first-order gauge equation gives a $C^2$ gauge.
+The degree formula still holds by approximation, so the action
+arcs exclude this equivalence. Compactness of $K$ and the conjugators
+reduces the separation to finitely many loops.
+
+Straighten the short embedded arc in the free quotient at the
+disk center. Choose a transverse coordinate zero along the arc
+with derivative positive on the image of $y$ near the selected time.
+Multiply by a nonnegative cutoff equal to one near that point
+and supported in a patch meeting the trajectory only on the
+arc of positivity. The derivative of the cutoff contributes zero
+there. Thus the time integral of the differential applied to $y$
+is positive. Shrink the images of the sampling disks. The separation
+from $K$, the complementary path and the commuting locus has a
+strict margin, and the integral remains positive by continuity
+on the compact time interval of possible contributions. Averaging
+with $\alpha$ and approximation by the countable family preserve
+these conditions. We have found an allowed coordinate whose
+parameter column pairs nontrivially with the annihilator.
+This is the stationary test of Lemma~\ref{lem:stationary-detection}
+with the additional exclusion of $K$.
+
+\emph{Regular values on the quotient.}
+Fix a relative class and representatives. Use an order-six
+weighted slice for the decaying gauges of order seven. Leave
+the limiting gauge directions and translation in the problem.
+The scalar inverse gives the slice by the implicit function
+theorem, and order six gives continuous spatial $H^5$ traces.
+Near each solution all the variable terms vanish on the two
+tails, since the slices lie in $O$ there with room to spare.
+The equation is smooth in these charts by the summed estimates.
+At fixed parameter its derivative on the slice is Fredholm.
+Indeed on the ends the models are those for $p_0$ and on the
+bounded intervening slab the added derivative is compact into
+the one-order-lower target by restriction, the slab bounds and
+Rellich. Equivalently one can start with the Fredholm pair and
+split off the scalar isomorphism.
+
+At a solution the decaying gradients change only the scalar
+row. In order one, the cokernel of the equation row is finite
+dimensional by Lemma~\ref{s09:indices}. The detection just proved
+therefore supplies finitely many smooth columns spanning it.
+For a constant orbit a first-row annihilator would give a solution
+$(y,0)$ of $(-\partial_s+\mathcal H_C)(y,0)=0$ in the dual
+weight. The exponential modes allowed at both ends have eigenvalue
+zero, and these are purely scalar. Thus the constant has zero
+obstruction, including at $\Triv$. The higher-order estimates
+lift surjectivity with the finite columns to order six. In fact
+one fills the equation and zero scalar target in order one, then
+uses elliptic gain with the smooth columns on whole slabs. This
+proves universal surjectivity on the slice.
+
+For clarity we give the regular-value argument. At a universal
+zero split the parameter space as $F\oplus B$ with $F$ the span
+of the chosen finite coordinate directions. The derivative in
+field and $F$ variables is onto with finite-dimensional kernel
+$N$. The implicit function theorem writes the local projection
+from the zero manifold to parameters in the form
+\[
+           (z,b)\longmapsto\bigl(f(z,b),b\bigr),
+                  \qquad z\in N,\quad b\in B ,
+\]
+up to translation of coordinates. Cover the domain by countably
+many products of a compact ball in $N$ and a closed ball in $B$
+contained in the chart. On each product the image of the locus
+where $D_z f$ fails to be onto is closed relative to the parameter
+ball, by compactness in $z$ and retention of $b$. It has empty
+interior by Sard's theorem at each fixed $b$. The solution spaces
+are covered by countably many such charts, since the original
+weighted spaces and the parameter space are separable and a
+slice covers a neighborhood after gauge saturation. There are
+only countably many relative classes. Baire's theorem now gives
+a parameter simultaneously regular in all classes.
+
+At a regular value the field derivative alone is onto. Subtract
+from a universal preimage a tangent to the zero manifold with
+the same parameter variation. Changing from the chart slice to
+the slice centered at this zero uses the scalar inverse and
+preserves the equation row. At every lower order through order
+one the range contains the smooth compactly supported data and
+is closed by Fredholmness on the weighted slice. Thus the
+order-five equation is onto, and Lemma~\ref{s09:indices} gives
+ordinary normal surjectivity as well. The quotient by the
+remaining end gauges removes only directions in the kernel.
+Adding a frame has zero equation column. At a nonconstant
+trajectory the effective gauge action is free and translation
+is a free kernel direction.
+One can remove it locally by a compact test nonzero on $x$,
+using one higher order for differentiating the pullback, available
+by the same bootstrap. At constants the framed solutions form
+the critical orbit before omitting identities. This is the
+regularity required for the framed spaces. Both parameter choices
+can be made in arbitrarily small balls, proving the lemma.
+\end{proof}
+
+\subsection{Determinants on products}
+
+We compare orientation lines on configurations first. This permits
+comparison along paths which need contain no trajectories. The
+argument applies to both $h+q$ and $p_{\rm ref}$. For a cylinder
+configuration $P$ write $O(P)$ for the two orientations of
+$\detl Q_P$, before adding a frame. Juxtaposition denotes the
+contracted product of two orientation sets. We use product caps
+from $\Triv$ to a free label and from a free label to $\Triv$.
+Keep the actual stationary Hessian at each free end. At an exterior
+trivial end keep a positive outward rate and cut off the potential
+far out, where its gradient and Hessian at the constant limit
+already vanish. The conjugated ordinary limits there have shifts
+$+\delta$ at input and $-\delta$ at output.
+
+\begin{lemma}\label{s09:seams}
+The sets $O(P)$ descend by path and gauge transport to relative
+classes of cylinders and product caps. At free joints there is an
+associative ordered gluing
+\[
+              O(P)\,O(P')\ \xrightarrow{\ \#\ }\ O(P\#P')
+\]
+with the constant free cylinder as unit. At free ends the identification
+with the decaying determinant of Theorem~\ref{thm:free-ends}
+intertwines gluing. At regular rigid trajectories it preserves the
+positive translation vector.
+\end{lemma}
+
+\begin{proof}
+\emph{Rate and order.}
+At a free end continue either gauge row to weight zero. The full
+spectral gap keeps the pair Fredholm, and at zero the two rows
+coincide. In the solution comparison the scalar inverse at zero
+follows from Lemma~\ref{s09:quotient}. The ordinary scalar inverse
+persists at small weights by conjugation and openness. At a regular
+free pair the equation row at any smaller rate, including zero,
+contains compact smooth data in its range by positive-weight
+surjectivity. Its range is closed by the Fredholm pair and scalar
+splitting. Thus the pairs stay onto for these changes, using
+arbitrarily small rates for the ordinary row. In temporal gauge
+$(\dot A,0)$ remains in both kernels since $d_A^*\dot A=0$,
+and spans them at a rigid point. The argument is local in the
+configuration for the scalar inverse. A change of rate on the
+orientation cover is by conjugation and Fredholm transport.
+
+Work in order one. Smooth compact columns suffice by density,
+and higher orders give the same stabilized kernels by elliptic
+gain. Use Appendix~\ref{app:linear} in the charts
+$\detl\ker(Q,F)\otimes(\detl F)^*$ for a surjective enlargement
+by an ordered list $F$, as in \cite[\S5.1]{miller2025}.
+For two pieces of indices $k_1,k_2$ with $n_1,n_2$ columns
+the sign on joining the kernel lists and parameter lists in
+piece order is
+\[
+       (-1)^{n_1(k_2+n_2)+n_1n_2}=(-1)^{n_1 k_2}.
+\]
+The two crossings involve the second stabilized kernel and the
+second parameter space. In particular even lists may be used
+throughout. The three-piece exponent is $\sum_{i<j}n_i k_j$,
+and exchange of entire factors costs $(-1)^{k_1k_2}$.
+
+\emph{The joint.}
+Choose weight zero at a free cut and truncate to the same constant
+model, using a spatial gauge for the alignment. It is unique up to
+the center and can be chosen locally in families by matching two
+noncommuting holonomies and then transporting. We give the trace
+calculation for the gluing in \cite[\S5.2]{miller2025}.
+For the left and right core traces $l,r$ and spectral projections
+$P_\pm$ of $\mathcal H_C$ use
+\[
+         P_-l=t P_-r,\qquad P_+r=t P_+l,\qquad 0\le t\le1.
+\]
+Indeed $e^{-s\rho}$ extends to a decaying mode toward $+\infty$
+for $\rho>0$ and toward $-\infty$ for $\rho<0$. At $t=0$ this
+gives the decaying extensions of both cores.
+
+Add columns and dual kernel tests supported off the collars,
+making the two bordered operators invertible. With zero forbidden
+traces, extend sources by zero on the removed half-lines and
+restrict the full inverses. Uniqueness follows by the decaying
+extensions. The spectral $H^{1/2}$ norm is equivalent to the trace
+norm by interpolation of the elliptic graph estimate. A prescribed
+forbidden trace lifts by the mode exponential decaying \emph{into}
+the collar toward its core. Per unit eigenmode the squared $H^1$
+cost is bounded by $C(1+\rho^2)/|\rho|\le C'|\rho|$.
+Cutting off halfway along a constant collar of length $\ell$
+therefore costs at most $Ce^{-\lambda\ell}$ in $L^2$ per unit
+$H^{1/2}$ trace, for $\lambda$ less than half the spectral gap.
+Correct by the zero-forbidden-trace inverse. The complementary
+trace of the corrected lift has that same small bound. Hence the
+matching equations for the two forbidden traces are identity
+plus an operator of norm $O(e^{-\lambda\ell})$, uniformly in $t$.
+At $t=1$ we obtain the joined domain with exactly the original
+ordered tests.
+
+Equivalently, on the common long collar rotate the two copies in
+source and target, from left to right, by
+\[
+        (x,y)\longmapsto
+          (\cos\eta\,x+\sin\eta\,y,-\sin\eta\,x+\cos\eta\,y),
+              \qquad 0\le\eta\le\pi/2 .
+\]
+The first output contains both cores positively, the second is
+the spare constant cylinder. The spatial operators commute with
+the angle, so the error is $O(\ell^{-1})$ by choosing
+$|\eta'|\le C/\ell$. Interpolation to zero error keeps the
+bordered inverses and the same ordered tests by the inverse
+estimate of Appendix~\ref{app:linear}. Thus both constructions
+identify the stabilized kernels by the same test coordinates.
+Discard the spare invertible factor with its unit orientation.
+This is the gluing of Theorem~\ref{thm:free-ends}(iii) at zero
+joining rate. Rate changes on the other ends commute with it
+by the same construction in families. Moving the cut along a
+constant free cylinder gives the unit. Disjoint collars and the
+three-list sign give associativity.
+
+\emph{Loops closed by gauge.}
+Lift the end representatives along an interval in their gauge
+orbits and fix them by extending these changes down collars.
+Truncate the remainders and the closing gauge on the tails.
+More explicitly, the gauge limits are parallel. At a trivial
+end deform the limit to the identity in its connected stabilizer
+by a cutoff. At a free end the adjoint limit already is identity.
+Cut off logarithms of the remaining small differences. These
+are homotopies of the path and closing data, since connections
+with the fixed representatives interpolate affinely. We obtain
+an adjoint gauge equal to the identity outside a compact time
+band. A lift $u$ can have different central signs on the two ends.
+
+Adjoin four copies of the real trivial pair with small positive
+outward rates and call the direct sum $D$. For an orthogonal
+coefficient rotation $g$ equal to identity off a compact band,
+$gDg^{-1}-D$ is compact in order one. The symbols coincide,
+and the order-zero spatial change factors through $H^1\to L^2$
+on a whole bounded slab, also for the sum of holonomy derivatives.
+We may conjugate all weights out first. Compare the map induced
+by $g$ on orientations with transport in the affine space of
+compact perturbations of $D$. The resulting sign is invariant
+under homotopy of $g$ and multiplicative. Indeed every operator
+in that contractible space is Fredholm, and for a product use
+the first path followed by the conjugate of the second. The
+truncated family itself lies in this space. The fixed extra
+summands have left its closing sign unchanged.
+
+Conjugate $\operatorname{Ad}u\oplus1_4$ by a path of constant
+rotations moving the three active axes onto the imaginary axes
+of the four added copies $\mathbb H$. This homotopes the
+coefficient map, which remains identity on the tails. Its action
+on $\mathbb H$ is now $v\mapsto u v\bar u$. Normalize the left
+sign of $u$ to $+1$. If the right sign is negative, factor off
+$\exp(i\pi\chi(s))$ with $\chi$ running from zero to one.
+Conjugation by this factor is a complex plane rotation on
+$\langle j,k\rangle$. For the remaining lift $u_0$, equal to
+one on both tails, conjugation factors into left multiplication
+by $u_0$ and right multiplication by $\bar u_0$. They are complex
+linear for right and left multiplication by $i$, respectively.
+For each factor the straight operator interpolation on its
+moving trivial summand is complex linear, so complex orientation
+gives positive sign. Multiplicativity proves trivial monodromy.
+Consequently transport descends to the classes of
+Lemma~\ref{s09:quotient}, and the joint construction is independent
+of representative.
+\end{proof}
+
+\begin{lemma}\label{s09:charge}
+An increase of $4\pi^2$ in the drop changes both indices by eight.
+One choice of orientation of a relative sphere determinant gives
+charge identifications $T:O(P)\to O(P+1)$ such that
+\[
+             T(x\#y)=(Tx)\#y=x\#(Ty)
+\]
+at every free joint, also when a fixed cap is one of the factors.
+\end{lemma}
+
+\begin{proof}
+We construct the local identification used for
+\cite[Lemma~5.10]{miller2025}. On the product choose an oriented
+coordinate ball with a bundle trivialization. Set the perturbation
+derivative to zero on a full compact time band containing the
+ball, interpolating back on either side. This deformation is
+compact from order one to zero by restriction to the entire
+sampling slab. Thus every circle involved in the local exchange
+has already been removed from the operator there. The limiting
+operators are fixed. Copy the local metric to a four-sphere and
+match the connections on an annulus in the exterior charts by
+interpolation. All deformations have elliptic symbol and fixed
+ends. Self-dual targets along metric deformations are identified
+by projection.
+
+Let $\lambda_j$ be the orientation set of the adjoint
+$(d^+,-d^*)$ pair on $S^4$ with bundle charge $j=0,1$.
+Use identity clutching and a fixed unit clutching respectively,
+with fixed exterior trivializations. Take the sign of the unit
+for $\int\trc(F\wedge F)/(8\pi^2)=1$. Exchanging the two balls
+induces
+\[
+        E_P: O(P)\lambda_1\longrightarrow O(P+1)\lambda_0 .
+\]
+Indeed rotate the two copies in both spaces on the common
+annulus as in Lemma~\ref{s09:seams}, from identity outside to
+$(x,y)\mapsto(y,-x)$ inside. Use the exchanged bundle
+identifications on the interiors. The new product receives the
+sphere interior positively and the new sphere receives the
+product interior negatively. The remaining commutator is of
+order zero supported in the annulus. Interpolating it to zero
+transports the determinant, after which we restore the coefficients.
+Weights can be constant on the annulus. The product bundle with
+end identifications forgotten is trivial by retraction to
+$\Closed$. By transgression the increase of the integral over
+the product is the increase of the drop divided by $4\pi^2$,
+since the spatial potential has gauge invariant end values.
+Hence the new relative class is $P+1$.
+
+This exchange also computes the index difference without a choice
+of sphere orientations. It equals the difference of the sphere
+indices, independent of the product. Apply it first to a closed
+cylinder from $\Triv$ to $\Triv$ at $h+q$.
+Theorem~\ref{thm:action-index} on configurations and
+Lemma~\ref{s09:indices} give the difference eight, even if there
+are no free criticals. The trivial sphere has index $-3$ by Hodge
+theory, hence the unit sphere has index five. The same difference
+holds on the reference cylinders and product caps, and under
+compact interior perturbations of a product continuation. For the
+latter one can homotope the compact term away before exchange.
+
+Fix $e_j\in\lambda_j$ up to simultaneous reversal and define $T$
+by $E_P(xe_1)=(Tx)e_0$. Keep the model bundles and clutching
+fixed on return. Cutoffs and connection choices interpolate.
+To move the ball use a path of oriented charts and local bundle
+frames and turn the perturbation derivative off on a common compact
+band. Use these coordinates for the sphere along the path and
+interpolate its model data back there. The product endpoints in
+a given class are identified by Lemma~\ref{s09:seams}. This proves
+independence of position.
+
+For a ball on the first piece let $E_P^{13}$ act on the first
+and third factors, using the graded exchanges to bring them
+together and restore the order. The compatibility diagram is
+\[
+\begin{array}{ccc}
+ O(P)\,O(P')\,\lambda_1 &\xrightarrow{\quad\#\otimes 1\quad}&
+                     O(P\#P')\,\lambda_1\\[2pt]
+ \big\downarrow\rlap{\(\scriptstyle\,E_P^{13}\)} &&
+            \big\downarrow\rlap{\(\scriptstyle\,E_{P\#P'}\)}\\[2pt]
+ O(P+1)\,O(P')\,\lambda_0 &\xrightarrow{\quad\#\otimes 1\quad}&
+                     O((P\#P')+1)\,\lambda_0 .
+\end{array}
+\]
+Choose the collar rotation disjoint from the full band of the ball
+rotation. The rotations commute there and the two interpolations
+give a square of Fredholm operators, with the spare invertible
+factor suppressed. Moving the input sphere next to the first
+piece and the output sphere back past the second costs
+\[
+              (-1)^{\indop Q_{P'}\, (5+(-3))}=1 .
+\]
+On the second piece no permutation is needed. Moving the ball
+on the joined product now proves both equalities for $T$.
+
+In particular one can first glue caps around the cylinder. On
+the truncated composite the perturbation derivative has compact
+support since it vanishes at the exterior trivial limits.
+Exchanging there and cancelling the fixed factors gives the same
+map. Iteration and inversion give the identifications for all
+relative charges.
+\end{proof}
+
+\subsection{The two cap identifications}
+
+The cap prescription of \cite[\S5.4]{miller2025} compares two
+gluings. The first uses the actual operator with two caps and
+reduces the result at trivial exterior ends to a real determinant.
+The second glues real reference operators on the same pieces.
+We compute both maps on products. Here the stabilizer Lie
+algebras at the actual joints are zero.
+
+\paragraph{The real reference.}
+Write $R_{\epsilon_-\epsilon_+}$ for the real trivial
+$(d^+,-d^*)$ pair with outward rates
+$\epsilon_-\delta,\epsilon_+\delta$ in \emph{both} spaces.
+Use the following representatives for the three reference
+factors of \cite[Definitions~5.11 and~5.14]{miller2025},
+in incoming, intermediate and outgoing order,
+\[
+          R_-=R_{++},\qquad R_i=R_{-+},\qquad R_+=R_{-+}.
+\]
+The exterior rates are positive. At each reference seam both
+logarithmic slopes equal $+\delta$, so both conjugated models
+are $\partial_s+\mathcal H_{\Triv}^{\RR}-\delta$. The real
+tangential kernel before shifting consists just of constant
+scalars since $H^1(\Closed;\RR)=0$. On its complement the
+unweighted inverse absorbs a logarithmic slope bounded by
+$\delta$ below the gap. On the scalar mode the original operator
+is the derivative. The mixed pair is invertible by conjugating
+with $e^{\delta s}$. For $R_{++}$ the scalar kernel vanishes
+and the range is precisely the functions of integral zero.
+Indeed integrate from the left on the left half and from the
+right on the right half. The two primitives agree exactly under
+the integral condition, with weighted bounds by one-sided
+exponential convolution.
+
+Orient $R_{++}$ by the dual of the cokernel orientation from
+scalar integration and denote the choice by $r$. Use $r_-=r$
+and the invertible units $r_i,r_+$ on the other two pieces.
+Reference gluing sends $r_- r_+$ and $r_- r_i r_+$ to $r$.
+To see this keep a compact scalar column of integral one on
+the first core. It still has positive integral on the join and
+the spare shifted cylinders are invertible. Two intermediate
+units compose to the unit. This realizes the product homology
+orientation, since $H^1$, $H^{2,+}$ of the product and $H^1$
+of the input all vanish.
+
+Denote the actual $\Triv$-to-$\Triv$ class of charge $j$ by
+$C_j$, with $C_0$ containing the trivial connection. In $C_0$
+turn off the compactly supported perturbation derivative and
+deform to the trivial connection. The same scalar integral now takes values in the oriented
+Lie algebra. Its dual gives
+$t_0\in O(C_0)$ corresponding to $r$. In fact the three copies
+of the integral-one column in an ordered Lie algebra basis give
+the trivial tensor reduction of \cite[Lemma~5.10]{miller2025}.
+The scalar target identification is used on the columns as
+well as on the cokernels.
+
+\begin{lemma}\label{s09:caps}
+Choose a product cap $U_a:\Triv\to a$ and $o_a\in O(U_a)$
+for each free label. For a cylinder $P:a\to b$ define $n(P)$ by
+$[U_a\#P]=[U_b]+n(P)$. The product determinant prescription
+for its unframed orientation $o(P)$ is
+\begin{equation}\label{s09:capformula}
+                 o_a\#o(P)=T^{n(P)}o_b .
+\end{equation}
+It gives coherent orientations on configurations and agrees
+with induction by bounding determinants for matched choices of
+the end orientations and the unit charge.
+\end{lemma}
+
+\begin{proof}
+Take an opposite cap $V_a:a\to\Triv$ of the unique class with
+$U_a\#V_a\in C_0$. Define $v_a\in O(V_a)$ by $o_a\#v_a=t_0$.
+In the contracted products of orientation sets the incoming
+and outgoing choices are $o_a r_-$ and $r_+v_a$. They are dual
+under the pairing of \cite[Lemma~5.13]{miller2025}. Indeed
+gluing the actual operators in incoming, outgoing order and
+reducing at charge zero gives $r$, just as gluing the reference
+pair does. Evaluation against the dual of the glued line keeps
+the underlying operators in this order.
+
+For $x\in O(P)$ the two maps in
+\cite[Lemma~5.12]{miller2025} here take the form
+\[
+\begin{array}{rclcl}
+ o_a\, x\,v_b&\longmapsto&o_a\#x\#v_b\in O(C_{n(P)})
+   &\xrightarrow{\ T^{-n(P)}\ }&O(C_0)\simeq O(R_{++}),\\
+ r_-\, r_i\,r_+&\longmapsto&r\in O(R_{++}).&&
+\end{array}
+\]
+Thus their comparison selects the unique $x$ with
+$o_a\#x\#v_b=T^{n(P)}t_0$. By Lemma~\ref{s09:charge} we can
+cancel $v_b$ on the right, giving \eqref{s09:capformula}.
+This computes the two maps with the full exterior weights
+and actual Hessians. In particular it uses only configurations
+on the caps.
+
+For successive cylinders $P:a\to b$, $P':b\to c$ the charge
+differences add. By associativity and the same lemma,
+\[
+ o_a\#(o(P)\#o(P'))=
+       T^{n(P)}(o_b\#o(P'))=T^{n(P)+n(P')}o_c .
+\]
+Cancellation proves coherence, with the unit at the identity.
+Replacing $U_a$ by a shift $j_a$ and $o_a$ by
+$\varepsilon_a T^{j_a}o_a$ changes $n(P)$ by $j_a-j_b$
+when this is done at all labels. Thus only the two label signs
+remain in the orientation of $P$.
+
+To compare directly with the bounding determinants of
+\cite[\S3.7]{daemi2026}, choose a free base label $d$ when
+one exists, and collar paths $A_a:d\to a$. We may use
+$U_a=U_d\#A_a$ by the cap change just proved. Fix a bounding
+representative $B$ ending at $d$ with a constant joining collar
+and choose one determinant orientation $z$ there, including
+any fixed interior reference line. Restriction to changes on
+the collar identifies the two presentations by
+\[
+ \begin{array}{rcl}
+ O(U_d\# A_a)&\longrightarrow&O(B\# A_a),\\
+ o_d\# y&\longmapsto&z\# y .
+ \end{array}
+\]
+In fact the ordered tests of Lemma~\ref{s09:seams} work with
+this fixed left core. They give the same map on appending a
+further cylinder, with $y$ replaced by $y\#x$. A charge change
+can be made entirely on the collar, and the square of
+Lemma~\ref{s09:charge} shows that the map intertwines it.
+Within one collar class we may keep its left end fixed, since
+the relative degree is fixed and the ambiguity at $d$ is central.
+Writing $z_a$ for the image of $o_a$, induction by cancellation
+of the old bounding determinant selects the orientation satisfying
+\[
+                   z_a\#x=T_B^{n(P)}z_b ,
+\]
+where $T_B$ is the same unit change on the collar. Pulling this
+back gives \eqref{s09:capformula}. This is also the construction
+by a base label, compact obstruction spaces and gluing in
+\cite[(2d.5)--(2d.7)]{floer1988a}. Only the bounding line at the
+fixed core enters the comparison.
+
+If a compatible charge identification is fixed in advance, compare
+it with $T$ at one class at $d$. Gluing on either side preserves
+their ratio. Appending inverse classes, paths to other labels
+and loops gives the same ratio for every unit change. Thus
+apart from label signs there is one possible period sign.
+\end{proof}
+
+\subsection{Fiber signs}
+
+Let $\mathfrak g=\mathfrak{so}(3)$. At free ends there are no
+infinitesimal stabilizers, and the scalar splitting identifies
+the unframed tangent at a regular solution with $\ker Q_\Xi$.
+The framed determinant adds $\detl\mathfrak g$ last
+\cite[Lemma~5.2, pp.~108--109, Definition~5.5]{miller2025}.
+Moving it to the front in a chart with $n$ columns costs
+\[
+            (-1)^{3(k+n)+3n}=(-1)^{3k}.
+\]
+On free labels write $|a|-|b|\equiv k\pmod8$, using additivity
+and Lemma~\ref{s09:charge}. This sign can be included by choosing
+the label signs $(-1)^{|a|}$. In particular $|a|=\mu_a$ works
+at $h+q$. In frame coordinates input transport has positive
+diagonal block by equivariance, and its derivative in connection
+directions adds a shear. Inverse action conventions reverse
+the orbit and total orientations together.
+
+At a free matching orbit the frame-last order is
+\[
+ O(P)\,\detl\mathfrak g\,(\detl\mathfrak g)^*\,
+             O(P')\,\detl\mathfrak g .
+\]
+Contract the middle pair. In orbit-first order identify the first
+orbit direction with the matching direction by output evaluation.
+To use the middle-base convention of
+\cite[Proposition~A.29]{daemi2026}, pass it across the first
+fiber to the middle and then back to the front. This costs
+$(-1)^{3k_1}$ twice, leaving the fibers in path order and one
+common frame. The order of \cite[\S3.7]{daemi2026} and
+\cite[p.~117]{miller2025} is therefore
+\[
+      \Orbit a,\quad \RR_{\rm translation},\quad
+                        \text{reduced input fiber}.
+\]
+Fixing the input and removing the positive vector $(\dot A,0)$
+in this fiber gives exactly the unframed rigid sign for matched
+choices.
+
+Here is the boundary sign in the regular free range. At surjections
+choose compact tests dual to the two core tangent bases. They
+compare the glued tangent with the ordered product as in
+\cite[Corollary~5.7, pp.~116--117]{miller2025}. Indeed the
+pregluing defect and its first derivatives in local solution
+coordinates tend to zero by exponential decay with fixed end
+representatives. The inverse with tests fixed is uniformly bounded
+by the rotation argument. If $b$ denotes the correction and $R$
+the defect, differentiating the equation with those tests gives
+\[
+       \|\partial b\|\le C(\|\partial R\|+\|b\|).
+\]
+The derivatives of the coefficients are bounded by the whole-slab
+estimates, and the derivative of the nonlinear remainder in the
+correction is $O(\|b\|)$ and is absorbed. The same estimate holds
+for varying separation by differentiating the translated cutoffs
+and fields in one higher order. Consequently restriction in the
+ordered tests has positive determinant near the identity.
+
+For two pieces of indices $k_1,k_2$ let $F_i$ denote their reduced
+fiber lists, of lengths $k_i-1$. Before translation reduction the
+order is $(\Orbit a,t_1,F_1,t_2,F_2)$. At centers $-L,L$ the two
+pullback translations are $t_1=t+L$, $t_2=t-L$ up to constants.
+The determinant from $(t,L)$ is $-2$. Moving $t_2$ past $F_1$
+and removing $t$ inside the fiber thus leaves sign $(-1)^{k_1}$
+on $(\Orbit a,L,F_1,F_2)$. The outward direction is increasing
+$L$, giving total boundary sign $(-1)^{k_1+d_a}$ relative to the
+fiber product, as in \cite[Proposition~3.35(i)]{daemi2026}.
+
+\paragraph{Changing the coherent system.}
+For either datum, the ratio of two systems on the same configuration
+determinants is constant on each relative class by
+Lemma~\ref{s09:seams} and multiplicative by ordered gluing.
+This includes the comparison with Proposition~\ref{prop:transport}
+for the data of Theorem~\ref{thm:window}. Choose
+$0\le m_a\le7$ with $m_b-m_a\equiv |a|-|b|$. Between free ends
+there is one class per index in $m_b-m_a+8\ZZ$ by
+Lemmas~\ref{s09:quotient} and~\ref{s09:charge}. Closing a rigid
+path with base paths of indices $m_a-m_d$ and $m_b-m_d$, the
+latter reversed, gives the ratio
+\[
+             s_a^{-1}s_b\,\chi^{(m_a+1-m_b)/8} ,
+\]
+where $s_a$ is the base path ratio and $\chi$ the ratio on
+the index-eight loop. In particular reversing the relative
+sphere choice gives a single change of period sign.
+After the label change only the block from residue seven to
+zero can differ by $\chi$. As in Lemma~\ref{lem:period-sign},
+for a square-zero differential multiply a rational complement
+of the kernel in residue seven by $\chi$, fixing the kernel and
+all other residues. This intertwines the two counts because
+the preceding image lies in the kernel. The resulting graded
+isomorphism can depend on the complement. When there are no
+free labels both complexes at that datum are zero.
+
+\subsection{The dimensions used for invariance}\label{s09:range}
+
+We specify the part of the construction in
+Theorem~\ref{thm:closed-invariance} which enters the identification.
+Use integer dimensions before reducing the grading. In
+\cite[Lemma~4.10, \S4.3]{daemi2026} the boundary relation is needed
+through total dimension $d_a+d_b+1$. Indeed a correspondence of
+dimension $D$ increases geometric chain dimension by $D-d_a$.
+If $D>d_a+d_b+1$ even its boundary lands above dimension $d_b$
+on a point. The orbit complexes are truncated at their respective
+dimensions, with top chains taken modulo boundaries. With the
+parameter excluded from the definition of $\widetilde k$, the
+bounds are
+\[
+\begin{array}{lcc}
+ &D&\text{required range}\\ \hline
+ \text{cylinder modulo translation}
+       &d_a+\widetilde k-1& \widetilde k\le d_b+2\le5\\
+ \text{product continuation}
+       &d_a+\widetilde k& \widetilde k\le d_b+1\le4\\
+ \text{one-parameter product}
+       &d_a+\widetilde k+1& \widetilde k\le d_b\le3 .
+\end{array}
+\]
+For the truncated correspondence, each nonempty stratum maps
+submersively to either orbit by equivariance, so its dimension
+is at least $d_b$. If $D>d_b$, an input in dimension $d_a$
+already maps above the output truncation. If $D=d_b$, there is
+no boundary stratum, and a boundary in top input degree maps
+to a boundary by the fiber product rule of
+\cite[Proposition~A.29]{daemi2026}. Higher discarded input degrees
+map above the truncation in both cases.
+
+These are ranges for compactness and boundary relations.
+A charge loss of $\ell\ge1$ lowers the sum of the remaining
+additive indices by $8\ell$ by Lemma~\ref{s09:charge}.
+At $h+q$ this also follows directly by telescoping the heights
+in Theorem~\ref{thm:action-index}, giving
+$2(E-\sum_l E_l)/\pi^2$ for the lost index.
+A fixed regular piece has nonnegative input fiber dimension
+by equivariance, and at most one varying piece can have
+$\widetilde k=-1$. A central constant contributes zero.
+Indeed both limiting Hessians at $\Triv$ agree, and a compact
+interior change of the product operator leaves the index of the
+constant class unchanged.
+Indices above the regularity bounds are already positive.
+At a broken metric endpoint the two product pieces have fixed
+data. Hence the loss is impossible in all three ranges, and
+even in a family relation any fixed factor has $\widetilde k\le4$.
+In particular the central return with $\widetilde k=8$ enters
+the regularity test at $k=5$ but is absent from these relations.
+
+More specifically, a nonconstant stationary piece with a free
+end has $k\ge1$ by translation and regularity, or automatically
+above the cutoff. A nonconstant return at $\Triv$ has positive
+drop in $4\pi^2\ZZ$, hence $\widetilde k\in8\ZZ_{>0}$ by the
+constant index and the charge change. A break through $\Triv$
+between free ends costs at least $1+4$ in additive index. Thus
+the stationary ordinary count of index one has just a single
+level. For the ordinary free-to-free boundary relations alone one
+uses $\widetilde k\le2,1,0$ in the three rows respectively.
+A continuation piece from $\Triv$ to a free orbit has
+$\widetilde k\ge3$ by output evaluation, or at least two with
+one parameter. Even allowing $-1$ on a preceding varying piece
+leaves no break through $\Triv$ in these relations.
+
+\paragraph{The chain image.}
+In \cite[Proposition~7.1, Corollary~7.2]{daemi2026} let $u$
+be the fundamental cycle of $\Rot$ acting on geometric chains.
+By truncation \cite[Appendix~A.5]{daemi2026}, only points on
+free orbits can contribute to its image. Acting on a point gives
+the fundamental cycle $[\Orbit a]$ in the torsor orientation.
+Only a rigid orbit can map between two such cycles, and its
+output evaluation has degree $+1$ in orbit coordinates by
+equivariance. Thus for the differential $\widetilde d$ of
+\cite[Definition~4.7]{daemi2026} we get
+\[
+       \widetilde d[\Orbit a]
+            =(-1)^3\sum_b \#\bigl(e_-^{-1}(x)/\RR\bigr)_{ab}
+                         [\Orbit b],
+\]
+where the sign $(-1)^3$ is from the input chain dimension.
+Shifting the image down three gives $-\widetilde d$, precisely
+the ordinary differential. A degree-zero equivariant map satisfies
+$f(ux)=uf(x)$ and a degree-one equivariant homotopy satisfies
+$K(ux)=-uK(x)$ in left module notation. Both restrict to this
+chain image, with homotopy $-K$ after shifting. This explains
+the ordinary restriction in the equal-signature group assertion.
+Extension of scalars to $\QQ$ is exact.
+
+\subsection{The ordinary Floer complex}
+
+\begin{proof}[Proof of Proposition~\ref{prop:closed-identification}]
+At $p=h+q$ the preceding comparison of the equation, the weight
+and the quotient verifies Theorem~\ref{thm:closed-invariance}.
+The signed input fiber computation gives the stated chain
+identification for matched choices. For the system induced by
+Proposition~\ref{prop:transport} we have square zero from
+Theorem~\ref{thm:triangular}, so the period argument gives the
+graded chain isomorphism in the proposition. To identify its
+homology, apply Theorem~\ref{thm:closed-invariance} also at the
+single datum of Lemma~\ref{s09:common}. It has the same empty
+signature.
+
+At this reference the bundle is weakly admissible, the normal
+gaps and reducible enumeration are as in
+\cite[Definition~4.7]{miller2025}, and all the cylinders are
+regular. We use the ordinary block described in
+\cite[\S7.2, pp.~162--166]{miller2025} over the field $\QQ$,
+where $2$ is invertible. Its generators are the degree-zero
+orbit classes of the irreducibles, with their orientation lines.
+For this block the transfer to the finite complex has only the
+single fiber product term. Indeed the inclusion takes a generator
+to a point on its orbit and the degree-zero projection counts
+points with signs. Every fiber product with a nonempty reduced
+trajectory space increases geometric chain dimension by the
+nonnegative dimension of its input fiber. Every intervening
+chain homotopy raises that dimension by one. Thus only a single
+zero-dimensional fiber can end in dimension zero. Its input
+chain sign is $+1$ \cite[p.~142]{miller2025}.
+This is exactly $\partial_1$ on p.~166 there, the signed
+unframed count at relative index one between irreducibles.
+Lemmas~\ref{s09:seams} and~\ref{s09:caps} and the fiber sign
+calculation identify it with the ordinary count at $p_{\rm ref}$,
+up to the graded change of basis already proved.
+
+For the trivial bundle on an integral homology sphere we use the
+explicit identification of $(C_*^{\rm irr},\partial_1)$ as Floer's
+original complex in \cite[Example~7.11, pp.~179--180]{miller2025}.
+In the displayed $d_1$ there the middle summand is separate, with
+differential $-\partial_1$ and homology the unbarred $I(\Closed)[3]$
+in the notation of \cite[pp.~ix, xvi--xvii]{miller2025}.
+The first and last summands are coupled by $D_1$. Cancelling
+the shift on the middle summand gives precisely the ordinary
+group of \cite[Theorem~2, (1c.9)]{floer1988a} with rational
+coefficients. This uses the regular-data identification in
+that example. Floer's theorem itself uses the parameters of
+\cite[(1b.9), Proposition~1c.1]{floer1988a}.
+
+For the grading and direction, Floer's variable $a_{\rm F}=-A$
+and gauge $g=u^{-1}$ in \cite[(1b.1)]{floer1988a} give exactly
+$-u^*A$. Write $p_{\rm F}(a_{\rm F})=p(-a_{\rm F})$
+in the same unscaled units. The curvature components of
+\cite[p.~219]{floer1988a} in the order
+$(\partial_j,\partial_i)$ and the added gradient are given by
+\[
+ da_{\rm F}-a_{\rm F}\wedge a_{\rm F}=-F_A,\qquad
+ \nabla p_{\rm F}(a_{\rm F})=-*_\Closed\tau_p(A).
+\]
+Thus the descending equation of
+\cite[(1c.1)--(1c.3)]{floer1988a} is \eqref{s09:descent}
+in temporal gauge. Changing the sign of the scalar variable
+intertwines the off-diagonal signs in the extended Hessians.
+The output stabilizer term in \cite[(1c.6)]{floer1988a}
+vanishes on the free block. Input minus output degree is
+$\widetilde k=k\bmod 8$, with differential of degree $-1$.
+This is the ordinary direction in \cite[(5.1)--(5.2)]{daemi2017}.
+
+It follows that $H_*(\Cclosed(h+q))\cong\IrrHF(\Closed;\QQ)$
+with its relative grading. This supplies the closed identification
+in the proof of Theorem~\ref{thm:main} in
+Section~\ref{sec:02-notation}.
+\end{proof}

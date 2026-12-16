@@ -1,0 +1,293 @@
+\documentclass[11pt]{article}
+
+\usepackage[UTF8,scheme=plain,fontset=fandol]{ctex}
+\usepackage{lmodern}
+\setmainfont{Latin Modern Roman}
+\usepackage[protrusion=true,expansion=false]{microtype}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[a4paper,hmargin=23mm,vmargin=22.5mm,
+            headheight=15pt,headsep=17pt,footskip=28pt]{geometry}
+\usepackage{booktabs,tabularx,array}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage{etoolbox}
+\usepackage{fancyhdr}
+\usepackage[
+  hidelinks,linktoc=all,
+  pdftitle={},pdfauthor={},pdfcreator={},pdfproducer={},
+  bookmarksnumbered=true,bookmarksdepth=2,pdfstartview=FitH
+]{hyperref}
+\usepackage{bookmark}
+
+\renewcommand{\contentsname}{目录}
+\renewcommand{\abstractname}{摘要}
+\renewcommand{\refname}{参考文献}
+\renewcommand{\proofname}{证明}
+\setlength{\parindent}{2em}
+\linespread{1.10}
+
+\title{整同调三维球面上的普通 Atiyah--Floer 比较}
+\author{Project Euler Team}
+\date{}
+\newcommand{\dedication}{谨以此文纪念 Dietmar Salamon}
+
+\setlist[enumerate]{leftmargin=2.2em,itemsep=2pt,topsep=4pt}
+\setlist[itemize]{leftmargin=2em,itemsep=2pt,topsep=4pt}
+\allowdisplaybreaks
+\emergencystretch=2em
+\numberwithin{equation}{section}
+\setcounter{tocdepth}{1}
+
+\theoremstyle{definition}
+\newtheorem{theorem}{定理}[section]
+\newtheorem{proposition}[theorem]{命题}
+\newtheorem{lemma}[theorem]{引理}
+\newtheorem{corollary}[theorem]{推论}
+\newtheorem{conjecture}[theorem]{猜想}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{定义}
+\newtheorem{example}[theorem]{例}
+\newtheorem{notation}[theorem]{记号}
+\newtheorem{construction}[theorem]{构造}
+\newtheorem{setup}[theorem]{设定}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{注记}
+
+% ---- macros: standing notation ----
+\providecommand{\SU}{{\mathrm{SU}(2)}} % structure group
+\providecommand{\PU}{{\mathrm{PU}(2)}} % effective rotations
+\providecommand{\lieg}{{\mathfrak{su}(2)}} % Lie algebra
+\providecommand{\Rot}{G} % right rotations
+\providecommand{\ZZ}{\mathbb Z} % integers
+\providecommand{\RR}{\mathbb R} % reals
+\providecommand{\QQ}{\mathbb Q} % rationals
+\providecommand{\CC}{\mathbb C} % complex numbers
+\providecommand{\trc}{\operatorname{tr}} % trace
+\providecommand{\indop}{\operatorname{ind}} % Fredholm index
+\providecommand{\Holo}{\operatorname{Hol}} % parallel transport
+\providecommand{\CSf}{\operatorname{CS}} % Chern--Simons functional
+\providecommand{\SFf}{\operatorname{sf}} % upward spectral flow
+\providecommand{\detl}{\operatorname{det}} % determinant line
+\providecommand{\cokerop}{\operatorname{coker}} % cokernel
+\providecommand{\Surf}{\Sigma} % splitting surface
+\providecommand{\Closed}{Z} % homology sphere
+\providecommand{\Slab}{{Y'}} % product between handlebodies
+\providecommand{\Core}{Y} % shorter product
+\providecommand{\Band}{S} % strip
+\providecommand{\Cob}{W} % comparison four-manifold
+\providecommand{\Rep}{R} % based flat locus
+\providecommand{\Red}{B} % free quotient
+\providecommand{\Target}{X} % compact cut
+\providecommand{\Divi}{D} % cut divisor
+\providecommand{\Full}{U} % full frames
+\providecommand{\Kform}{{\sigma_\theta}} % normalized cut form
+\providecommand{\Jcut}{J} % common integrable structure
+\providecommand{\Jrel}{{J_\eta}} % relative structures
+\providecommand{\Triv}{\Theta} % trivial connection or its label
+\providecommand{\Orbit}[1]{{R_{#1}}} % critical orbit of a label
+\providecommand{\Stab}[1]{{h_{#1}}} % stabilizer dimension
+\providecommand{\Lb}{\mathcal L} % boundary conditions on connections
+\providecommand{\calA}{\mathcal A} % space of connections
+\providecommand{\calG}{\mathcal G} % gauge group
+\providecommand{\istr}{i} % strip index with moving ends
+\providecommand{\jstr}{j} % strip index relative to incoming orbit
+\providecommand{\iad}{\iota} % stabilizer-adjusted instanton index
+\providecommand{\asdl}{\mathcal D} % augmented ASD linearization
+\providecommand{\surfcharge}{{q_\Surf}} % relative surface charge
+\providecommand{\heightf}{\nu} % real action correction on labels
+\providecommand{\Cstrip}{{C_{\rm symp}}} % ordinary strip complex
+\providecommand{\Copen}{{C_{\rm op}}} % open instanton complex
+\providecommand{\Cclosed}{{C_{\rm cl}}} % closed instanton complex
+\providecommand{\IrrHF}{{I_*}} % irreducible instanton homology
+\providecommand{\dvol}{\,d\mathrm{vol}} % volume measure
+% ---- end macros ----
+
+% Monochrome running heads with short section titles for navigation.
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize{整同调三维球面上的普通 Atiyah--Floer 比较}}
+\fancyhead[R]{\footnotesize\nouppercase{\leftmark}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\newcommand{\runningtitle}{}
+\renewcommand{\sectionmark}[1]{\markboth{\thesection\enspace \runningtitle}{}}
+\renewcommand{\subsectionmark}[1]{}
+\pretocmd{\section}{\Needspace{11\baselineskip}}{}{}
+\pretocmd{\subsection}{\Needspace{6\baselineskip}}{}{}
+\pretocmd{\subsubsection}{\Needspace{5\baselineskip}}{}{}
+\pretocmd{\paragraph}{\Needspace{4\baselineskip}}{}{}
+\newcommand{\keepstatement}[1]{\BeforeBeginEnvironment{#1}{\Needspace{4.8\baselineskip}}}
+\forcsvlist{\keepstatement}{theorem,proposition,lemma,corollary,conjecture,definition,example,notation,construction,setup,remark}
+\clubpenalty=8000
+\widowpenalty=8000
+\displaywidowpenalty=3000
+\raggedbottom
+
+% Keep the title, dedication, abstract and navigation on the opening page.
+\makeatletter
+\renewcommand{\@maketitle}{%
+  \begingroup
+  \centering\linespread{1.0}\selectfont
+  \vspace*{3pt}
+  {\huge\bfseries \@title\par}
+  \vspace{14pt}
+  {\Large \@author\par}
+  \vspace{16pt}
+  \textit{\dedication}\par
+  \endgroup}
+\newcommand{\frontheading}[1]{%
+  \par\vspace{20pt}%
+  {\centering\normalsize\textbf{#1}\par}\nobreak
+  \vskip 6pt\relax}
+\renewenvironment{abstract}
+  {\frontheading{\abstractname}\small\noindent\ignorespaces}
+  {\par}
+\newcommand{\papercontents}{%
+  \begingroup
+  \small
+  \setlength{\parindent}{0pt}%
+  \renewcommand*\l@section[2]{%
+    \addpenalty{-\@highpenalty}\vskip 3pt
+    \@dottedtocline{1}{0em}{1.9em}{##1}{##2}}%
+  \frontheading{\contentsname}%
+  \@starttoc{toc}%
+  \endgroup}
+\makeatother
+
+\begin{document}
+\setlength{\abovedisplayskip}{8pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{8pt plus 2pt minus 3pt}
+\pdfbookmark[1]{摘要与目录}{overview}
+\maketitle
+\noindent\hfil\begin{minipage}{.92\textwidth}\linespread{1.08}\selectfont
+\input{abstract.tex}
+\papercontents
+\frontheading{证明导读}
+\small
+\newcommand{\resultlink}[2]{\hyperref[#1]{#2\hfill 第\,\pageref*{#1}\,页}}
+\renewcommand{\arraystretch}{1.30}
+\noindent\begin{tabular*}{\linewidth}{@{}p{.464\linewidth}@{\extracolsep{\fill}}p{.464\linewidth}@{}}
+\resultlink{thm:main}{主定理}&
+\resultlink{sec:proof}{主定理的证明}\\
+\resultlink{thm:ordinary}{普通条带复形}&
+\resultlink{thm:triangular}{三角映射}\\
+\resultlink{thm:signed-open}{乘积上的带符号比较}&
+\resultlink{prop:closed-identification}{闭侧同调群的识别}
+\end{tabular*}
+\end{minipage}\hfil\par
+\clearpage
+
+\renewcommand{\runningtitle}{引言}
+\input{01.tex}
+\renewcommand{\runningtitle}{主定理的证明}
+\input{02.tex}
+\renewcommand{\runningtitle}{严格切割}
+\input{03.tex}
+\renewcommand{\runningtitle}{正则性与除子}
+\input{04.tex}
+\renewcommand{\runningtitle}{普通条带计数}
+\input{05.tex}
+\renewcommand{\runningtitle}{乘积上的对应}
+\input{06.tex}
+\renewcommand{\runningtitle}{填充与比较配边}
+\input{07.tex}
+\renewcommand{\runningtitle}{三角映射}
+\input{08.tex}
+\renewcommand{\runningtitle}{普通闭侧同调群}
+\input{09.tex}
+\par\bigskip
+\appendix
+\renewcommand{\runningtitle}{线性分析工具}
+\input{A.tex}
+\renewcommand{\runningtitle}{直接延拓}
+\input{B.tex}
+\renewcommand{\runningtitle}{例子}
+\input{C.tex}
+\renewcommand{\runningtitle}{约定与适用范围}
+\input{D.tex}
+
+\Needspace{18\baselineskip}
+\section*{致谢}
+\addcontentsline{toc}{section}{致谢}
+我们尤其感念 Dietmar Salamon。他提出通过带边界三维流形上的瞬子 Floer 理论研究 Atiyah--Floer 猜想，这一构想指引了我们的工作。我们深深感谢 Salamon 和 Katrin Wehrheim 为具有拉格朗日边界条件的瞬子 Floer 同调奠定的基础。
+
+我们感谢 Mike Miller Eismeier 在瞬子同调方面所做的工作，其中包括他与 Aliakbar Daemi 的合作成果。本文对普通瞬子 Floer 同调群的识别依赖于这些结果。我们也感谢 Aliakbar Daemi 和 Kenji Fukaya（深谷贤治）对整同调球面情形下 Atiyah--Floer 猜想的表述，这一表述是本文的出发点。
+
+在构造比较映射时，我们得益于 Simon Donaldson 和 Matthias Schwarz 的思想，以及 Salamon 和 Wehrheim 对这些思想的发展。
+
+我们感谢欧拉智能体在构建证明和撰写论文方面提供的大量协助，也感谢 GPT 和 Gemini 协助审查数学论证及其表述。
+
+我们对本文的全部内容承担完全责任，包括所有数学主张、证明以及任何错误或疏漏。
+
+\clearpage
+\phantomsection
+\addcontentsline{toc}{section}{参考文献}
+\linespread{1.0}\selectfont
+\begin{thebibliography}{Weh05a}
+\raggedright
+
+\bibitem[Ati88]{atiyah1988} M.~Atiyah, \textit{New invariants of 3- and 4-dimensional manifolds}, Proc. Sympos. Pure Math. \textbf{48} (1988), 285--299.
+
+\bibitem[Bai21]{bai2021} S.~Bai, \textit{A symplectic formula of generalized Casson invariants}, \href{https://arxiv.org/abs/2102.03665v1}{arXiv:2102.03665v1}.
+
+\bibitem[BBH13]{bhosle2013} U.~Bhosle, I.~Biswas and J.~Hurtubise, \textit{Grassmannian framed bundles and generalized parabolic structures}, \href{https://arxiv.org/abs/1202.4239v4}{arXiv:1202.4239v4}.
+
+\bibitem[BJP08]{birman2008} J.~S.~Birman, D.~Johnson and A.~Putman, \textit{Symplectic Heegaard splittings and linked abelian groups}, in \textit{Groups of Diffeomorphisms}, Adv. Stud. Pure Math. \textbf{52} (2008), 135--220, \href{https://arxiv.org/abs/0712.2104v2}{arXiv:0712.2104v2}.
+
+\bibitem[Dem12]{demailly2012} J.-P.~Demailly, \textit{Complex analytic and differential geometry}, 2012, \href{https://www-fourier.univ-grenoble-alpes.fr/~demailly/manuscripts/agbook.pdf}{author's text}.
+
+\bibitem[DF17]{daemi2017} A.~Daemi and K.~Fukaya, \textit{Atiyah--Floer conjecture: a formulation, a strategy of proof and generalizations}, Proc. Sympos. Pure Math. \textbf{99} (2018), 23--57. Numbering from \href{https://arxiv.org/abs/1707.03924v1}{arXiv:1707.03924v1}.
+
+\bibitem[DF22a]{daemi2022a} A.~Daemi and K.~Fukaya, \textit{Monotone Lagrangian Floer theory in smooth divisor complements: I}, \href{https://arxiv.org/abs/1808.08915v2}{arXiv:1808.08915v2}.
+
+\bibitem[DF22b]{daemi2022b} A.~Daemi and K.~Fukaya, \textit{Monotone Lagrangian Floer theory in smooth divisor complements: II}, \href{https://arxiv.org/abs/1809.03409v2}{arXiv:1809.03409v2}.
+
+\bibitem[DF22c]{daemi2022c} A.~Daemi and K.~Fukaya, \textit{Monotone Lagrangian Floer theory in smooth divisor complements: III}, \href{https://arxiv.org/abs/2211.02095v1}{arXiv:2211.02095v1}.
+
+\bibitem[DFL21]{daemi2021} A.~Daemi, K.~Fukaya and M.~Lipyanskiy, \textit{Lagrangians, $\mathrm{SO}(3)$-instantons and the Atiyah--Floer conjecture}, \href{https://arxiv.org/abs/2109.07032v1}{arXiv:2109.07032v1}.
+
+\bibitem[DFL24]{daemi2024} A.~Daemi, K.~Fukaya and M.~Lipyanskiy, \textit{Lagrangians, $\mathrm{SO}(3)$-instantons and mixed equation}, Geom. Funct. Anal. \textbf{34} (2024), 659--732.
+
+\bibitem[DME26]{daemi2026} A.~Daemi and M.~Miller Eismeier, \textit{Instantons and rational homology spheres}, \href{https://arxiv.org/abs/2210.14071v2}{arXiv:2210.14071v2}.
+
+\bibitem[DS07]{dostoglou2007} S.~Dostoglou and D.~A.~Salamon, \textit{Corrigendum: Self-dual instantons and holomorphic curves}, Ann. of Math. (2) \textbf{165} (2007), 665--673.
+
+\bibitem[DS94]{dostoglou1994} S.~Dostoglou and D.~A.~Salamon, \textit{Self-dual instantons and holomorphic curves}, Ann. of Math. (2) \textbf{139} (1994), 581--640.
+
+\bibitem[Flo88a]{floer1988a} A.~Floer, \textit{An instanton-invariant for 3-manifolds}, Comm. Math. Phys. \textbf{118} (1988), 215--240.
+
+\bibitem[Flo88b]{floer1988b} A.~Floer, \textit{Morse theory for Lagrangian intersections}, J. Differential Geom. \textbf{28} (1988), 513--547.
+
+\bibitem[Hue95]{huebschmann1995} J.~Huebschmann, \textit{Symplectic and Poisson structures of certain moduli spaces I}, Duke Math. J. \textbf{80} (1995), 737--756.
+
+\bibitem[Jef94]{jeffrey1994} L.~C.~Jeffrey, \textit{Extended moduli spaces of flat connections on Riemann surfaces}, Math. Ann. \textbf{298} (1994), 667--692.
+
+\bibitem[Ler95]{lerman1995} E.~Lerman, \textit{Symplectic cuts}, Math. Res. Lett. \textbf{2} (1995), 247--258.
+
+\bibitem[Lip14]{lipyanskiy2014} M.~Lipyanskiy, \textit{Gromov--Uhlenbeck compactness}, \href{https://arxiv.org/abs/1409.1129v1}{arXiv:1409.1129v1}.
+
+\bibitem[LL95]{lee1995} R.~Lee and W.~Li, \textit{Floer homologies for Lagrangian intersections and instantons}, \href{https://arxiv.org/abs/math/9506221v1}{arXiv:math/9506221v1}.
+
+\bibitem[ME25]{miller2025} M.~Miller Eismeier, \textit{Equivariant instanton homology}, \href{https://arxiv.org/abs/1907.01091v3}{arXiv:1907.01091v3}.
+
+\bibitem[MrW10]{mrowka2010} T.~S.~Mrowka and K.~Wehrheim, \textit{$L^2$-topology and Lagrangians in the space of connections over a Riemann surface}, Geom. Funct. Anal. \textbf{20} (2010), 1278--1305.
+
+\bibitem[MW12]{manolescu2012} C.~Manolescu and C.~Woodward, \textit{Floer homology on the extended moduli space}, in \textit{Perspectives in Analysis, Geometry, and Topology}, Progr. Math. \textbf{296} (2012), 283--329, \href{https://arxiv.org/abs/0811.0805v3}{arXiv:0811.0805v3}.
+
+\bibitem[Sal95]{salamon1995} D.~Salamon, \textit{Lagrangian intersections, 3-manifolds with boundary, and the Atiyah--Floer conjecture}, Proceedings of the International Congress of Mathematicians, Z\"urich 1994, Birkh\"auser, 1995, 526--536.
+
+\bibitem[SW08]{salamon2008} D.~Salamon and K.~Wehrheim, \textit{Instanton Floer homology with Lagrangian boundary conditions}, Geom. Topol. \textbf{12} (2008), 747--918.
+
+\bibitem[SW25]{salamon2025} D.~Salamon and K.~Wehrheim, \textit{An open-closed isomorphism for instanton Floer homology}, \href{https://math.berkeley.edu/~katrin/papers/floer-two.pdf}{preprint}, October 31, 2025.
+
+\bibitem[Weh05a]{wehrheim2005a} K.~Wehrheim, \textit{Anti-self-dual instantons with Lagrangian boundary conditions I. Elliptic theory}, Comm. Math. Phys. \textbf{254} (2005), 45--89, \href{https://math.berkeley.edu/~katrin/papers/asd_elliptic.pdf}{corrected version}.
+
+\bibitem[Weh05b]{wehrheim2005b} K.~Wehrheim, \textit{Anti-self-dual instantons with Lagrangian boundary conditions II. Bubbling}, Comm. Math. Phys. \textbf{258} (2005), 275--315.
+
+\bibitem[Woo96]{woodward1996} C.~Woodward, \textit{The classification of transversal multiplicity-free group actions}, Ann. Global Anal. Geom. \textbf{14} (1996), 3--42.
+
+\bibitem[Wue26]{wuebben2026} B.~J.~Wuebben, \textit{Cobordism maps and Atiyah--Floer isomorphisms for framed instanton homology I}, \href{https://arxiv.org/abs/2611.10002v1}{arXiv:2611.10002v1}.
+\end{thebibliography}
+\end{document}

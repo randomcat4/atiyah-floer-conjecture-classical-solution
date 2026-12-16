@@ -1,0 +1,211 @@
+\section{Ordered stabilizations and inverse estimates}\label{app:linear}
+
+We describe the orientation transport used when a linear problem is
+completed by finitely many columns and tests. Throughout this appendix
+the spaces are real Banach spaces. We take operators in the bounded
+operator topology, using the domain norm of the problem in question.
+For varying spaces we work in local trivializations of both spaces,
+including any trace conditions in the domain.
+
+\subsection{Stabilized charts}
+
+Let $D:X\to Y$ be Fredholm. Put $N=\ker D$, $H_D=\cokerop D$,
+$h=\dim H_D$ and $k=\indop D$. Write
+$\detl D=\detl N\otimes(\detl H_D)^*$.
+Choose an ordered finite-dimensional space $F$ of dimension $n$ and
+columns $C:F\to Y$ making
+\[
+ D_F:X\oplus F\longrightarrow Y,\qquad D_F(x,f)=Dx+Cf
+\]
+onto. One can take representatives of a basis of $H_D$ from any
+dense linear subspace of $Y$. With $N_F=\ker D_F$ and
+$U=\ker([C]:F\to H_D)$ the kernel sequence is
+\[
+ 0\longrightarrow N\longrightarrow N_F
+ \xrightarrow{\operatorname{pr}_F} F\xrightarrow{[C]}H_D
+ \longrightarrow0 .
+\]
+Use lower case letters for bases and their exterior products, and
+stars for dual volumes. For bases $a,b,u$ of $N,H_D,U$ use the chart
+\begin{equation}\label{eq:abc-chart}
+ \begin{aligned}
+ j_F:\detl D&\longrightarrow\detl N_F\otimes(\detl F)^*,\\
+ a\otimes b^*&\longmapsto
+ (-1)^{nh}(a\wedge\widetilde u)\otimes
+                       (u\wedge\widetilde b)^* .
+ \end{aligned}
+\end{equation}
+Here each lift of $u_i$ has the form $(x_i,u_i)$ with $Dx_i=-Cu_i$,
+and $[C]\widetilde b_i=b_i$. Changes of lifts are shears. A basis
+change in $U$ contributes mutually inverse determinants. At a
+surjection this convention puts the original kernel before lifts
+of the added parameters.
+
+\begin{lemma}\label{lem:abc-enlarge}
+The charts \eqref{eq:abc-chart} define a line bundle for continuous
+Fredholm families. To enlarge a stabilizing list, append lifts of
+the new parameters to the stabilized kernel basis and append the
+parameters in the same order to the basis under the dual.
+\end{lemma}
+
+\begin{proof}
+A surjection with finite-dimensional kernel has a bounded right
+inverse $R$ by restriction to a closed complement. Near the central
+operator the family has right inverses
+$R_t=R(D_{t,F}R)^{-1}$. The projections $1-R_tD_{t,F}$ restrict to
+isomorphisms from the central kernel to the nearby kernels, since
+the same complement works throughout. Thus the right side of
+\eqref{eq:abc-chart} is locally a line bundle.
+
+Add columns $C':G\to Y$, $\dim G=m$. For a basis $g$ of $G$ the
+vectors $(-R_tC'g_i,g_i)$ lift it to $N_{F\oplus G}$. Their
+projections to $F\oplus G$ extend a basis of $U$ to a basis of the
+new kernel of the cokernel map. In \eqref{eq:abc-chart} these
+projections precede $\widetilde b$. Moving them to the end costs
+$(-1)^{mh}$, cancelled by the change of the prefactor. Their $F$
+components can now be removed by a shear. This proves the asserted
+transition in continuous frames, including where $h$ jumps.
+
+Successive enlargements give the same transition as their concatenation
+since the lifts differ only by earlier kernel vectors. A permutation
+of the added parameters acts on both volumes. Compare two lists by
+adjoining both, retaining separate copies even of coincident columns.
+The triple enlargement gives the cocycle identity. In any one chart
+the multiplier for a change of the displayed frames is the determinant
+of the kernel change divided by that of the parameter change.
+\end{proof}
+
+The construction is natural for changes of domain and target coordinates
+by transport of columns and lifts. More generally, suppose $D'I=JD$
+with continuous linear maps on domains and targets inducing isomorphisms
+on kernels and cokernels. The columns $JC$ stabilize $D'$, and
+$I\oplus1_F$ identifies the two stabilized kernels by the kernel
+sequence. Formula~\eqref{eq:abc-chart} therefore induces the same
+map as the two isomorphisms on the original determinants. This proves
+continuity for families of such identifications. In particular the
+orientation double cover has path transport invariant under homotopies
+relative to the endpoints, by lifting paths and homotopies in the
+local trivializations.
+
+\subsection{Order of summands and parameters}
+
+\begin{lemma}\label{lem:abc-order}
+For an ordered pair $D_1,D_2$ of indices $k_1,k_2$ use the product
+$\detl D_1\otimes\detl D_2\to\detl(D_1\oplus D_2)$ given in
+stabilized charts by
+\begin{equation}\label{eq:abc-order}
+ (a_1\otimes f_1^*)\otimes(a_2\otimes f_2^*)
+ \longmapsto (-1)^{n_1 k_2}
+       (a_1\wedge a_2)\otimes(f_1\wedge f_2)^* ,
+\end{equation}
+where $a_i$ frames $N_{i,F_i}$ and $f_i$ frames $F_i$ of dimension
+$n_i$. This is independent of stabilization, associative and unital
+for an invertible summand. Exchanging the two operators costs
+$(-1)^{k_1 k_2}$.
+\end{lemma}
+
+\begin{proof}
+Enlarging the first list by $m$ moves $m$ lifts past $k_2+n_2$
+kernel vectors and $m$ parameters past $n_2$ parameters. The parity
+$m(k_2+2n_2)$ gives precisely the change of the sign in
+\eqref{eq:abc-order}. Enlargement on the right already appends both
+lists at the end. The exponent for three operators is
+$\sum_{i<j}n_i k_j$ in either bracketing. An invertible summand
+uses the empty list and the unit in degree zero. A transposition
+has exponent
+\[
+ (k_1+n_1)(k_2+n_2)+n_1n_2+n_1 k_2+n_2 k_1
+ \equiv k_1 k_2\pmod 2 .
+\]
+\end{proof}
+
+For an actual domain parameter $P$ of dimension $p$ put
+$D^P(x,v)=Dx+Bv$. Order its line as $\detl D\otimes\detl P$.
+A stabilizer $F$ for $D$ gives the short exact sequence
+\[
+ 0\longrightarrow N_F(D)\longrightarrow N_F(D^P)
+                  \longrightarrow P\longrightarrow0 .
+\]
+Lift $v$ by solving $D_F(x,f)=-Bv$ and using $(x,v,f)$.
+The map in charts is
+\[
+ (a\otimes f^*)\otimes v\longmapsto
+     (-1)^{np}(a\wedge\widetilde v)\otimes f^* .
+\]
+Indeed adding $m$ columns interchanges $m$ lifts with the $p$
+parameter lifts, accounting for the change in sign. Equivalently,
+start with $D\oplus(P\to0)$ and turn on $B$ along a straight line.
+Formula~\eqref{eq:abc-order} at zero and the lifted bases along this
+path give the displayed map. In particular moving a first-piece
+parameter to the end of an ordered pair costs $(-1)^{p k_2}$.
+If $D^P$ is onto, one can simply use $P$ as the stabilizing list
+for $D$ in \eqref{eq:abc-chart} and evaluate the dual volume on
+the parameter volume. Indeed take $F$ to be a copy of $P$ with
+$C=B$. In the splitting
+\[
+ N_F(D^P)\longrightarrow\ker D^P\oplus F,\qquad
+ (x,v,f)\longmapsto\big((x,v+f),f\big),
+\]
+the old kernel maps to a graph over $\ker D^P$, and the lifts
+$(0,v,-v)$ contribute $(-1)^p$ in the last slot. This cancels
+$(-1)^{p^2}$ in the chart map.
+
+\subsection{Ordered tests and small errors}
+
+Take $T$ of dimension $k+n$ with an ordered basis. A bounded test
+$\ell:X\oplus F\to T$ gives coordinates on $N_F$ precisely when
+\[
+ \mathcal B=(D_F,\ell):X\oplus F\longrightarrow Y\oplus T
+\]
+is an isomorphism. Indeed one first solves the equation and then
+adjusts by its kernel. A collection of functionals separating the
+stabilized kernel contains a basis of its dual by finite
+dimensionality. Put $W t=\mathcal B^{-1}(0,t)$. The test frame of
+$N_F$ is the image by $W$ of the ordered basis of $T$. Replacing
+$\ell$ by another coordinate test $\ell'$ replaces $W$ by
+$W(\ell'W)^{-1}$ in the new coordinates. Thus the determinant
+of this change is included whenever the order of tests is changed.
+
+\begin{lemma}[Small errors in a stabilized chart]\label{lem:abc-inverse}
+Suppose $\|\mathcal B^{-1}\|\le M$. Use sum norms on the displayed
+direct sums. On the same spaces let
+$\widehat{\mathcal B}=(\widehat D_{\!F},\widehat\ell)$ be another
+bounded pair, with $\widehat D_{\!F}(x,f)=\widehat D x+\widehat C f$.
+If $\varepsilon=\|\widehat{\mathcal B}-\mathcal B\|$ and
+$M\varepsilon<1$, the segment $\mathcal B_s=\mathcal B+
+s(\widehat{\mathcal B}-\mathcal B)$, $0\le s\le1$, consists of
+isomorphisms, with
+\[
+ \|\mathcal B_s^{-1}\|\le\frac{M}{1-sM\varepsilon},\qquad
+ \|\mathcal B_s^{-1}-\mathcal B^{-1}\|
+       \le\frac{sM^2\varepsilon}{1-sM\varepsilon}.
+\]
+The ordered test frames transport the stabilized determinants
+along this segment. In particular a vector $z$ with prescribed
+test value $\widehat\ell z=t$ has a unique correction to the new
+stabilized kernel with that value, of norm at most
+$M\|\widehat D_{\!F}z\|/(1-M\varepsilon)$.
+\end{lemma}
+
+\begin{proof}
+Invert $1+s(\widehat{\mathcal B}-\mathcal B)\mathcal B^{-1}$
+by its norm-convergent geometric series. The first row is therefore
+onto with kernel $\mathcal B_s^{-1}(0,T)$. Removing the finite
+columns gives a Fredholm operator of index $\dim T-\dim F$, since
+restriction to a finite-codimensional closed subspace of the source
+of an isomorphism has closed image of the same codimension, and
+projection off $T$ is Fredholm of index $\dim T$. The vectors
+$\mathcal B_s^{-1}(0,t_i)$ for the ordered basis $t_i$ are
+continuous kernel frames in \eqref{eq:abc-chart}. The correction is
+$-\widehat{\mathcal B}^{-1}(\widehat D_{\!F}z,0)$.
+\end{proof}
+
+In an application to concatenation one first identifies the spaces
+of the completed operators, including any spare invertible summand.
+Apply the lemma in these coordinates to the ordered direct sum,
+keeping both the lists of columns and the tests in piece order.
+Under its norm hypothesis the resulting orientation is the product
+\eqref{eq:abc-order} followed by transport. The bound is uniform
+when $M$ is bounded and $M\varepsilon$ stays below a fixed number
+less than one. Two interpolations inside the same inverse bound
+$\|\mathcal B'-\mathcal B\|<1/M$ are homotopic there by convexity.

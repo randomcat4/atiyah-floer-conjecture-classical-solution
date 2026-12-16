@@ -1,0 +1,2492 @@
+\section{The signed comparison on the fixed product}\label{sec:08-cylinder}
+
+Fix the displacement $H$ and the product metric
+$ds^2+dt^2+g_\Surf$ of Set-up~\ref{setup:standing}. On $\RR\times\Slab=\Band\times\Surf$
+we put $H$ into the two boundary conditions and take the interior
+potential to be zero. The two product descriptions serve different
+purposes. On the cylinder we compute the index of a smooth configuration
+with exponential critical limits. On the complex surface we recover the strip and identify the
+solutions for which all surface restrictions are semistable. The
+index cost of an unstable restriction will put every trajectory needed
+for the count in this correspondence.
+
+The last step is a comparison of signs. It uses a marked equation
+on the strip, first to compare the linearizations and then to
+transport orientations on configurations. The result is
+Theorem~\ref{thm:signed-open}. Throughout, the holomorphic bundle
+construction uses the fixed $\Jcut$ of Theorem~\ref{thm:cut}.
+
+\subsection{Cylinder equations and the two spaces of traces}
+
+We give the conventions for an interior potential $p$ also on the
+closed cylinder, for use in the filling construction. In Sobolev
+superscripts $p$ denotes the integrability exponent. Write $\mathbb D$
+for the closed unit disk. A critical label is a gauge class of critical
+connections.
+
+\begin{definition}\label{def:cylinder}
+On $M=\Slab$ or $\Closed$ a \emph{holonomy potential} is a finite sum
+of disk integrals of the form
+\[
+ p(A)=\int_{\mathbb D} f(z,\rho(z,A))\,d^2z,\qquad
+ dp(A)b=\int_M\langle b\wedge\tau_p(A)\rangle .
+\]
+In each integral $\rho$ is the tuple of holonomies of oriented embedded
+solid tori $\RR/\ZZ\times\mathbb D\to\operatorname{int}M$,
+agreeing as maps near the whole initial disk. The smooth function $f$
+is invariant under simultaneous conjugation and supported away from the
+disk boundary. A \emph{separated term} has $f(z,x)=m(z)\varphi(x)$
+with $m$ a smooth nonnegative probability density coefficient and
+$\varphi$ supported on tuples containing a noncommuting pair.
+
+At a critical connection $F_A+\tau_p(A)=0$ nondegeneracy means that
+$\ker(d_A+d\tau_p(A))$ on spatial one-forms consists of infinitesimal
+gauges. On $\Slab$ impose the surface conditions $\Lb(H)$ and their
+tangents for variations. A trajectory $\Xi$ solves
+\[
+ (F_\Xi+\tau_p(\Xi_M))^+=0,\qquad
+ E(\Xi)=\tfrac12\int_{\RR\times M}|F_\Xi+\tau_p(\Xi_M)|^2\dvol<\infty .
+\]
+For a smooth configuration with exponential critical limits $a,b$,
+use the augmented linearization and adjusted index
+\[
+ \asdl_{\Xi,w}v=\big((d_\Xi v+d\tau_p(\Xi_M)v_M)^+,
+             -w^{-2}d_\Xi^*(w^2v)\big),\qquad
+ \iad=\indop\asdl_{\Xi,w}-\Stab a-\Stab b .
+\]
+Use $H^1_\delta\to L^2_\delta$, zero normal component and tangential
+surface trace in the closed tangent space. In $W^{k,p}_\delta$ use
+the $L^p$ closure for this tangent condition. Indices precede translation
+quotients. The \emph{ray condition} requires that $\Triv$ be a
+nondegenerate critical point for every potential $r p$, $0\le r\le1$.
+\end{definition}
+
+For a tuple with embeddings $\gamma_j$, let $P_j$ be transport from
+angle zero and set $d_j f(\rho_j\xi)=\langle u_j,\xi\rangle$. Varying
+the equation $P'_j=-A(\dot\gamma_j)P_j$ gives
+\[
+ \rho_j^{-1}\dot\rho_j
+   =-\int_0^1 \operatorname{Ad}_{P_j(\vartheta)^{-1}}
+                          b(\dot\gamma_j(\vartheta))\,d\vartheta,\qquad
+ \tau_p=\sum_j(\gamma_j)_*
+                 \bigl(-\operatorname{Ad}_{P_j}u_j\,d^2z\bigr)
+\]
+for the term in question, with pushforward using the orientations
+\cite[(9), (130)--(132)]{salamon2008}. In the second formula use
+the cut tori and sum across their common disk. Indeed
+$P_j(\vartheta+1)=P_j(\vartheta)\rho_j$, the short transports
+coincide, and differentiating simultaneous conjugation invariance
+gives $\sum_j(\operatorname{Ad}_{\rho_j}-1)u_j=0$. This proves
+smooth matching of the sum. At a smooth connection, linearization
+uses partial and full circle integrals of the variation with smooth
+coefficients. These are bounded on $L^2$ by Cauchy--Schwarz in the
+angle, including when the source and target lie in different tori of
+the tuple. Gauge invariance gives $d_A\tau_p(A)=0$ by integration
+by parts and gives equivariance by transforming the differential.
+
+We use the following conditions on boundary traces
+\cite[pp.~748, 753--754, (6)]{salamon2008}.
+\begin{enumerate}[label=\textup{(L\arabic*)},leftmargin=3em]
+\item $\Lb\subset\calA(\partial M)$ is a gauge invariant Fr\'echet
+submanifold consisting of flat connections. For $2<q<\infty$ its
+$L^q$ closure is a Banach submanifold with smooth part $\Lb$.
+At $A\in\Lb$ the smooth part of the Banach tangent is $T_A\Lb$,
+its own annihilator among smooth forms for the wedge integral.
+\item Modulo gauges based once per boundary component, $\Lb$ is
+compact, connected and simply connected with $\pi_2=0$.
+\item $\Lb$ contains zero. On $M$ with these traces and zero
+potential, $\Triv$ is nondegenerate and every other flat class
+is irreducible.
+\end{enumerate}
+
+\begin{proposition}\label{prop:traces}
+For every displacement the spaces $\Lb_l(H)$ are gauge invariant
+Lagrangians of flat connections for the integrated wedge pairing.
+Their $L^p$ closures for $2<p<\infty$ are smooth Banach submanifolds, smoothly
+parametrized for smooth finite-dimensional families with locally
+common compact supports. Their based quotients are diffeomorphic to
+$\SU^g$. The zero flat on $\Slab$ is nondegenerate and all other
+flat classes with these traces are irreducible. For transverse
+reduced intersection all are nondegenerate and the classes correspond
+to the labels.
+\end{proposition}
+
+\begin{proof}
+We first give charts at a single face. They will also determine
+the trace spaces in the linear boundary problem.
+
+\emph{Isotropic traces.}
+Conjugation invariance gives gauge invariance. The copies
+$L_l\simeq\SU^g$ of Proposition~\ref{prop:lift} vary smoothly.
+Indeed the horizontal lifts for an invariant metric on $\Rep^*$
+have locally common compact support by compactness of $\Rot$.
+Their flows extend by the identity near nonfree points.
+
+For family parameter $\lambda$ choose smooth flat representatives
+$A_\lambda(v)$ in local coordinates $v\in\RR^{3g}$ on $L_l$.
+The flat bundles from the universal cover have transition matrices
+given by words in the generators. In real rank four over a surface
+or handlebody a generic section misses zero. Extend it in parameters
+by a partition of unity, normalize, complete to a unitary determinant-one
+frame and adjust at $o$. Equal holonomies give a unique based
+gauge by parallel transport, smoothly in families.
+
+At $A=A_{\lambda_0}(0)$ write $C=\partial_v A_{\lambda_0}(0)$.
+Smooth path derivatives at fixed parameter thus form
+$V=d_A\Omega^0_o\oplus C\RR^{3g}$, the subscript imposing vanishing
+at $o$. Differentiating holonomy gives directness. All gauge directions
+belong to $V$ and pair trivially with covariantly closed variations
+by integration by parts. Before displacement, the variations of
+handlebody representatives are covariantly closed, so their wedge
+integral on the boundary vanishes by Stokes. On $\Rep^*$ the pairing descends
+to $\Red$ and is preserved by the Hamiltonian flow. Near an abelian
+tuple the original calculation applies unchanged.
+
+\emph{Ambient charts.}
+For $2<q<\infty$, $\xi,\eta\in W^{1,q}_o$ and $v,z\in\RR^{3g}$
+near zero use $K_\xi=e^{-\xi}(d\exp)_\xi$ and the chart
+\[
+ (\xi,v,\eta,z)\longmapsto (e^\xi)^*A_\lambda(v)+K_\xi*(d_A\eta+Cz).
+\]
+It is smooth into $L^q$ by Sobolev multiplication. At the center
+its differential $T(\xi,v,\eta,z)=d_A\xi+Cv+*(d_A\eta+Cz)$ is
+injective. Indeed the two parts are orthogonal by isotropy and density.
+If $d_A\xi$ is smooth then so is $\xi$, and a based parallel function
+vanishes.
+
+For the index, $(\xi,\eta)\mapsto d\xi+*d\eta$ on based
+$W^{1,q}$ functions is injective with cokernel the harmonic one-forms
+by Hodge decomposition. The base condition removes precisely the
+constants and the harmonic space has real dimension $6g$. The
+connection terms are compact into $L^q$. Adding the $6g$ columns
+therefore gives index zero, proving invertibility.
+
+Apply the inverse function theorem retaining $\lambda$. Multiplying
+by $K_\xi^{-1}$ expresses $d\xi+*d\eta$ in terms of the unknowns
+and output without derivatives. For smooth output elliptic regularity
+gains one derivative at a time, also for the linearized inverse.
+Thus the charts restrict smoothly in every higher order. In particular
+$\Omega^1=V\oplus *V$, so $V$ equals its wedge annihilator and
+is the smooth part of its $L^2$ closure.
+
+\emph{Closure.}
+Based $W^{1,q}$ translates lie in the closure by smoothing,
+normalizing in $S^3$ and correcting at $o$. Conversely let such
+translates $B_n=u_n^*A_n$ converge in $L^q$ with converging parameters.
+By compactness of $\SU^g$, pass to a subsequence and choose $A_n$
+converging smoothly in one local section. Then $du_n=u_nB_n-A_nu_n$
+gives a $W^{1,q}$ bound by unitarity, hence subsequential uniform
+convergence and by substitution strong $W^{1,q}$ convergence.
+This proves closedness. For $(\lambda_n,B_n)\to(\lambda_0,A)$
+the limit gauge is smooth by this equation, hence the identity by
+based uniqueness in the section through $A$. Thus the closure is
+locally $\eta=z=0$, with tangent at $A$ the $L^q$ closure of $V$.
+Fixed gauges transport charts to nonsmooth centers. To see
+the Banach Lagrangian condition explicitly, write $V_q$ for the
+closed tangent. The chart gives $L^q=V_q\oplus *V_q$ at a smooth
+representative. If $u+*v$, $u,v\in V_q$, annihilates $V_q$ under
+the wedge integral, testing against $v$ gives $\|v\|_2^2=0$ by
+isotropy. The same follows at every representative by gauge
+invariance. Flatness passes to distributions by $L^q$ convergence.
+
+\emph{Closed tangents and their projections.}
+For any $1<p<\infty$ and smooth $A$, the $L^p$ closure of $V$ is
+\begin{equation}\label{s06:trace-space}
+              d_A W^{1,p}(\Surf,\lieg)\oplus\Lambda_A ,
+\end{equation}
+where $\Lambda_A$ is the harmonic part of $V$. Indeed, annihilation
+under the wedge pairing of all smooth gauge derivatives gives
+distributional $d_A$-closedness. The flat Hodge decomposition then
+gives a $W^{1,p}$ primitive modulo a harmonic form. On smooth
+closed forms the exact summand lies in $V$, so $\Lambda_A$ is
+Lagrangian in the harmonic space. Testing against it selects
+precisely the harmonic forms in $\Lambda_A$. Conversely, smooth
+approximation gives the stated closure. This also describes the
+wedge annihilator of the smooth tangent, as in
+\cite[Remark~3.9]{salamon2008}. There is no
+point constraint on the primitives in \eqref{s06:trace-space}.
+
+Here is a trivialization useful even when the dimension of the
+parallel functions changes. At a center $A_*$ fix their $L^2$
+orthogonal complement in the potential space. Take $d_{A_*}$ on
+this complement, a basis of $\Lambda_{A_*}$, and the stars of these
+two blocks. This gives an isomorphism onto surface $H^j$ with
+$H^{j+1}$ potentials for every integer $j\ge0$. Indeed the Poincar\'e
+estimate on the complement follows by compactness, and the remaining
+bounds follow from the elliptic estimates for the two potentials
+in the Hodge decomposition. Keep the complement fixed, vary $d_A$
+and extend the finite columns as smooth tangent vectors in the
+face charts. Invertibility persists locally in each order.
+The first two blocks are isotropic. Testing against them eliminates
+the starred block, so their sum is exactly the tangent in that order.
+Thus the projections $P_A$ onto the tangent along its star vary
+smoothly in operator norm. For higher orders one can also bootstrap
+the inverse in order zero by the equation for the two potentials.
+
+For nearby projections $P,P'$ use $P'P+(1-P')(1-P)$, cutting off
+its difference from the identity in a normal collar on the surface
+one-form summand. This identifies the domains with zero normal
+component and tangential trace in the respective subspaces.
+Differentiating in the longitudinal variable and using the surface
+bounds in the remaining orders gives the corresponding identifications
+on a cylinder, with uniform bounds for smooth families on compact
+windows and up to smooth exponential limits.
+
+\emph{Critical tangents.}
+Transport along the interval identifies flat classes with
+$(L_0\cap L_1)/\Rot$. For common holonomy $\rho$ use the same $A$
+on both faces. Subtracting $d_A\int_0^t\phi(\tau)\,d\tau$ from a closed variation
+$\alpha(t)+\phi(t)\,dt$ preserves both tangent conditions and leaves
+a constant surface form. Infinitesimal holonomy on closed forms
+has kernel $d_A\Omega^0_o$. Indeed the primitive on the universal
+cover vanishing at a lift of $o$ descends exactly when its increments
+along generators vanish. In a parallel frame the increment on a
+loop with transport $P$ is $-P^{-1}\dot P$. Thus the description of
+$V$ on each face and the action of unbased gauges by conjugation identify
+the critical tangent modulo gauges with
+$(T_\rho L_0\cap T_\rho L_1)/T_\rho(\rho\Rot)$.
+
+Displacement fixes a neighborhood of the abelian locus. Common
+abelian representations extend over $\Closed$ with abelian image
+since $\pi_1(\Surf)$ surjects onto each $\pi_1(H_l)$. They are trivial
+by $H_1(\Closed)=0$. Likewise common tangents at $\Triv$ vanish,
+since differentiating words gives additive homomorphisms
+$\pi_1(\Closed)\to\lieg$. Hence $\Triv$ is nondegenerate and isolated.
+Nonabelian holonomy has centralizer $\{\pm1\}$. There reduced
+transversality makes the tangent quotient zero and isolates each
+connected orbit, giving the labels of
+Definition~\ref{def:regular}. The opposite surface orientations on
+the two faces preserve their annihilators. With one base point on
+each component the quotient of the product is $(S^3)^{2g}$, compact
+and connected with vanishing $\pi_1,\pi_2$. This proves
+\textup{(L1--3)} for $\Lb(H)$.
+\end{proof}
+
+\subsection{Spatial and cylindrical operators}
+
+On $\RR\times\Slab$ write $\Xi=A(s)+\Phi\,ds$, $w=e^{V(s)}$,
+with $V(s)=\delta|s|$ far out. On pairs $(b,\phi)$ of spatial
+one-forms and functions the augmented Hessian is
+\[
+ \mathcal H_{A,p}=
+ \begin{pmatrix}
+ *_\Slab(d_A+d\tau_p(A))&-d_A\\
+ -d_A^*&0
+ \end{pmatrix}.
+\]
+Its $H^1$ domain has $b_\nu=0$ and $b_\Surf$ in the closed
+tangent on both faces, with $\phi$ unrestricted. Identify $b+\phi\,ds$
+with this pair and $(*_\Slab c+ds\wedge c)/2$ with $c$.
+In temporal gauge the two rows of $\asdl_{\Xi,w}$ are
+\[
+ b_s+*_\Slab(d_A+d\tau_p(A))b-d_A\phi,\qquad
+ \phi_s-d_A^*b+2V'\phi .
+\]
+In general replace $\partial_s$ by $\nabla_s=\partial_s+[\Phi,\cdot]$.
+Thus
+\begin{equation}\label{s06:shift}
+ w\asdl_{\Xi,w}w^{-1}=\nabla_s+\mathcal H_{A,p}-I_{V'},
+ \qquad I_\epsilon=\operatorname{diag}(\epsilon,-\epsilon).
+\end{equation}
+The formal adjoint in these coordinates reverses $\nabla_s$ and
+keeps the shifted spatial operator. These are the signs and order of
+\cite[(17), (31), (63)--(64), (70)--(72)]{salamon2008}.
+
+\begin{theorem}[Salamon--Wehrheim]\label{thm:sw-linear}
+On the slab with traces $\Lb(H)$ take a fixed smooth interior
+holonomy potential on one tuple and suppose all critical points are
+nondegenerate. The spatial Hessian is self-adjoint Fredholm. At a
+critical point its kernel is $0\oplus\ker d_A$. Smooth finite-energy
+trajectories in temporal gauge converge exponentially to critical
+points at both ends. Two temporal solutions agreeing on a whole
+slice agree on their common interval.
+
+For smooth configurations converging with all derivatives on end
+windows to criticals with zero temporal component, $\asdl_{\Xi,w}$
+is Fredholm in weighted orders $k\to k-1$ for every integer $k\ge1$,
+$1<p<\infty$ and sufficiently small positive weights. Its index
+depends only on the homotopy class with fixed limits. At two
+irreducible limits the unweighted operator is Fredholm with the
+same index.
+\end{theorem}
+
+\begin{proof}
+The slab is compact and connected with nonempty boundary.
+Proposition~\ref{prop:traces} gives \textup{(L1--3)}, including
+the Sobolev tangent condition. The boundary form of the Hessian
+vanishes by isotropy and the two normal traces. Self-adjointness
+including equality of adjoint domains, the graph estimate and
+the critical kernel decomposition
+$H^1_{A,p}\oplus H_A^0$ are
+\cite[Proposition~3.1, (18)--(19), Remark~3.3(i)]{salamon2008}.
+Here $H^1_{A,p}$ denotes the coclosed critical deformations in the
+indicated domain. Nondegeneracy in Definition~\ref{def:cylinder}
+kills this summand.
+
+In temporal gauge $E=\int\|\partial_s A\|_2^2\,ds$ on solutions,
+so \cite[Theorem~5.1, (42)]{salamon2008} applies with exponent
+two. At the input reverse time, spatial orientation and the
+potential sign, preserving the perturbing two-form. Slice uniqueness
+is \cite[Proposition~8.6(i)]{salamon2008}. The product with these
+two oriented ends is \cite[Example~6.4, Definition~6.6]{salamon2008}.
+For the linear assertions use
+\cite[(61), (63), Theorems~6.7(i), 6.9(i--iii)]{salamon2008}
+with convergence on translated unit windows and the domain above. For exponential convergence one can also put
+$\Xi$ in temporal gauge on either tail. Integrate
+$\partial_s g=-\Phi g$ from a fixed slice, with a cutoff on the
+inner part of the tail. The coefficients and their spatial derivatives
+are integrable, so the gauge has a smooth limit with exponential
+error, by differentiating this equation. Such changes of end charts
+act isomorphically on the indicated spaces.
+\end{proof}
+
+The divergence row will be used to lift actual deformations. We give
+the scalar argument with the weight fixed on both ends.
+
+\begin{lemma}[Neumann inverse]\label{s06:neumann}
+For a smooth unitary connection on the product with uniformly
+smooth coefficients in the end charts and positive rates at both
+ends, the operator
+\[
+       w^{-2}d_\Xi^*w^2 d_\Xi\colon W^{k+1,p}_\delta
+             \longrightarrow W^{k-1,p}_\delta,\qquad
+             (d_\Xi\xi)(\nu)=0
+\]
+is an isomorphism for integers $k\ge1$ and $1<p<\infty$. At two irreducible
+limiting connections with smooth convergence the same holds at
+weight zero.
+\end{lemma}
+
+\begin{proof}
+Write $\delta$ for the rate on the tail in question. The weight
+preserves the normal condition. Conjugation gives
+\[
+ L=d_\Xi^*d_\Xi+(V')^2+V'',\qquad
+ (Ly,y)=\|d_\Xi y-y\,dV\|_2^2 .
+\]
+Indeed the cross term is $-V'\partial_s|y|^2$ before integration.
+The potential is $\delta^2$ on the tails. Thus the form controls
+$H^1$ modulo an $L^2$ norm on a compact part. A null vector has
+$w^{-1}y$ parallel and hence zero since $y\in L^2$. A sequence
+normalized in $H^1$ with form tending to zero would have a weakly
+convergent subsequence with zero limit and strong local $L^2$
+convergence, contradicting the estimate.
+
+At zero weight, irreducibility gives
+$\|y(s)\|_2\le C\|d_{A(s)}y(s)\|_2$ on all sufficiently distant
+slices, by compactness at the limits. On a bounded intervening
+region, parallel integration in $s$ from a unit end window and
+averaging the starting slice bound $\|y\|_2$ by $C\|d_\Xi y\|_2$.
+This again gives coercivity. In either case weak inversion and
+local Neumann regularity give the bounded inverse $L^2\to H^2$
+and the higher Hilbert orders. The local estimates are uniform
+on unit windows. For instance the gauge obtained by exponentiating
+$-(t-l)\Xi_t(s,l)$ with a face cutoff is the identity on the face
+and kills the normal coefficient there.
+
+For the other exponents put $\langle x\rangle=(1+x^2)^{1/2}$.
+Conjugating $L$ further by $e^{\epsilon\langle s-j\rangle}$
+changes it by $O(\epsilon)$ from $H^2$ to $L^2$, uniformly in
+$j\in\ZZ$, on the same domain. Invert this perturbation and undo
+the multiplier for data $f_j$ on the unit slab $B_j$ beginning
+at $j$. Uniqueness gives
+\[
+      \|L^{-1}f_j\|_{H^2(B_i)}
+            \le C e^{-\epsilon|i-j|}\|f_j\|_{L^2(B_j)}.
+\]
+Use $H^2\subset L^p$ for finite $p\ge2$ on these four-dimensional
+slabs, bounded volume and discrete convolution. This gives the
+$L^p$ bound, and self-adjoint duality gives it for $1<p<2$.
+Sum the local Neumann estimates on enlarged slabs and use density
+to obtain the inverse in the stated orders. For injectivity pair a
+homogeneous solution with the inverse on compact smooth dual data.
+Green's formula with exhausting cutoffs has vanishing errors by
+H\"older on the tails.
+\end{proof}
+
+\subsection{Compatible caps and the action of a configuration}
+
+A cap $B$ at a critical representative $A$ is a path in $\Lb(H)$
+from $A|_{\partial\Slab}$ to zero. Such paths exist by the local
+sections in Proposition~\ref{prop:traces} and connectedness of the
+based quotients and the surface gauge groups. Indeed a smooth map
+of a surface into $S^3$ misses a point and contracts in its complement.
+The same connectedness holds for $\calG(\Slab)$ by retraction.
+Extend $B$ to a path $A_\tau$ from $A$ to zero, by correcting
+an affine path with a collar extension of the trace difference.
+Use paths constant near their endpoints. Define
+\[
+ \begin{split}
+ \CSf_p(A,B)&=p(A)-
+        \int_0^1\int_\Slab\langle\dot A_\tau\wedge F_{A_\tau}\rangle\,d\tau,\\
+ \mu(A,B)&=\SFf\bigl(\mathcal H_{A_\tau,p}+I_\epsilon\bigr)_{0\le\tau\le1},
+ \qquad \epsilon>0\ \text{small},\\
+ \heightf(A,B)&=\mu(A,B)-2\CSf_p(A,B)/\pi^2 .
+ \end{split}
+\]
+Spectral flow counts upward crossings. For a configuration from
+$a$ to $b$ the caps are \emph{compatible} if the incoming one
+is homotopic relative to its endpoints to the trace path followed
+by the outgoing cap. We denote the values in such lifts by
+$\CSf_p(a),\mu_a$ and $\CSf_p(b),\mu_b$.
+
+\begin{theorem}[Capped index]\label{thm:sw-index}
+Under the hypotheses of Theorem~\ref{thm:sw-linear} assume the
+ray condition of Definition~\ref{def:cylinder}. The residues
+$\CSf_p(a)\bmod 4\pi^2$, $\mu_a\bmod8$ and the real numbers
+$\heightf_a$ descend to critical labels. In compatible caps a trajectory from $a$ to $b$
+satisfies
+\[
+  \iad+\Stab a=\mu_a-\mu_b=\heightf_a-\heightf_b+2E/\pi^2 .
+\]
+\end{theorem}
+
+\begin{proof}
+We first calculate with fixed caps on a path, then determine
+the change of cap by a periodic problem.
+
+\emph{The two lifts.}
+For
+\[
+ C(A)=\tfrac12\int_\Slab
+       \bigl(\langle A\wedge dA\rangle+
+             \tfrac13\langle A\wedge[A\wedge A]\rangle\bigr)
+\]
+the variation is
+$\int_\Slab\langle\dot A\wedge F_A\rangle
+ -\tfrac12\int_{\partial\Slab}\langle A\wedge\dot A\rangle$.
+Consequently our lift is
+\[
+ C(A)+p(A)-\tfrac12\int_0^1\int_{\partial\Slab}
+                    \langle B\wedge\dot B\rangle\,d\tau ,
+\]
+as in \cite[p.~758, Lemma~2.4]{salamon2008}. The boundary
+integral is invariant under fixed-end homotopies by isotropy.
+For spectral flow the endpoint kernels of the unshifted Hessians
+are purely scalar. Their orthogonal complements are invariant
+under $I_\epsilon$ and have a spectral gap by the graph estimate
+and compact inclusion. Thus the endpoints after shifting are
+invertible for all small $\epsilon>0$. Interior extensions with the
+same trace form an affine space, and homotopies of traces extend
+by the same collars. This proves homotopy invariance of both lifts
+with the cap class fixed.
+
+The definition keeps $p$ fixed. Equivalently one can turn it off
+along the cap, using $p$ at the start and zero at the finish.
+Interpolate the two choices of scalar multiplier. At $A$ the
+operator stays fixed and at zero the ray condition gives the same
+scalar kernel throughout, with a uniform complementary gap by
+compactness of the ray. A common small shift therefore gives
+a homotopy with invertible endpoints. For a sum of separated terms,
+each function vanishes on a neighborhood of the commuting tuples.
+Compactness of the sampling disks gives vanishing of the potential
+and all its derivatives near $\Triv$, so \textup{(L3)} implies
+the ray condition. Our open potential is the zero function on a
+single tuple, with constant ray.
+
+\emph{The path formula.}
+Take a smooth configuration $\Xi=A(s)+\Phi\,ds$ with exponential
+limits, including decay of $\Phi$. Dropping $\Phi$ in
+\eqref{s06:shift} changes the operator by a decaying order-zero
+term, compact from $H^1$ to $L^2$ by truncation. We may take $V=\delta|s|$ for $|s|\ge1$ since a compactly
+supported change of $V$ gives another such perturbation. The
+spatial path satisfies the $C^1$ window convergence in
+\cite[Theorem~6.11(i), (76)--(77)]{salamon2008}. Its trace extends
+smoothly at the ends in the coordinate $1/|s|$, since exponential
+errors are flat there. For $I=\indop\asdl_{\Xi,w}$ that theorem
+gives the path identity
+\begin{equation}\label{s06:path-shift}
+ \begin{split}
+ I&=\SFf\bigl(\mathcal H_{A(s),p}-I_{V'(s)}\bigr)\\
+  &=\mu_a-\mu_b+\Stab b-\dim H^1_{b,p}
+    =\mu_a-\mu_b+\Stab b .
+ \end{split}
+\end{equation}
+Indeed the constant shift $+I_\delta$ gives $\mu_a-\mu_b$ by
+concatenation with the outgoing cap. The actual shift starts at
+$+I_\delta$ and ends at $-I_\delta$. Moving the change to the
+outgoing critical, the scalars cross upwards and the one-forms
+downwards, and nondegeneracy gives $H^1_{b,p}=0$.
+
+Prepending the path to the outgoing cap gives in the same lifts
+\begin{equation}\label{s06:capped-action}
+ \CSf_p(a)-\CSf_p(b)=
+ -\int_\RR\int_\Slab
+ \big\langle(\partial_s A-d_A\Phi)\wedge(F_A+\tau_p(A))\big\rangle\,ds .
+\end{equation}
+Here the potential term follows by the chain rule. The $d_A\Phi$
+term integrates to zero by Bianchi, flat face traces and gauge
+invariance of the interior potential. This calculation applies to
+configurations. For a trajectory $\partial_s A-d_A\Phi=
+-*_\Slab(F_A+\tau_p(A))$, so the right side equals $E$.
+
+\emph{The period of a cap.}
+The two trace spaces fiber over $\SU^g$ by the based gauge groups.
+Since $\pi_1$ and $\pi_2$ of the bases vanish, the difference of
+any two caps is represented by appending at zero a loop
+$u(\tau)^*0$ of boundary connections, with $u=1$ near the cuts.
+This also follows from \cite[Lemma~2.4(iii)]{salamon2008}.
+Use the product orientation on $S^1\times\partial\Slab$ and put
+\[
+        d_\partial(u)=-\frac{1}{24\pi^2}\int_{S^1\times\partial\Slab}
+                         \trc\bigl((u^{-1}du)^3\bigr).
+\]
+This is the sum of the oriented degrees, since on the quaternionic
+triple the alternating trace is $-12$. For $B=u^{-1}d_{\partial\Slab}u$
+and $\psi=u^{-1}\partial_\tau u$ we have $\dot B=d_B\psi$.
+Integrating by parts on the closed faces and using
+$d_{\partial\Slab}B=-B\wedge B$ gives
+\[
+ \int_0^1\int_{\partial\Slab}\langle B\wedge\dot B\rangle\,d\tau
+   =-\int_0^1\int_{\partial\Slab}\trc(\psi B\wedge B)\,d\tau
+   =8\pi^2 d_\partial(u).
+\]
+Thus appending the loop changes $\CSf_p$ by
+$-4\pi^2 d_\partial(u)$, as in
+\cite[Lemma~2.4(ii), Corollary~2.5]{salamon2008}. All integer
+degrees occur, using a ball in one face away from the cuts and
+the mark.
+
+To compute the spectral flow, extend the \emph{connection} on the
+two collars. In inward coordinate $r$ put
+\[
+     A^u(\tau,r,x)=\chi(r)\,u(\tau,x)^{-1}d_{\partial\Slab}u(\tau,x)
+\]
+with $\chi=1$ near zero and supported in the collar. Extend by
+zero to the remaining slab, with zero temporal component. This
+gives a periodic connection $\mathbb A^u$ with identity seam,
+stationary and zero near each cut. In particular
+\[
+ -\frac{1}{4\pi^2}\int_0^1\int_\Slab
+            \langle F_{A^u}\wedge\partial_\tau A^u\rangle\,d\tau
+       =\deg(1,\mathbb A^u)=-d_\partial(u)
+\]
+by the preceding cap calculation, in the convention of
+\cite[Definition~4.1, Remark~4.2(iii)]{salamon2008}.
+
+We spell out the passage from the shifted flow on this interval to
+the periodic index. Extend the zero ends constantly on the line.
+By \cite[Theorem~A.4]{salamon2008} the index of
+$\partial_s+\mathcal H_{A^u(s),p}+I_\epsilon$ there is the
+upward flow on the interval. The domain charts in
+Proposition~\ref{prop:traces} are bounded on $L^2$ and identify
+the $H^1$ domains smoothly on compact intervals. They are constant
+on the ends. Together with the uniform graph bounds and the
+invertible shifted limits these give conditions (W1)--(W3) and
+(A1)--(A3) of that theorem, using
+\cite[Remark~A.1]{salamon2008} for the local trivializations.
+
+Close the line at $-R,R$ for $R$ large. On the two tails in
+coordinates $R+x,-R+x$, $|x|<R/2$, rotate the two fields and
+the two targets by
+\begin{equation}\label{s06:rotation}
+  (v_1,v_2)\longmapsto
+       (\cos\vartheta\,v_1+\sin\vartheta\,v_2,
+        -\sin\vartheta\,v_1+\cos\vartheta\,v_2)
+\end{equation}
+with angle increasing from $0$ to $\pi/2$ and derivatives of
+order $j\ge1$ bounded by $C_j R^{-j}$. Outside the band continue
+by the corresponding identifications. The first row closes the
+core periodically, the second makes a full constant cylinder from
+the unused tails. These are isometries in $L^2$ and uniformly
+bounded domain isomorphisms. The operators differ after pullback
+only by the derivative of the rotation, of norm $O(R^{-1})$.
+The extra cylinder is invertible by Fourier transformation in
+$s$ and the shifted gap. Hence the periodic index equals the
+line index by openness at the fixed line operator. On the circle
+remove the shift by compact perturbation, and remove the potential derivative
+since it is bounded on $L^2$ and $H^1$ embeds compactly here.
+Rescaling a period $T$ by $s=T\tau$ gives the metric
+$T^2(d\tau^2+T^{-2}g_\Slab)$. Removing the overall constant
+preserves self-duality and rescales divergence by a positive
+factor. The periodic theorem
+\cite[Theorem~4.3(ii)]{salamon2008} applies with $k=1$, exponent
+two, identity seam and \textup{(L1--2)}. The added flow is
+$8\deg(1,\mathbb A^u)=-8d_\partial(u)$. Thus the changes of the two lifts
+cancel in $\heightf$.
+
+Finally, join a spatial gauge to the identity and apply this
+path of gauges to the cap, starting at the given gauge. The
+shifted Hessians are pointwise unitarily conjugate, so their
+spectral flows agree. The extra derivative in the Chern--Simons
+integral is an infinitesimal gauge term, zero by Bianchi and
+flat traces. This proves descent, and
+\eqref{s06:path-shift}--\eqref{s06:capped-action} give the
+trajectory formula.
+\end{proof}
+
+At zero potential set
+\[
+      \mathfrak a_{\rm op}(\Xi)=
+      -\tfrac12\int_{\RR\times\Slab}\langle F_\Xi\wedge F_\Xi\rangle .
+\]
+\begin{corollary}[Paths on the open product]\label{cor:open-path}
+For displaced traces with transverse reduced intersections and
+zero potential let $\Xi=A(s)+\Phi\,ds$ be any smooth configuration
+with exponential critical limits $a,b$ and decaying $\Phi$.
+In compatible caps
+\begin{equation}\label{eq:open-path}
+  I-\Stab b=\iad+\Stab a=\mu_a-\mu_b
+     =\heightf_a-\heightf_b+2\mathfrak a_{\rm op}(\Xi)/\pi^2,
+  \qquad I=\indop\asdl_{\Xi,w}.
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+Proposition~\ref{prop:traces} gives the critical hypotheses.
+The right side of \eqref{s06:capped-action} is the mixed product
+in $-\tfrac12\langle F_\Xi\wedge F_\Xi\rangle$, occurring twice
+before the factor $1/2$. Now use \eqref{s06:path-shift}.
+\end{proof}
+
+\begin{definition}\label{def:open}
+Call fixed open data \emph{regular} if the criticals are nondegenerate,
+only $\Triv$ is reducible, the ray condition holds, and on all
+trajectories with $\iad\le7$ and at least one irreducible end
+$\asdl_{\Xi,w}$ is onto for every $k\ge1$, $1<p<\infty$ at sufficiently
+small positive weights. For the open system under consideration
+write $\Copen(H,p)$ for the rational space generated by irreducible
+labels, graded by $\mu$ modulo eight. Its differential $d_{\rm op}$ is defined by
+counting trajectories of $\iad=1$ from the negative to the positive
+label modulo gauge and translation. Use coherent determinant
+orientations in the order of the pieces, comparing with positive
+translation at a rigid point.
+\end{definition}
+
+This is the regularity range of \cite[Definition~8.2]{salamon2008}
+with the ray condition explicit. We prove regularity for $p=0$ in
+Theorem~\ref{thm:linearization} and construct the signed complex
+in Theorem~\ref{thm:signed-open}.
+
+\subsection{Holomorphic families and the Dirichlet problem}\label{sec:09-families}
+
+We solve the same boundary value problem twice. On the marked
+strip it determines the holomorphic frame up to a constant rotation.
+On the product it determines the metric of the instanton. Both
+applications require control up to the faces and along the two
+infinite ends, also for families.
+
+\begin{lemma}\label{lem:families-gauge}
+Let $a$ be a smooth traceless $2\times2$ matrix on a disk about $z_*$
+times a parameter manifold. Then locally about any compact parameter
+set, on a smaller disk there is a smooth determinant-one complex gauge $h$
+with $h(z_*)=1$ and $(\partial_{\bar z}+a)h=0$. It can be chosen
+holomorphic in any parameters in which $a$ is holomorphic.
+\end{lemma}
+
+\begin{proof}
+Take a cutoff $\chi$ supported within radius $\epsilon$, equal to $1$
+near $z_*$ and independent of the parameters. Solve
+$h_1=1-(\pi z)^{-1}*(\chi a h_1)$ on the plane. The kernel has
+$\bar z$-derivative $\delta_0$ by integration around a shrinking circle,
+and integrating its modulus over the support gives operator norm
+$O(\epsilon\|a\|_\infty)$ on bounded continuous matrices. The geometric
+series thus gives a solution close to $1$, smooth in parameters and
+holomorphic in the indicated ones. Translating $\chi a$
+also gives smooth dependence in the sup norm and translates the solution,
+which proves spatial smoothness. Right multiply by $h_1(z_*)^{-1}$ and
+divide by the square root near $1$ of the resulting determinant, which
+is holomorphic in $z$ near $z_*$ by tracelessness.
+\end{proof}
+
+In two complex variables trivialize one component first. Integrability
+makes the remaining coefficient holomorphic in the first variable, so
+the lemma supplies interior holomorphic frames. It also trivializes the
+strip component locally in $z$ simultaneously over $\Surf$.
+
+\subsubsection{The Dirichlet inverse}
+
+\begin{lemma}\label{s06:dirichlet-inverse}
+Let $C$ be a closed Riemann surface with compatible metric or a point.
+On $\Band\times C$ with the product metric let $\nabla$ be a metric
+connection on a Euclidean bundle and $B$ a skew-adjoint endomorphism.
+Assume uniformly smooth coefficients in unitary or orthogonal charts
+of bounded geometry, including at the boundary. For $|\lambda|<\pi$
+and each integer $m\ge0$,
+\[
+   \mathcal P=\nabla^*\nabla+B\colon
+   \{v\in H^{m+2}_\lambda:v|_{\partial\Band\times C}=0\}
+                  \longrightarrow H^m_\lambda
+\]
+is an isomorphism. The inverse bounds are uniform under uniform
+coefficient bounds in the relevant orders and for $\lambda$ in
+compact subintervals of $(-\pi,\pi)$.
+\end{lemma}
+
+\begin{proof}
+Put $\sigma=(1+s^2)^{1/2}$. For $|\lambda|<\pi$ conjugate $\mathcal P$ by $e^{\lambda\sigma}$,
+an equivalent weight for $H^m_\lambda$. Pairing the two derivatives
+$\nabla v\mp\lambda v\,d\sigma$ gives the diagonal of the bounded
+weak form on zero-trace $H^1$,
+\[
+ \|\nabla v\|_2^2-\lambda^2\|v\,d\sigma\|_2^2
+ \ \ge\ (1-\lambda^2/\pi^2)\|\nabla v\|_2^2 .
+\]
+The term $B$ pairs to zero on the diagonal. In $t$-parallel frames
+$\pi\|v\|_2\le\|\nabla_t v\|_2$ follows by integrating
+$|p'-\pi\cot(\pi t)p|^2$ on compactly supported functions and taking
+closure. Hence the gradient controls $H^1$. The operator representing
+the form is bounded below with closed range, and any vector perpendicular
+to the range has zero form value. This proves weak invertibility.
+
+On nested coordinate boxes $V'\subset V$, including half boxes sharing
+a flat zero face, the conjugated operator $\mathcal P_\lambda$ satisfies
+\begin{equation}\label{eq:families-local}
+ \|v\|_{H^{m+2}(V')}\lesssim_m
+ \|\mathcal P_\lambda v\|_{H^m(V)}+\|v\|_{H^{m+1}(V)},\qquad m\ge0 .
+\end{equation}
+For $m=0$ test with $-T_{-\ell}(\chi^2 T_\ell v)$ for a tangential difference
+quotient $T_\ell$ and cutoff $\chi$ supported away from artificial sides.
+Translations preserve the zero trace, so this test is admissible.
+In divergence form, discrete integration by parts puts the translated
+positive principal coefficients on $\chi dT_\ell v$. Terms from differencing
+coefficients or differentiating $\chi$ cost at most
+$c\|v\|_{H^1}(\|\chi dT_\ell v\|_2+\|v\|_{H^1})$ by
+$\|T_\ell v\|_2\le\|dv\|_2$ on enlarged boxes. Applying this last bound
+to $\chi^2 T_\ell v$ controls the $L^2$ norm of the test by the same
+parenthesis up to a constant, for the source and lower terms.
+Absorb and take weak limits, then solve for the double normal
+derivative. For $m>0$ apply this to $m$ tangential derivatives, still
+of zero trace by differencing. Commutators cost at most $m+1$
+derivatives. Differentiating the equation for two normals gives the
+rest in increasing normal count. In the interior use all axes.
+This works also for $\Delta$ with smooth bounded lower terms.
+Summing over boxes of bounded overlap and inducting gives the
+Dirichlet isomorphism $\mathcal P:H^{m+2}_\lambda\to H^m_\lambda$
+with zero trace on the domain.
+These estimates use only the stated bounds. In fixed bundle
+coordinates the inverse is smooth in operator norm for smoothly
+varying coefficients with those bounds, by the inverse series.
+\end{proof}
+
+\subsubsection{A determinant-one metric on the infinite strip}
+
+\begin{theorem}\label{thm:dirichlet}
+Let $C$ be a closed Riemann surface with compatible metric or a point.
+Over $\Band\times C$ with product metric take a smooth rank-two
+bundle with integrable Dolbeault operator and holomorphic determinant
+trivialization, smooth up to both faces. Suppose the Chern connection of
+a smooth determinant-one reference metric $K_0$ is exponentially
+asymptotic, with all derivatives in fixed end charts, to flat unitary
+pullbacks at rate $\rho>0$. There is a unique smooth determinant-one
+metric $K$ uniformly equivalent to $K_0$ with
+\[
+       i\Lambda F_K=0,\qquad K|_{\partial\Band\times C}=K_0 .
+\]
+For $0<\delta<\min(\rho,\pi)$ all derivatives of $K_0^{-1}K-1$
+are $O(e^{-\delta|s|})$. For smooth finite-dimensional data with
+locally uniform asymptotics in all mixed derivatives, the solution
+depends smoothly with the corresponding estimates.
+\end{theorem}
+
+On a curve the equation gives flatness. On the product of curves it
+gives anti-self-duality. Indeed the Kähler form and the real and imaginary
+parts of a local complex volume form span the self-dual forms, and Chern
+curvature has type $(1,1)$. Conversely a unitary anti-self-dual connection
+has integrable $(0,1)$ part and satisfies the contraction equation.
+
+\begin{proof}
+We continue from the reference curvature to zero. We use comparison
+to exclude gradient blowup along convergent sequences of parameters,
+and the Dirichlet gap for openness and smooth dependence.
+
+Write $\nabla_M=\partial_M+\bar\partial$ for the Chern connection of
+a metric $M$, $\Phi_M=i\Lambda F_M$, $P=\Phi_{K_0}$, and
+$\Delta=\operatorname{div}\operatorname{grad}$. Then $P$ is traceless
+and decays at rate $\rho$ by flatness of the limits. Both $K_0,K_0^{-1}$
+are bounded with all derivatives in the end charts. Indeed for $\nabla_{K_0}=d+A$,
+$dK_0=A^*K_0+K_0A$ and $A_s$ is exponentially integrable. Transport
+in $s$ bounds both matrices, then differentiation gives the assertion,
+also in families by differentiating the transport equation. Use
+$\operatorname{sym}_M,\operatorname{skew}_M$ for the self-adjoint and
+skew-adjoint parts. We seek determinant-one metrics uniformly equivalent
+to $K_0$ with its face values, solving
+\[
+             \Phi_M=\tau\operatorname{sym}_M P,\qquad 0\le\tau\le1 .
+\]
+At $\tau=1$ take $K_0$. We continue within the class of solutions
+with bounded derivatives in every order.
+
+\emph{Comparison.}
+For solutions $M,N$ at $\tau,\tau'$ put
+$\mathfrak d(M,N)=\log\lambda_{\max}(M^{-1}N)$. The eigenvalues are reciprocal,
+so $e^{-\mathfrak d}M\le N\le e^{\mathfrak d}M$. At any interior point
+extend a maximizing vector to a holomorphic section $\psi$ with
+$\partial_M\psi=0$ there by prescribing its first jet. Then
+$\log(|\psi|_N^2/|\psi|_M^2)$ touches $\mathfrak d$ from below.
+In conformal coordinates $\xi$ on the factors with metric coefficients
+$b_\xi$, for either metric $K'$ we have
+\[
+ \Delta\log |\psi|_{K'}^2
+ =-2\frac{\langle \psi,\Phi_{K'}\psi\rangle_{K'}}{|\psi|_{K'}^2}
+ +\sum_\xi\frac{4|\operatorname{pr}_{\psi^\perp}\nabla_{K',\xi}\psi|_{K'}^2}
+                    {b_\xi |\psi|_{K'}^2}.
+\]
+Differentiate in a holomorphic frame with $K'=1,\ \partial K'=0$ at
+the point. The mixed metric derivative gives the curvature term by
+$F_{K'}=\bar\partial((K')^{-1}\partial K')$, and the logarithm removes
+the component along $\psi$. The square term for $M$ vanishes.
+Since $N\psi$ is proportional to $M\psi$, the normalized real
+pairings with $P\psi$ agree. In fact division by the squared
+length of $\psi$ cancels this proportionality. Taking the real part
+replaces $P$ by its self-adjoint part for the corresponding metric.
+Thus the touching function has Laplacian at least
+$-2|\tau-\tau'|\,|P|_M$, and the same holds using the $N$ norm.
+
+Fix $\delta$ as in the theorem, $\delta<\kappa<\pi$ and
+$\sigma=\sqrt{1+s^2}$. Since $(e^{-\delta\sigma})''\le\delta^2 e^{-\delta\sigma}$,
+\[
+ q_\delta=e^{-\delta\sigma}
+      \big(\cos(\kappa(t-1/2))-\cos(\kappa/2)\big),\qquad
+ -\Delta q_\delta\ge(\kappa^2-\delta^2)\cos(\kappa/2)e^{-\delta\sigma}.
+\]
+Compare first with $K_0$, using its norm of $P$. On $|s|\le n$ add
+to a suitable multiple of $|\tau-1| q_\delta$ the harmonic function
+\[
+ \|\mathfrak d(M,K_0)\|_\infty
+ \frac{\cosh(\kappa s)\cos(\kappa(t-1/2))}
+      {\cosh(\kappa n)\cos(\kappa/2)} .
+\]
+This bounds the distance on the boundary. Adding $\epsilon t(1-t)$
+excludes a positive interior maximum of the excess. At such a point
+the touching function minus the barrier would also have a local maximum
+and its Laplacian would be strictly positive. Let $\epsilon\downarrow0$, then $n\to\infty$. This gives
+uniform equivalence independent of $\tau$. Repeating for $M,N$ yields
+\begin{equation}\label{eq:families-comparison}
+               \mathfrak d(M,N)\lesssim_\delta |\tau-\tau'| q_\delta ,
+\end{equation}
+in particular uniqueness.
+
+\emph{The linear inverse.}
+Consider solutions with all derivatives bounded. Vary $M$ to $Me^v$
+for traceless $M$-self-adjoint $v$ with zero face values. Conjugate the
+residual by $e^{v/2}$. Twice its derivative is
+\[
+ \mathcal P v=\nabla_M^*\nabla_M v+
+                 \tau[\operatorname{skew}_M P,v].
+\]
+Indeed for a relative metric $h'$, compatibility gives
+$\nabla_{Mh'}=\nabla_M+(h')^{-1}\partial_M h'$. Thus the curvature derivative
+before conjugation is $i\Lambda\bar\partial\partial_M v$. In each pair
+$\xi=x+iy$ this contributes
+$-(\nabla_x+i\nabla_y)(\nabla_x-i\nabla_y)v/(2b_\xi)$,
+using $\nabla_M$ on endomorphisms. The commutators cancel
+$[v,\Phi_M]/2$ from conjugation, leaving half the rough Laplacian.
+The transported right side is
+$\tau\operatorname{sym}_M(e^{v/2}Pe^{-v/2})$.
+
+The derivative of this right side is
+$\tfrac{\tau}{2}[v,\operatorname{skew}_M P]$.
+On the real bundle of traceless self-adjoint endomorphisms
+$[\operatorname{skew}_M P,\cdot]$ is skew-adjoint for the trace
+pairing. Hence Lemma~\ref{s06:dirichlet-inverse} applies to
+$\mathcal P$ at every such solution. We use metric frames obtained
+by positive square roots, uniformly bounded with derivatives by the
+bounds on the relative metric and its inverse.
+
+\emph{Local regularity.}
+Set $h=K_0^{-1}M=1+u$. Multiplying
+$P+i\Lambda\bar\partial(h^{-1}\partial_{K_0}h)=\tau\operatorname{sym}_M P$
+on the left by $2h$ gives in reference frames
+\[
+ \Delta u=Q(\mathbf x,\tau,u,du),\qquad Q(\mathbf x,\tau,0,0)=2(1-\tau)P .
+\]
+Only differentiating $h^{-1}$ produces quadratic first derivatives.
+All coefficients are uniformly smooth on the bounded positive range
+with bounded inverse. Dilation by length $l\le1$ preserves these bounds
+since in local coordinates $\mathbf x=\mathbf x_0+l\mathbf y$ the
+new right side is $l^2Q(\mathbf x_0+l\mathbf y,\tau,u,l^{-1}d_{\mathbf y}u)$.
+
+A gradient bound now gives all derivative bounds on smaller boxes,
+including after dilation. Indeed for $m\ge1$, bounds in $L^\infty$
+and $H^m$ for each component $f$ of $(u,du)$ give bounds on
+$a_j=\|\mathrm D^j f\|_{2m/j}$ for ordinary derivatives of orders
+$1\le j\le m$. Localize and extend through a face by
+$\sum_{k=1}^m c_k f(\mathbf y_\parallel,-k y_\perp)$ on the other side,
+choosing $\sum c_k(-k)^j=1$ for $0\le j<m$ to match jets.
+Integrating one derivative off a factor in $a_j^{2m/j}$ and applying Hölder gives
+$a_j^2\lesssim_m a_{j-1}a_{j+1}$ for $0<j<m$, with $a_0=\|f\|_\infty$.
+This bounds the sequence from its endpoints by logarithmic convexity
+up to constants, also for weak derivatives by smoothing. The orders
+in each differentiated product in $Q$ sum to at most $m$, giving
+the $H^m$ bound by Hölder. Starting with $Q$ bounded,
+\eqref{eq:families-local} thus gives all orders by induction.
+Here $H^4$ controls the sup norm by the interval $W^{1,1}$ estimate
+in each coordinate.
+
+\emph{Continuation.}
+For openness fix a solution $M$ in this class and use the transported
+residual at $(\tau',v)$ in zero-trace $H^{m+2}_\delta$ with target
+$H^m_\delta$, $m\ge8$. Its value at $v=0$ is
+$(\tau-\tau')\operatorname{sym}_M P$. The remaining terms are smooth
+by the Chern formula and exponential series. Indeed $H^m$ is an algebra
+by putting the factor differentiated at most $m/2$ times in sup norm,
+and one can put the positive weight on one factor. Subtracting $2\mathcal P^{-1}$
+applied to the residual from $v$ gives a contraction on a small ball
+for nearby parameters, since the derivative vanishes at the center
+for $\tau'=\tau$. Its fixed point depends smoothly by differencing
+the equation and inverting the nearby derivatives by series.
+The resulting metrics have bounded first derivatives, hence bounds
+in all orders by the preceding estimates. The zero trace of $v$
+and its tracelessness preserve the boundary data and determinant.
+
+For closedness take solutions $M_j$ at $\tau_j\to\tau_*$. By
+\eqref{eq:families-comparison} their relative differences $u_j$ from
+$1$ are uniformly Cauchy, hence equicontinuous on compact charts.
+Comparison with $K_0$ makes them uniformly small far out.
+If $m_j=\sup|\nabla_{K_0}u_j|\to\infty$ along a subsequence,
+dilate by $1/m_j$ at points above half this supremum. In uniform charts
+the rescaled gradients are bounded and bounded away from zero at the
+centers. The reference coefficients on these boxes are uniformly smooth
+after dilation, and their connection terms acquire a factor $1/m_j$.
+The preceding estimates therefore bound ordinary second derivatives
+on a fixed smaller neighborhood, using half boxes centered on the
+projected point when the rescaled face distance is below $1/2$. But the oscillation
+there tends to zero by compact equicontinuity or end smallness.
+Taylor's formula along short coordinate segments, inward at a face,
+then forces the center gradients to tend to zero. Thus all derivatives
+are uniformly bounded at fixed scale. Smooth subsequential convergence
+on compact sets through the faces gives a solution at $\tau_*$.
+This proves existence down to $\tau=0$.
+
+\emph{Decay and families.}
+Integrating the differential of $Q$ along the segment from $(0,0)$ to
+$(u,du)$ leaves $2(1-\tau)P$ as source for a linear equation with
+uniformly smooth coefficients. Testing against $-\chi^2 u$ absorbs
+the first-order and cutoff terms into half the gradient energy plus
+$c\|u\|_2^2$. Thus on smaller boxes the $H^1$ norm is controlled by
+$\|u\|_2+\|P\|_2$, and \eqref{eq:families-local} bounds $H^{m+2}$ by
+$\|u\|_2+\|P\|_{H^m}$ on larger boxes. Comparison with $K_0$ gives the
+claimed rate in every derivative.
+
+Locally in parameters use a fixed smooth bundle, by radial parameter
+transport chosen constant in the fixed end identifications. Identify
+the reference metrics by positive relative square roots. These have
+bounded mixed derivatives and approach limits at rate $\rho$ by the
+transport equation above. The transported determinant frame still has
+unit norm, so the residual remains traceless. The reference connections
+depend smoothly in each bounded coefficient norm by the mixed bounds.
+With $K_0$ fixed, freeze $K=K_0 h$ at one
+parameter. For moving Dolbeault operators the Chern connection of $K$
+differs from that of $K_0$ by $h^{-1}\partial_{K_0}(h-1)$.
+This decays with all mixed derivatives at any intermediate rate
+$\delta<\gamma<\min(\rho,\pi)$. Thus the residual at $K$ varies
+smoothly in $H^m_\delta$ by the curvature formula and Taylor's formula
+in parameters, since $e^{-(\gamma-\delta)|s|}$ is square integrable.
+The implicit function argument at every $m\ge8$ now gives the same
+solution by uniqueness. Embedding on translated unit windows after
+multiplication by the weight gives the asserted mixed estimates.
+\end{proof}
+
+\subsection{The two constructions with full frames}
+
+\begin{definition}\label{def:families-lift}
+A rank-two surface bundle with trivialized holomorphic determinant
+is \emph{semistable} if every holomorphic line subbundle has degree
+at most zero. A \emph{lift} of a smooth strip in $\Full$ is a smooth
+family of surface Dolbeault operators and determinant-one frames at
+$o$ representing its values. A \emph{connection lift} additionally
+specifies a determinant-one metric and a unitary connection
+inducing these operators
+and the holomorphic frame equation at the mark. We require the
+normalized flat surface data at the faces, a bounded frame unitary
+there and exponential flat pullback limits for exponential strips.
+Smooth families on quotients are understood via local smooth
+representatives.
+\end{definition}
+
+\begin{theorem}\label{thm:families}
+Fix a displacement $H$. Unperturbed anti-self-dual connections on
+$\Band\times\Surf$ with traces in $\Lb(H)$, exponential flat pullback
+ends and semistable surface restrictions correspond bijectively modulo
+unitary gauge to exponential $\Jcut$-holomorphic strips in $\Full$
+with boundaries $L_0,L_1$, modulo common rotation. The correspondence
+commutes with translation and preserves the limiting labels and smooth
+finite-dimensional families with locally uniform end estimates.
+The framing is the bounded determinant-one holomorphic frame along
+$\Band\times\{o\}$ unitary on the two faces, up to a constant unitary
+rotation.
+
+Every smooth exponential strip configuration in $\Full$ with these
+boundary conditions admits a connection lift, locally also in
+parameters. For a fixed such strip the choices are path connected
+modulo unitary gauge. For a strip constant on its tails one can
+take the lift constant there.
+\end{theorem}
+
+Here preserving the ends means preserving their orbits, or equivalently
+their flat gauge classes. For transverse reduced intersections these
+are the labels of Definition~\ref{def:regular}. One rotation acts on
+both limits, even when a limiting representation has a stabilizer.
+
+\begin{proof}
+On $\Full$ take actual frames by taking a local square root of
+the frame determinant and normalizing. Of the two projective aligning
+gauges in Theorem~\ref{thm:cut}, precisely one matches two given
+actual frames. This works also at strictly semistable bundles.
+Indeed a holomorphic endomorphism vanishing at $o$ has zero
+determinant. If generically of rank one, the quotient by its
+saturated kernel has nonnegative degree and maps into its saturated
+image of nonpositive degree. This forces equality and no zeros,
+which is impossible at $o$. In particular the actual alignments are
+unique and, by the slice inverse in Lemma~\ref{lem:cut-slices},
+depend holomorphically on holomorphic data.
+
+\emph{Flat face metrics.}
+Write $[\mathcal B,T]$ for a surface Dolbeault operator with actual
+determinant-one frame at $o$. By Theorem~\ref{thm:cut}, $L_l$ consists
+of the classes with representatives $(A^{0,1},1)$, $A\in\Lb_l(H)$.
+Thus every pair over $L_l$ admits a flat Chern metric making $T$
+unitary. It is unique. In parallel frames for two such metrics the
+identity map has holomorphic entries. Its squared norm is subharmonic
+with Laplacian a positive multiple of the sum of squared derivatives.
+Integration over $\Surf$ makes the map parallel, and it is isometric
+at $o$.
+
+This metric varies smoothly even at reducibles. Indeed the based
+holonomies vary smoothly by the cut coordinates of
+Definition~\ref{def:cut} at $r=0$. Proposition~\ref{prop:traces} then gives local
+smooth families of flat unitary representatives with fixed frame.
+Transport the flat metrics to the given pairs by the unique aligning
+gauges of Theorem~\ref{thm:cut}. This argument also preserves exponential
+errors in all mixed derivatives. For the local quotient, representatives
+and alignments, integrate the differential of each smooth chart map
+along the segment from the limiting data. Each output seminorm of a
+differential is locally controlled by finitely many input seminorms,
+and every differentiated term retains a difference or one of its
+derivatives. For two representatives
+first align their limits by a fixed gauge, then align both to the same
+local representative.
+
+\emph{The marked frame.}
+For any smooth unitary configuration $\Xi$ with the specified
+faces and exponential pullback limits restrict $\Xi^{0,1}$ and its
+metric to $\Band\times\{o\}$. On this curve the restricted operator
+is integrable. The reference connection tends to the trivial
+one there. Theorem~\ref{thm:dirichlet} gives a flat metric with the
+given face values. Choose a determinant-one unitary frame at $(0,0)$
+and extend it by parallel transport to a frame $f$, possible by
+simple connectivity and bounded by uniform equivalence. The flat
+connection form in end charts decays at every rate below $\min(\rho,\pi)$ for input rate
+$\rho$, by the Chern change formula. Hence $f$ has constant unitary
+limits at these rates. Indeed the $s$ equation has integrable coefficients
+and bounded propagators. Differentiating in parameters gives integrable
+forcing inductively, hence bounded derivatives with exponentially small
+tails by integration. The $t$ equation gives independence of $t$ at
+the limits, and both equations give all differentiated estimates.
+Any competing bounded holomorphic frame has bounded inverse by the
+determinant. Declaring it orthonormal gives a flat metric in the same
+class, hence the same metric by uniqueness. The frames differ by one
+constant element of $\SU$.
+
+Now assume anti-self-duality and semistable restrictions.
+Put $z=s+it$. The map
+\[
+             u(z)=[\Xi_\Surf^{0,1}(z),f(z)]
+\]
+is holomorphic. Locally trivialize the $\bar z$ component by
+Lemma~\ref{lem:families-gauge}. Integrability and the frame equation
+make both entries holomorphic in $z$, and the local quotient is
+holomorphic by Theorem~\ref{thm:cut}. The unitary frames give the
+prescribed face values. The limits lie in both $L_l$, which are compact
+as continuous images of the based quotients in
+Proposition~\ref{prop:traces}. The local estimates above give
+smoothness and exponential convergence.
+
+\emph{Lifting a strip.}
+Conversely, pull back the local representatives of
+Theorem~\ref{thm:cut} along a strip $u$. Their unique frame-preserving
+transitions satisfy the cocycle identity, so they give a bundle with
+vertical operators and marked frame $T$ on $\Band\times\Surf$.
+For holomorphic $u$ the transitions
+are holomorphic in $z$. The ordinary $\partial_{\bar z}$ in these
+charts therefore gives together with the vertical operators an
+integrable Dolbeault operator for which $T$ is holomorphic at $o$.
+For a smooth strip the horizontal $(0,1)$ derivative at the
+mark must have coefficient $-(\partial_{\bar z}T)T^{-1}$ in a
+local chart. This is an affine constraint. In the local representatives
+on $\Full$ extend the traceless one-form $-(dT)T^{-1}$ at the mark
+by a surface cutoff, as a horizontal connection form. Patch the
+connections by a partition of unity on the target and take the
+horizontal $(0,1)$ derivative after pullback. The constraint holds
+in every chart by the transition law, and the strip coefficients
+decay on the ends since they contain derivatives of $u$.
+
+\emph{Metric and end charts.}
+Use a single representative chart on each tail, possible locally
+in parameters. The normalized face metrics $M_l$ have the same
+limit $M_\pm$ on the two faces of each end. Extend them to a reference
+metric by transporting along $t$ with a determinant-preserving
+connection having zero strip coefficients in those charts far out,
+then dividing $(1-t)M_0+tM_1$ by the square root of its determinant.
+For metric matrix $K_0$ and $(0,1)$ coefficient $A''$ the compatible
+$(1,0)$ coefficient is $K_0^{-1}(\partial K_0-(A'')^*K_0)$.
+Thus this lift has exponential flat pullback limits, and on each
+boundary surface its connection is the normalized flat one.
+This constructs a connection lift for smooth strips. On a
+constant tail all choices above can be made independent of $s,t$.
+For holomorphic $u$ use the integrable choice and apply
+Theorem~\ref{thm:dirichlet} to this reference metric. The
+resulting Chern connection is anti-self-dual with the same
+limits and the same surface traces, since restriction to a surface
+uses only its own metric and Dolbeault operator. The marked frame $T$
+is bounded and unitary on the faces, so evaluation returns $u$.
+
+To work on the fixed bundle, start with a determinant-one unitary
+frame over $(0,0)\times\Surf$ in a local representative, and transport
+first along $t$, then along $s$. As for $f$, the frame has smooth
+exponential limits in the end charts, now matrices $V_\pm(t,x)$ for
+$x\in\Surf$. On each tail right multiply by
+\[
+ V_\pm(t,x)^{-1}V_\pm((1-\chi_\pm(s))t,x)
+\]
+with a cutoff from zero to one. This is unitary since $M_\pm$ is
+independent of $t$, and gives $t$-independent limiting frames. All
+choices work locally in parameters, retaining any rate strictly below
+$\min(\rho,\pi)$ by using an intermediate rate when necessary.
+
+\emph{Comparison of lifts.}
+For two connection lifts of a smooth strip, identify the surface
+pairs by their actual frames. The resulting bundle isomorphism is
+smooth with exponential limits, independent of $t$ in the limit by
+uniqueness of alignment. In these charts the metrics agree on each
+face and have common limits. Join them by positive interpolation
+and determinant normalization. Join the horizontal $(0,1)$ derivatives
+affinely, keeping the frame equation at $o$. The unitary completions
+have the required restrictions and end estimates throughout.
+The marked frame remains bounded and unitary on the faces. The
+preceding trivialization in families completes the path modulo
+unitary gauge.
+
+After matching the common rotation, two instantons giving the same
+strip have a unique isomorphism on each surface matching the actual
+frames. These isomorphisms are smooth with exponential limits by local
+alignment. In the strip gauges of Lemma~\ref{lem:families-gauge} they
+are holomorphic in $z$, hence intertwine the product operators. The
+pulled-back metric agrees on the faces by flat normalization and is
+uniformly equivalent by the limits. Theorem~\ref{thm:dirichlet} makes
+the isomorphism unitary. Conversely unitary isomorphisms preserve the
+bounded frame class, with the center absorbed by the right rotation.
+Uniqueness also gives translation equivariance. The limiting flat
+classes, hence the labels, were preserved at both ends.
+\end{proof}
+
+\begin{corollary}[Charge of a lift]\label{cor:charge-lift}
+For a smooth exponential strip $u$ in $\Full$ with these boundary
+and end conditions, every connection lift $\Xi$ satisfies
+\[
+       \mathfrak a_{\rm op}(\Xi)=4\pi^2 \surfcharge(V_u,\Xi)=4\pi^2 A(u).
+\]
+For a corresponding instanton this equals $E(\Xi)$.
+\end{corollary}
+
+\begin{proof}
+Use the actual determinant-one frames on $\Full$. Their unique
+alignments identify the lifting bundle with the corrected bundle
+in Lemma~\ref{lem:surface-charge}, with the same vertical flat
+connections at the faces by normalization. In the end charts the
+limiting pairs are independent of $t$, hence so are the limiting
+alignments. The other connection in the comparison is the pullback
+of the extension defining $\rho$ there. Its limits are the same
+pullbacks since derivatives of $u$ decay. Independence in those
+fixed identifications applies even for different metrics. Indeed
+the transgression of the induced connections along their affine
+interpolation has zero side integral, since the difference is
+horizontal and the vertical curvature is zero there. The end
+integrals tend to zero. As $d(u)=0$, equations
+\eqref{eq:surface-charge} and~\eqref{eq:charge-period} give
+$\surfcharge(V_u,\Xi)=A(u)$. The trace on traceless endomorphisms
+is four times the defining trace on curvature products, so
+\[
+     4\pi^2\surfcharge(V_u,\Xi)
+       =\tfrac12\int_{\Band\times\Surf}\trc(F_\Xi\wedge F_\Xi)
+       =\mathfrak a_{\rm op}(\Xi).
+\]
+Anti-self-duality makes this last number $E(\Xi)$.
+\end{proof}
+
+\subsection{Elementary modification at an unstable restriction}
+
+There are two operations on a surface family. Division at one
+contact of the frame with $\Divi$ in Lemma~\ref{lem:contact}
+keeps the corrected bundle and its vertical boundary data. Thus
+\[
+   (\Delta\surfcharge,\Delta d,\Delta A,\Delta\jstr)
+                         =(0,-1,-\theta,-4).
+\]
+We now change the bundle itself. This operation is available even
+before a strip in $\Full$ can be defined.
+
+\begin{proposition}\label{prop:modification}
+Assume transverse reduced intersections. For an unperturbed
+anti-self-dual trajectory as above, now allowing unstable interior
+slices, suppose a surface fiber admits a holomorphic line subbundle
+of degree $k>0$. There is a new anti-self-dual trajectory with the same
+end classes and the same boundary surface gauge classes at every point
+of each face. The changes are
+\[
+     (\Delta\surfcharge,\Delta E,\Delta\iad)=(-k,-4\pi^2 k,-8k).
+\]
+Finitely many such replacements give a trajectory with every slice
+semistable.
+\end{proposition}
+
+In particular a trajectory of energy less than $4\pi^2$ already has
+the semistability required in Theorem~\ref{thm:families}.
+
+\begin{proof}
+\emph{The kernel and the reference metric.}
+Write $V$ for the bundle with Dolbeault operator $\Xi^{0,1}$ and
+metric $K$. Local holomorphic frames exist by
+Lemma~\ref{lem:families-gauge} and integrability. The positive-degree
+line $L$ occurs on an interior fiber $Z_0=\{p\}\times\Surf$.
+Indeed on a boundary surface the log squared norm of a holomorphic
+line generator in a flat unitary frame is subharmonic, giving
+nonpositive degree. Write $M=V|_{Z_0}/L$ and take
+\[
+ 0\longrightarrow V'\xrightarrow{G}V\longrightarrow (i_{Z_0})_*M
+ \longrightarrow0,\qquad
+ \beta(z)=\frac{e^{\pi z}-e^{\pi p}}{e^{\pi z}-\overline{e^{\pi p}}}.
+\]
+This is an exact sequence of holomorphic section sheaves. By the local
+description in Lemma~\ref{lem:product-mod} the kernel has generators
+$e_1,(z-p)e_2$ in an adapted frame. Thus $V'$ is a bundle and the ratio $\det G/\beta$
+is an everywhere invertible holomorphic map of determinant lines.
+Use it to trivialize $\det V'$, so that $\det G=\beta$.
+Indeed $e^{\pi z}$ sends the open strip biholomorphically to
+the upper half-plane. The factor $\beta$ has a single simple
+zero, modulus one on the faces, and unit-modulus limits at both
+ends with errors of order $e^{-\pi|s|}$ in all derivatives.
+
+Outside a small interior disk about $p$ take the reference metric
+$K'_0=|\beta|^{-1}G^*K$. It has determinant one. Extend across the
+disk by positive interpolation with any smooth metric and division
+by the square root of the determinant, keeping the exterior formula
+on a collar of the disk. On the exterior its Chern connection is
+\[
+       \nabla'_0=G^{-1}\nabla_\Xi G-\tfrac12\beta^{-1}d\beta\,1
+\]
+since $G$ is holomorphic and
+$\partial\log|\beta|=d\beta/(2\beta)$. On either tail separately,
+$G/\sqrt\beta$ is a determinant-one holomorphic isometry identifying
+the connections. On each boundary surface $|\beta|=1$ and $\beta$
+is constant there, so a scalar normalization of $G$ identifies the
+surface restrictions by a determinant-one isometry. These are
+separate choices on each tail and each face.
+Theorem~\ref{thm:dirichlet} gives an anti-self-dual Chern connection $\Xi'$ with these face
+values of the metric and the same limiting pullbacks in the chosen
+end charts. Its surface restrictions agree with the reference
+restrictions since the vertical Chern connection uses only the
+restricted data. The transport and end adjustment in the proof of
+Theorem~\ref{thm:families} put it on the fixed unitary bundle.
+
+\emph{Energy loss.}
+The charge in \eqref{eq:surface-charge} is defined for bundles
+with arbitrary surface restrictions. First compare $\Xi'$ with
+$\nabla'_0$ on $V'$. Their identical vertical flat face connections
+and exponential convergence in the same end charts give
+$\surfcharge(V',\Xi')=\surfcharge(V',\nabla'_0)$ by Lemma~\ref{lem:surface-charge}.
+
+Now compare $\Xi$ and $\nabla'_0$. Their induced endomorphism
+connections agree outside the disk by conjugation with $G$, since
+the scalar term disappears. Cap the disk by the same exterior on
+both sides using $G$ on the collar. To do this, identify $V$ in
+the disk direction with a pullback by radial transport, extend it
+across the cap, and use that same cap for $V'$. Extend the old
+induced connection by cutoff and use its extension for both. The
+collar identification on endomorphisms is isometric, and the
+two exterior integrals cancel. On $S^2\times\Surf$ both first
+Chern classes are pulled back from the base, since both bundles
+have surface degree zero. By Theorem~\ref{thm:chern-weil} and
+$c_2(\operatorname{End}_0 V)=4c_2(V)-c_1(V)^2$,
+\[
+ \surfcharge(V,\Xi)-\surfcharge(V',\nabla'_0)=\int_{S^2\times\Surf}(c_2(V)-c_2(V')).
+\]
+For $x=\operatorname{PD}[Z_0]$ pull $M$ back from $\Surf$.
+The splitting $V'\oplus M\simeq V\oplus M(-Z_0)$ of
+Lemma~\ref{lem:product-mod} gives
+\[
+ \int_{S^2\times\Surf}\bigl(c_2(V)-c_2(V')\bigr)
+       =\int_{S^2\times\Surf}x\bigl(c_1(V)-c_1(M)\bigr)
+       =-\deg M=\deg L=k .
+\]
+Both $\Xi$ and $\Xi'$ are determinant-one anti-self-dual
+connections, so $E=4\pi^2\surfcharge$ for each and
+$E-E'=4\pi^2 k$.
+
+\emph{Index and termination.}
+The critical labels and their stabilizer dimensions are unchanged.
+For the prescribed traces Proposition~\ref{prop:traces} gives
+nondegeneracy, and the zero potential has constant ray.
+Theorem~\ref{thm:sw-index} therefore gives
+$\iad'-\iad=2(E'-E)/\pi^2=-8k$, also for trivial limits.
+Whenever an unstable restriction remains we can repeat the
+construction, saturating the positive line first if necessary.
+Each step lowers the nonnegative energy by at least $4\pi^2$,
+so the process terminates.
+\end{proof}
+
+\subsection{The linearization with the marked frame}\label{sec:10-linearization}
+
+To remove the constant frame ambiguity in Theorem~\ref{thm:families}
+we fix the incoming frame. We retain the entire outgoing variation
+in the linear problem, even when the outgoing label is $\Triv$.
+This accounts for the scalar part of the weighted index. To compare
+orientations we will vary the operator over configurations, identifying
+the real null and obstruction spaces of the original linearizations
+at solutions.
+
+\begin{setup}\label{setup:linearization-configurations}
+Assume transverse reduced intersections. Write $X_4=\Band\times\Surf$,
+$z=s+it$, and take a smooth unitary configuration $\Xi$ on $X_4$
+with traces in $\Lb(H)$, exponential flat pullback limits and
+semistable surface restrictions. Put
+\[
+  \Xi^{0,1}=(\partial_{\bar z}+c,\mathcal B),\qquad
+  (\partial_{\bar z}+c(o))f=0,\qquad
+  u=\varpi(\mathcal B,f)\in\Full .
+\]
+Here $f$ is the bounded holomorphic determinant-one frame, unitary
+on the faces, constructed in Theorem~\ref{thm:families} by solving
+the point problem. In particular $u$ is a smooth exponential strip,
+with the same assertion in smooth families with locally uniform
+exponential estimates.
+
+Compare the zero-potential operator $\asdl_{\Xi,w}$ with
+$D_u v=\nabla_{\bar z}v$ on $u^*T\Full$, using a complex
+connection with the holomorphic $(0,1)$ part. In holomorphic
+coordinates its additional connection term contains
+$\partial_{\bar z}u$, so at a holomorphic strip this is the true
+linearization in $\bar\partial$ coordinates. Take
+$w=e^{\delta\varrho(s)}$, $\varrho=|s|$ near infinity,
+$|\varrho'|\le1$. At order one both problems use
+$H^1_\delta\to L^2_\delta$, with the following extension of the
+strip domain,
+\[
+ v=v_0+\lambda\mathcal R q_+,\qquad
+ v_0|_{t=l}\in TL_l,\quad v_0\in H^1_\delta,\qquad q_+\in\lieg .
+\]
+Here $\lambda$ cuts from zero to one in $s$, and
+$\mathcal R q=q^\#(u)$ denotes infinitesimal right rotation with
+its complex-linear extension. The domain consists of pairs
+$(v_0,q_+)$, also written $(v,q_+)$ using the full field. We call
+this the strip operator with recorded output.
+\end{setup}
+
+\subsubsection{Surface projection}
+Put $\Pi e=d\varpi(e,0)$ and $\mathcal R q=d\varpi(0,fq)$ for
+$q\in\lieg_\CC$. Differentiating the local slices and aligning gauges
+of Lemma~\ref{lem:cut-slices} and Theorem~\ref{thm:cut} with actual
+frames gives
+\begin{equation}\label{s06:slice}
+ \ker d\varpi=\{(\bar\partial_\Surf\xi,-\xi(o)f)\},\qquad
+ \Pi\bar\partial_\Surf b=\mathcal R(f^{-1}b(o)f).
+\end{equation}
+Here $\mathcal B$ induces $\bar\partial_\Surf$ on
+$\lieg_\CC$-valued functions. The potential $\xi$ is unique
+by the based injection in the slice calculation.
+Constant potentials remove frame variations, so $\Pi$ is onto.
+Patch lifts of local bases to a smooth complex right inverse $T$
+with exponential limits.
+For every integer $d\ge1$ the map
+\[
+ (\zeta,y)\longmapsto\bar\partial_\Surf\zeta+Ty,\qquad
+ H^{d+1}(\Surf,\lieg_\CC)_{o}\oplus T_u\Full
+ \longrightarrow H^d(\Surf,\Lambda^{0,1}\otimes\lieg_\CC)
+\]
+is invertible, with $\zeta(o)=0$. Localize the planar identity
+$2\|\partial_{\bar z}h\|_2=\|dh\|_2$ for compact support, mollify and
+differentiate. This gives the order gain modulo a compact lower norm.
+Thus the kernel is smooth, hence zero, and the range is closed by
+normalization and contains all smooth forms. Inverses vary smoothly
+in operator norm up to the limits. Differentiating the inverse
+gives the same bounds for its coefficient derivatives.
+
+On a face $\Pi$ maps real tangents in $(0,1)$ coordinates onto $TL_l$.
+Lift the varying based representations by trivializing their flat bundles
+by unitary transport in parameters fixing the frame. The same
+trace assertion for sufficiently regular Sobolev
+tangents follows by approximation in surface order, using
+\eqref{s06:trace-space}. Indeed the exact part is approximated
+by smoothing a primitive in one higher order, and the harmonic
+part is smooth. In particular this applies to the $H^{m-1/2}$
+traces below.
+
+\subsubsection{Orders and end conditions}
+
+Use real spaces throughout. For $\alpha^{0,1}=a_z\,d\bar z+a_\Surf$
+the additional unknown $q$ represents the variation $fq$ of $f$.
+It takes values in $\lieg_\CC$ and has the form
+$q=q_0+\lambda q_+$, with $q_0$ skew on the faces. Its equation is
+\begin{equation}\label{s06:mark}
+              M(\alpha,q)=\partial_{\bar z}q+f^{-1}a_z(o)f .
+\end{equation}
+The extended system uses $(\alpha,q)$ and projects to $(v,q_+)$
+with the same output parameter. For each integer $m\ge3$ use the
+orders in the table. Each $H^j_\delta$ has the positive weight
+at both ends. The parameter $q_+\in\lieg$ carries its ordinary
+finite-dimensional norm. In the table $\mathcal X_m$ denotes
+$H^m_\delta(X_4)$ with the two tube trace conditions.
+\begingroup
+\renewcommand{\arraystretch}{1.2}
+\[
+\begin{array}{@{}llll@{}}
+ \text{row}&\text{domain variables}&
+              \text{boundary condition}&\text{target}\\ \hline
+ \text{mixed curvature} & \alpha\in \mathcal X_m&
+      \alpha_\Surf\in T\Lb,\ \alpha_\nu=0&H^{m-1}_\delta(X_4)\\
+ \text{contraction} & \alpha\in \mathcal X_m & \text{same}& H^{m-1}_\delta(X_4)\\
+ \text{divergence} & \alpha\in \mathcal X_m & \text{same}& H^{m-1}_\delta(X_4)\\
+ M & \alpha\in \mathcal X_m,\ q_0\in H^{m-1}_\delta(\Band),\ q_+&
+             q_0|_{\partial\Band}\in\lieg & H^{m-2}_\delta(\Band)\\
+ D_u & v_0\in H^{m-1}_\delta(\Band),\ q_+&
+             v_0|_{t=l}\in TL_l & H^{m-2}_\delta(\Band)
+\end{array}
+\]
+\endgroup
+The first two rows will also have bounded corrections involving
+$q$. After $m-2$ strip derivatives of $a_z$, two surface derivatives
+remain for evaluation in \eqref{s06:mark}. Thus this row is bounded,
+using $H^2(\Surf)\subset C^0(\Surf)$.
+
+\begin{lemma}\label{s06:orders}
+For all sufficiently small $\delta>0$, locally uniformly in the
+families of Set-up~\ref{setup:linearization-configurations}, the
+tube and recorded strip problems are Fredholm with the same kernels
+and quotient targets in their respective orders as at order one.
+The marked diagonal $q\mapsto\partial_{\bar z}q$ in the table is
+an isomorphism.
+\end{lemma}
+
+\begin{proof}
+\emph{The tube.}
+Apply Theorem~\ref{thm:sw-linear} with the zero function on a single
+tuple. The trace charts of Proposition~\ref{prop:traces} work in
+each of the orders, including where a face stabilizer changes.
+On the ends of \eqref{s06:shift} the limiting spatial operators
+$B$ have shifts $+I_\delta$ and $-I_\delta$, respectively. The
+critical kernel decomposition shows that both are invertible
+for $\delta$ within the complementary gap. By self-adjointness
+\[
+             \|(i\xi+B)x\|^2=\xi^2\|x\|^2+\|Bx\|^2 .
+\]
+The spectral theorem and the spatial graph estimate therefore
+give the full-line inverse at order one. In the trace charts the
+differences from these models are small in norm far out. Patch the
+end inverses to an inverse modulo compact operators in the middle
+at any admissible weight. After conjugation the cutoff commutators
+and localized changes of weight are compact by Rellich, and the
+small end errors are absorbed by the inverse series. This gives a locally uniform interval of rates at level one
+for the fixed end classes. In families one first takes the end
+errors small compared with the inverse bound at the chosen rate.
+The same reasoning works at every smaller positive rate by
+moving the start of the model farther out.
+
+For order $m$, first take a possibly smaller $\epsilon\le\delta$
+valid for orders one and $m$. Inclusion injects kernels and
+surjects cokernels by density in the lower target and finite
+codimension. The equality of indices makes both maps isomorphisms.
+Thus a weak solution with higher source is higher by subtracting
+a higher solution. Inversion on a complement bounds the higher
+norm by the image norm and the lower domain norm. Apply this to
+cutoffs on enlarged slabs $B'_j$ about $B_j$. The cutoff commutator
+and the gauge-row change from $\delta$ to $\epsilon$ are order zero.
+Cancelling the comparable weights on the slab gives in ordinary norms
+\[
+ \|\alpha\|_{H^m(B_j)}
+ \le C_m\bigl(\|\asdl_{\Xi,w}\alpha\|_{H^{m-1}(B'_j)}
+                 +\|\alpha\|_{H^{m-1}(B'_j)}\bigr).
+\]
+Multiply by $e^{\delta|j|}$, square and sum. Induction gives the
+gain at $\delta$. Thus the higher range is the intersection of the
+order-one range with the higher target, and density gives the
+claimed isomorphisms. The estimates persist locally by the same
+complement argument after finite-dimensional stabilization.
+
+\emph{Real boundary conditions on the strip.}
+The limiting planes are Lagrangian for a common Hermitian metric
+by Theorem~\ref{thm:cut} and Proposition~\ref{prop:lift}.
+Diagonalize the product of their conjugations in an orthonormal
+basis real for the first. Indeed the first conjugation inverts
+the product, so each eigenspace has such a real basis. The two
+real lines in each coordinate are $\RR,e^{i\theta_\ell}\RR$.
+Removing the angle and reflecting gives the real Fourier basis
+$e^{-i\gamma t}e_\ell$ for $i\partial_t$, $\gamma=\pi n-\theta_\ell$.
+Take $\delta$ below $\pi$, all nonzero absolute frequencies, the
+spatial gap and the convergence rates. In the limiting operators
+for $2D_u$ conjugation shifts the frequencies by $+\delta$ at
+the input and $-\delta$ at the output, including the zero modes.
+Exponential integration on the line gives the shifted inverses
+of norm at most $|\gamma\pm\delta|^{-1}$. This also bounds the
+$t$ derivative by multiplication by $|\gamma|$, and the equation
+then bounds the $s$ derivative.
+
+Use these end inverses as in Appendix~\ref{app:linear}, with
+complex frames tending exponentially to the limiting ones
+and straightening the traces. The remaining coefficient differences
+are decaying or localized terms of order zero, hence compact at
+order one. Interior estimates and conjugate reflection at a single
+real trace give the local first derivative bounds. Tangential
+difference quotients followed by the equation for normal derivatives
+give all higher orders with the same trace conditions. This yields
+the asserted Fredholm and order comparisons, also with the finite
+columns since their images are smooth and exponentially decaying.
+
+\emph{The marked diagonal.}
+Both real planes are $\lieg$, so the nonzero frequencies are
+$\gamma=\pi n$, $n\ne0$. For $2\partial_{\bar z}$ invert
+$\partial_s+\gamma$ by convolution from the left for $\gamma>0$
+and from the right with a minus sign for $\gamma<0$.
+Since $w(s)/w(r)\le e^{\delta|s-r|}$, the weighted norm is at
+most $(|\gamma|-\delta)^{-1}$. For the zero mode with source
+$g(s)\in\lieg$, take
+\[
+        q^{(0)}(s)=\int_{-\infty}^s g(r)\,dr,\qquad
+        q_+=\int_\RR g(r)\,dr .
+\]
+The output is bounded by $\|w^{-1}\|_2\|wg\|_2$.
+After subtracting $\lambda q_+$, integration from the respective
+infinities costs at most $1/\delta$ on the tails. These are the
+unique solutions with the stated input condition. The higher strip
+estimates give
+\[
+ \|q_0\|_{H^{m-1}_\delta}+|q_+|
+        \le C_{m,\delta}\|\partial_{\bar z}q\|_{H^{m-2}_\delta}.
+\]
+\end{proof}
+
+\subsubsection{Comparison over configurations}
+
+\begin{lemma}\label{lem:linearization-projection}
+In Set-up~\ref{setup:linearization-configurations} the augmented
+instanton operator and the strip operator with recorded output
+have equal index and naturally isomorphic orientation covers in
+smooth families with locally uniform exponential estimates. At
+anti-self-dual connections the identification is induced by real
+kernel and cokernel isomorphisms and carries positive translation
+to positive translation.
+\end{lemma}
+
+\begin{proof}
+We adjoin the marked equation to the instanton operator and deform
+two rows. At the far end of this deformation we will lift each
+solution of the projected equation with its prescribed projection.
+This gives the comparison on determinant charts even where the
+kernel dimension varies.
+
+\emph{Intertwining the rows.}
+Use $F^{0,2}$ with $d\bar z$ first and $i\Lambda F$ as real
+coordinates on self-dual curvature. Write
+\[
+ \begin{aligned}
+ \beta&=\partial_{\bar z}\mathcal B-\bar\partial_\Surf c,
+   &\kappa&=i\Lambda F_\Xi,\\
+ C\alpha&=\partial_{\bar z}a_\Surf+[c,a_\Surf]
+                         -\bar\partial_\Surf a_z,
+   &C_\Lambda\alpha&=i\Lambda d_\Xi\alpha .
+ \end{aligned}
+\]
+Thus $C,C_\Lambda$ are the variations of $\beta,\kappa$. Put
+$Q\alpha=-w^{-2}d_\Xi^*(w^2\alpha)$. For the domain projection
+use
+\begin{equation}\label{s06:domain-projection}
+ \begin{split}
+ \mathcal S(\alpha,q)&=(v,q_+),\qquad
+       v=\Pi a_\Surf+\mathcal R q,\quad v_0=\Pi a_\Surf+\mathcal R q_0,\\
+ (a_\Surf,fq)&=(Tv,0)+(\bar\partial_\Surf\xi,-\xi(o)f).
+ \end{split}
+\end{equation}
+Concretely, extend $b=-fqf^{-1}$ constantly over $\Surf$ in the
+fixed trivialization and apply the based inverse to
+$a_\Surf-\bar\partial_\Surf b$. This gives $(\xi-b,v)$.
+The target projection is
+\[
+           P(\psi,h_1,h_2,\eta)=\Pi\psi+\mathcal R\eta .
+\]
+The top $m-1$ strip derivatives of $a_\Surf$ and the top $m-2$
+of $\psi$ each leave one surface derivative for $\Pi$. This proves
+boundedness in the table. Traces commute with projection by the
+same estimates and approximation, and $\mathcal R q_0$ at a face
+is tangent since $q_0$ is skew there.
+
+Use \eqref{s06:slice} to cancel the $a_z$ terms in the discrepancy,
+obtaining
+\begin{equation}\label{s06:discrepancy}
+ \begin{split}
+ \Delta&=D_u v-\Pi C\alpha-\mathcal R M(\alpha,q)\\
+   &=(\nabla_{\bar z}\Pi)a_\Surf+
+       (\nabla_{\bar z}\mathcal R)q-\Pi[c,a_\Surf].
+ \end{split}
+\end{equation}
+The last expression has order $m-1$ on the strip. It involves
+only coefficient derivatives, and its coefficients decay on the
+tails. For $0\le\tau\le1$ define
+\begin{equation}\label{s06:deformation}
+ E_\tau(\alpha,q)=
+ \begin{pmatrix}
+ C\alpha+\tau\bigl((T\Pi-1)[\beta,\xi]+T\Delta\bigr)\\
+ C_\Lambda\alpha-\tau[\kappa,\operatorname{skew}\xi]\\
+ Q\alpha\\
+ M(\alpha,q)
+ \end{pmatrix}.
+\end{equation}
+At $\tau=0$ the first three rows are exactly the augmented
+instanton operator in the chosen coordinates. Since $\Pi T=1$,
+at $\tau=1$ we have the operator identity
+\begin{equation}\label{s06:intertwining}
+                     P E_1=D_u\mathcal S .
+\end{equation}
+For an anti-self-dual connection this path of operators is constant.
+Indeed adding the infinitesimal change of representative for $-c$
+to the derivative of $(\mathcal B,f)$ gives
+\[
+ \partial_{\bar z}u=d\varpi\bigl(\beta,\partial_{\bar z}f+c(o)f\bigr).
+\]
+In holomorphic coordinates differentiate this identity with frame
+variation $fq$. Both arguments on the right vanish before
+differentiation, so only $C\alpha$ and $fM$ remain. Thus
+$\Delta=0$, and $\beta=\kappa=0$.
+
+\emph{Fredholmness in the indicated orders.}
+The corrected rows take values in $H^{m-1}_\delta(X_4)$.
+For the potential $\xi$ this follows from the based inverse.
+For $r$ strip and $d$ surface derivatives, $r+d\le m-1$, use
+surface input order $\max(1,d-1)$ and at most $r$ strip derivatives.
+The only possible constant limits come from $q_+$, multiplied in
+the corrections by coefficients decaying faster than the weight.
+For $T\Pi[\beta,\xi]$ we need one surface derivative of $\xi$
+even after $m-1$ strip derivatives. The based inverse then still
+gives two surface derivatives from one on the input. The constant
+surface extension of $b$ satisfies the same bounds. These estimates
+also give norm continuity in smooth families in the trace charts.
+
+For compactness replace $q$ by $M$ via the marked inverse of
+Lemma~\ref{s06:orders} and subtract the bounded $M$-column from
+the upper rows by a target shear. It suffices to prove compactness
+of the upper corrections on $M=0$. For a weakly null sequence of
+$\alpha$ the derivatives in $s,t$ through order $m-2$ of $a_z$
+tend to zero strongly in local $L^2$, with bounds in
+$L^2_{\rm loc}(\Band,H^2(\Surf))$. Interpolation in the surface
+to $H^{3/2}$ gives strong local convergence of their evaluations.
+The marked equation and the local first derivative estimate, with
+Rellich one order down, therefore give strong local $H^{m-1}$
+convergence of $q$ to zero. Its outgoing parameter tends to zero
+by finite dimensionality.
+
+For $r<m-1$ the estimate for $\xi$ just given costs at most
+$m-1$ total derivatives of $a_\Surf$, so local compactness follows.
+At $r=m-1$ the differentiated input is bounded in
+$L^2_{\rm loc}(\Band,H^1(\Surf))$ and locally strongly null in
+$L^2$. The based potential map on surface $H^1$ takes values in
+$H^2$, compactly included in $H^1$. The map $\Pi$ and its
+coefficient derivatives have finite-dimensional range.
+Approximate these compact operators, uniformly on compact
+parameter and strip patches, by finite sums of smooth surface
+pairings times fixed output vectors. This follows from norm
+continuity, a finite cover and density of smooth functionals in
+$H^{-1}(\Surf)$. Each such pairing converges strongly in local
+strip $L^2$, proving the assertion at the top order as well.
+This applies to the differentiated projection terms in
+\eqref{s06:discrepancy} and to $\Pi[\beta,\xi]$. All correction
+coefficients and their derivatives decay, including at a rate
+greater than $\delta$ for terms containing $q_+$. Truncation
+therefore gives compactness in the weighted norms.
+
+It follows that the whole family is Fredholm with the tube index
+in every order $m\ge3$. Between any two such orders inclusion
+injects kernels and surjects cokernels by density. Equality of
+indices gives both isomorphisms, also for common smooth
+stabilizations. Thus a solution with data in all weighted orders
+belongs to all of them.
+
+\emph{Lifting the projected equation.}
+Take $y=(\psi,h_1,h_2,\eta)$ in all weighted target orders.
+For each solution $(v,q_+)$ of $D_u(v,q_+)=Py$ we construct a
+unique solution of $E_1(\alpha,q)=y$ projecting to it. The
+prescribed strip solution has all orders by Lemma~\ref{s06:orders}.
+First solve $\partial_{\bar z}q_\eta=\eta$ and subtract
+$E_1(0,q_\eta)$ from $y$ and $\mathcal S(0,q_\eta)$ from the
+strip solution, including its recorded parameter. We may thus
+suppose $\eta=0$ and $D_u(v,q_+)=\Pi\psi$.
+
+Temporarily omit the normal condition and divergence row. Take
+\[
+    q=\lambda q_+,\qquad
+    a_z=-f(\partial_{\bar z}q)f^{-1},\qquad a_\Surf=Tv_0 ,
+\]
+extending $a_z$ constantly on $\Surf$ and completing to a real
+unitary variation. At each face replace the trace of $a_\Surf$
+by a real tangent lift of $v_0$. The differences from the initial
+traces are $\bar\partial_\Surf$ of based potentials by
+\eqref{s06:slice}. Extend the two potentials from the faces by
+cutoffs and add their surface derivatives. All these trace operations
+are available in every required order. We now have $M=0$ and
+the prescribed projection. By \eqref{s06:intertwining} the
+desired first row minus the row obtained lies in $\ker\Pi$,
+so it is $\bar\partial_\Surf\zeta$ with $\zeta(o)=0$. Add
+$-\zeta$ to $a_z$. This keeps $M,v,q,\xi$ and the last expression
+in \eqref{s06:discrepancy} unchanged and supplies exactly the
+missing first row.
+
+For decaying traceless potentials $k$ skew with arbitrary trace
+and $h$ Hermitian with zero face trace, put $e=k+h$. Consider
+the variation
+\begin{equation}\label{s06:vertical-change}
+       \alpha=d_\Xi k+\bar\partial_\Xi h-\partial_\Xi h,\qquad
+       q=-f^{-1}e(o)f .
+\end{equation}
+The surface traces are tangent and the frame equation gives
+$M=0$. By \eqref{s06:domain-projection}, $v=0$, $q_+=0$ and
+$\xi=e$. Its $(0,1)$ part is $\bar\partial_\Xi e$. Squaring
+$\bar\partial_\Xi$ gives $C\alpha=[\beta,e]$, so
+$\Delta=-\Pi[\beta,e]$ and the corrected first row is zero.
+In a positive conformal pair $x,y$ the Hermitian part contributes
+$(i\nabla_y h,-i\nabla_x h)$ to the real form. Contracting its
+covariant derivative by $i\Lambda$ gives
+$(\nabla_x^2+\nabla_y^2)h$ divided by the metric coefficient.
+Summing the pairs, the uncorrected second row is
+$[\kappa,k]-\nabla_\Xi^*\nabla_\Xi h$. Its commutator is removed
+in \eqref{s06:deformation}.
+
+Use Lemma~\ref{s06:dirichlet-inverse} with $B=0$ on traceless
+Hermitian endomorphisms for the remaining contraction error.
+The connection is unitary with uniformly smooth coefficients and
+$\delta<\pi$. After this correction cancel the current normal
+component by \eqref{s06:vertical-change} with skew potential
+$-(t-l)\alpha_t(s,l)$ cut off near each face. Finally solve for
+a skew Neumann potential by Lemma~\ref{s06:neumann}, since
+$Qd_\Xi=-w^{-2}d_\Xi^*w^2 d_\Xi$. This sets the divergence row
+while preserving the normal condition and the first two rows.
+
+\emph{Uniqueness.}
+Take a homogeneous difference with zero projection. Thus $q_+=0$,
+$v=0$ and $\xi$ decays. On a face $\xi(o)=-fqf^{-1}$ is skew.
+Write $\xi=k+h$ as above. The surface variation has $(0,1)$
+part $\bar\partial_\Surf\xi$ and is infinitesimally flat there.
+The same contraction calculation on the flat surface gives
+$\nabla_\Surf^*\nabla_\Surf h=0$. Integration gives parallelism,
+and $h(o)=0$ gives zero face trace. Subtract the variation
+\eqref{s06:vertical-change} for $e=\xi$, again temporarily
+omitting the normal and divergence conditions. Only $a_z$ remains.
+It is based by $M=0$ and holomorphic on $\Surf$ by the first row,
+so it vanishes by the based injection. The original difference
+therefore has the form \eqref{s06:vertical-change}. Its second row
+forces $h=0$ by Dirichlet injectivity. The normal and divergence
+conditions then give $k=0$ by Neumann injectivity.
+
+\emph{Kernels, quotient targets and determinants.}
+This proves that $\mathcal S$ identifies the kernels at $\tau=1$.
+Every cokernel class has a smooth representative compact in $s$
+up to the faces by density and finite dimension. If its projection
+is an image, lifting gives an actual preimage of the representative.
+Conversely every such strip source $g$ is the projection of
+$(Tg,0,0,0)$. Hence $[P]$ is an isomorphism on cokernels, and the
+indices agree.
+
+Choose a smooth list of stabilizing columns $C_F\colon F\to Y_E$
+for $E_1$, where $Y_E$ denotes its target. We may take the columns
+compact in $s$ with zero last row, by first subtracting the marked
+inverse image and then using density in the other rows. The list
+$PC_F$ stabilizes $D_u$. Applying the lifting assertion to
+$y=-C_F a$ for every parameter $a\in F$ gives
+\begin{equation}\label{s06:stabilized}
+ (\mathcal S,1_F)\colon
+      \ker(E_1,C_F)\xrightarrow{\ \simeq\ }\ker(D_u,PC_F).
+\end{equation}
+In the charts $j_F$ of Appendix~\ref{app:linear} take its top
+exterior power and the identity on $(\detl F)^*$. The maps are
+continuous by the local stabilized kernel frames, and enlargement
+acts by identity on the same additional parameters on both sides.
+The two factors $(-1)^{nh}$ agree, since $n=\dim F$ and the
+cokernel dimension $h$ agree. On the original determinant symbols
+the map is therefore
+\[
+    \detl(\mathcal S|_{\ker E_1})
+             \otimes\bigl((\detl[P])^{-1}\bigr)^* .
+\]
+The chart construction gives continuity through changes of rank.
+
+At $E_0$ changing $q$ to $M$ splits off an identity operator.
+On kernels stabilized by last-row-zero columns this simply forgets
+$q$. Apply the self-dual coordinate change also to the columns.
+Transport orientations from $E_0$ to $E_1$ using these Fredholm
+charts on successive subintervals. This is transport of the
+two orientations of a line. At a solution the path is constant
+and we have the stated linear isomorphisms. Common smooth compact
+columns and the order identifications of Lemma~\ref{s06:orders}
+return the comparison to order one on both sides. On smooth
+representatives compact in $s$ the cokernel map there is
+$[(\psi,h_1,h_2)]\mapsto[\Pi\psi]$.
+For kernel vectors solve $M=0$ and use $\mathcal S$.
+All point evaluations have thus been made in the higher orders.
+
+\emph{Naturality.}
+Changing the cutoff shears the decaying part by a linear function
+of the recorded parameter. The right inverses $T$ form an affine
+space, as do the connections with prescribed $(0,1)$ part. Changing
+the latter adds a decaying order-zero term and a finite column to
+$D_u$. Interpolate these choices and small admissible weights,
+conjugating to fixed spaces. Homotopy invariance of transport on a
+square identifies the comparisons. In particular we may use the
+invariant K\"ahler connection and multiply $D_u$ by two to obtain
+the strip convention of Definition~\ref{def:regular}. A unitary
+gauge conjugates the surface operators and acts at $o$ on the
+marked frame. A constant right frame change $f\mapsto f h$
+conjugates $q,q_+$ by $h^{-1}$ and rotates $v$. Transport the
+choices by these actions and then interpolate. This proves
+equivariance over configurations. For the derivative of translation
+at a solution the differentiated frame equation gives
+$q=f^{-1}f_s$, $q_+=0$ and $v=u_s$. Decaying real gauge
+corrections have zero projection by \eqref{s06:vertical-change}.
+\end{proof}
+
+\subsection{The end motions and open regularity}
+
+Write $d_x=\dim\Orbit x=3-\Stab x$. For a smooth strip with
+a connection lift in Set-up~\ref{setup:linearization-configurations}
+the recorded index is $I=\indop\asdl_{\Xi,w}$ by
+Lemma~\ref{lem:linearization-projection}. Replacing the three
+recorded columns by the two actual orbit tangents is a
+finite-dimensional change of domain. Thus on configurations
+\begin{equation}\label{eq:actual-columns}
+ \begin{split}
+    \istr&=I-3+d_a+d_b=\iad+3,\\
+    \jstr&=\istr-d_a=I-\Stab b=\iad+\Stab a=\mu_a-\mu_b ,
+ \end{split}
+\end{equation}
+by Corollary~\ref{cor:open-path} in compatible caps. For a free
+input and trivial output this gives $\jstr=I-3$, and for the
+reverse order $\jstr=I$. At the constant $\Triv$, the scalar
+zero mode of \eqref{s06:shift} is $\partial_s+V'$, onto with
+kernel $w^{-1}\lieg$. Indeed one integrates from the middle
+with the decaying integrating factor on either tail. The
+complementary block is invertible for small shift by the gap.
+Thus $I=3$, $\iad=-3$ and $\istr=\jstr=0$. The recorded strip
+problem there has three zero columns.
+
+\begin{theorem}\label{thm:linearization}
+For transverse reduced intersections at a semistable solution in
+Theorem~\ref{thm:families}, the weighted instanton operator and the
+strip operator with fixed input and recorded output have isomorphic
+real kernels and cokernels. With the two actual orbit tangents as
+moving limits the strip cokernel is unchanged and $\istr=\iad+3$.
+The middle deformation spaces agree after quotienting on the
+cylinder by infinitesimal gauges with arbitrary parallel limits
+and on the strip by simultaneous infinitesimal rotations.
+
+For every regular displacement, zero is a regular open potential
+in the sense of Definition~\ref{def:open}. All trajectories with
+$\iad\le7$ and at least one irreducible end have semistable
+restrictions on every slice and correspond, modulo gauge, to the
+$\Jcut$-holomorphic strips in $\Full$ of $\istr=\iad+3$ with
+those labels, modulo common rotation.
+\end{theorem}
+
+\begin{proof}
+\emph{Moving the limits at a solution.}
+The first assertion follows from Lemma~\ref{lem:linearization-projection}.
+At a holomorphic strip each global rotation field lies in the kernel
+of the linearized equation because the action is holomorphic.
+With complementary cutoffs the incoming column equals that global
+field minus the outgoing column. An outgoing stabilizer field cut
+off on the right already decays. Thus passage to the actual moving
+ends preserves the image. The preceding calculation of the index on
+general configurations used only the dimensions of the columns.
+
+For the real gauge quotient write $L=d_\Xi^+$. At a solution
+$L d_\Xi=0$. Any decaying variation with tangent surface traces
+can be made normal-zero by a gauge derivative. For smooth data
+use the collar potential above, and in $H^m_\delta$ use a bounded
+extension of the prescribed normal derivative with zero boundary
+value in $H^{m+1}_\delta$. The trace extension on a half-space
+gives this in each collar, with the same weight since it depends
+only on $s$. The Neumann inverse of Lemma~\ref{s06:neumann} now
+imposes $Q=0$ uniquely modulo decaying gauges. Pure scalar targets
+are supplied by these same gradients. Hence the augmented kernel
+represents solutions of the linearized equation modulo decaying
+gauges, and forgetting the scalar target identifies the cokernel
+with the cokernel of $L$ with only the tangential condition.
+
+Identify the limiting parallel algebras with $Z_a,Z_b\subset\lieg$
+by $f_-,f_+$ at $o$. Given parallel limits $k_\pm$, take their cutoff extension and
+correct its gauge derivative to the slice by a decaying gauge.
+Write $k$ for the corrected potential. If
+$r_\pm=f_\pm^{-1}k_\pm(o)f_\pm$, then $\alpha=d_\Xi k$ has marked
+solution
+\[
+ q=-f^{-1}k(o)f+r_-,\qquad q_+=r_--r_+,\qquad
+                         v=\mathcal R r_- .
+\]
+Indeed the first summand in $q$ cancels the gauge variation by
+\eqref{s06:vertical-change}, and the constant restores input zero.
+The null space of this end action consists of the limits of global
+parallel functions by the slice and the kernel isomorphism.
+Forgetting the recorded parameter removes precisely $(0,Z_b)$
+in the kernel, since a full field of zero has its parameter in
+$Z_b$. Moving the input then adds simultaneous rotations modulo
+$Z_a$, by evaluation at the input. Quotienting by all common
+rotations therefore removes just the remaining end action
+$\mathcal R Z_a$ on the fixed-input kernel. This proves the
+assertion on the middle spaces, including at stabilizers.
+
+\emph{The full range of open regularity.}
+Take the given regular $H$. By Theorem~\ref{thm:sw-linear} a
+finite-energy trajectory has exponential limits in temporal gauge.
+Interval transport makes each limiting flat a pullback. Extend
+the two changes of gauge separately by replacing the interval
+variable $t$ by a cutoff times $t$. For distinct labels every
+semistable trajectory gives a regular strip by
+Theorem~\ref{thm:families} and Definition~\ref{def:regular}.
+The moving kernel contains translation and three rotations,
+independent by evaluation at a free end and nonconstancy.
+Consequently $\istr\ge4$ and $\iad\ge1$, with surjectivity also
+on the instanton side. This uses regularity between distinct
+labels at all indices. In particular for an input $\Triv$ and
+$\iad=5,6,7$ one has $\jstr=8,9,10$.
+
+An unstable slice on a trajectory of $\iad\le7$ between
+distinct labels would give, by Proposition~\ref{prop:modification},
+a final semistable trajectory of index at most $7-8=-1$ with
+the same labels. This contradicts the bound just proved.
+For equal free labels Theorem~\ref{thm:sw-index} gives
+$\iad=2E/\pi^2\in8\ZZ$, so the trajectory in this range is
+constant in temporal gauge. The constant recorded problem is
+invertible. Indeed the three outgoing parameters account for
+exactly the common real zero modes by free transversality, and
+the other modes have the inverses in Lemma~\ref{s06:orders}.
+For two trivial ends the index formula alone gives
+$\iad=8n-3\ge5$ on a nonconstant trajectory, since $E=4\pi^2 n>0$.
+
+\emph{All orders and exponents.}
+Fix $k\ge1$, $1<p<\infty$, $m>k+5$ and a common small positive weight
+in Theorem~\ref{thm:sw-linear} for these levels and exponents $2,p$.
+Kernel inclusion and equal index give Hilbert surjectivity in order
+$m$. For $p>2$ these solutions belong to $W^{k,p}_\delta$ by local
+Sobolev embedding on unit windows after weighting and
+$\ell^2\subset\ell^p$. For $p<2$ the same embedding and
+$\ell^p\subset\ell^2$ inject the $W^{m,p}_\delta$ kernel into the
+$H^1_\delta$ kernel. Equal index thus gives surjectivity in order $m$
+also here. In both inclusions the continuous traces annihilate
+smooth tangents by the wedge pairing, hence belong to the requisite
+closure by \eqref{s06:trace-space}.
+Smooth data compact in $s$ up to the faces are dense in the unrestricted
+targets, so closed range gives surjectivity in order $k$.
+Proposition~\ref{prop:traces} supplies the remaining conditions of
+Definition~\ref{def:open}, including the constant zero ray.
+Theorem~\ref{thm:families} and $\istr=\iad+3$ give the bijection.
+\end{proof}
+
+\subsubsection{The common grading and real height}
+
+Assume now that $H$ is regular. Let $\gamma_x$ be a smooth
+reference strip from $\Triv$ to $\Orbit x$ as in
+Proposition~\ref{prop:classes}. We can make the tails constant
+in the coordinate $1/|s|$ by a homotopy. The area is unchanged
+by the Lagrangian boundary condition and Stokes, and the index
+by Lemma~\ref{lem:regular-index}. Take a smooth connection lift
+by Theorem~\ref{thm:families}. Longitudinal transport gives
+temporal gauge. A single time-independent gauge then makes
+the input representative zero. The action is gauge invariant. Take the
+reverse trace as outgoing cap, so the incoming cap contracts and
+$\mu_\Triv=\CSf_0(\Triv)=0$ in this lift.
+Equations~\eqref{eq:open-path}
+and~\eqref{eq:actual-columns} with Corollary~\ref{cor:charge-lift}
+give $\mu_x=-r_x$ and $\CSf_0(x)=-4\pi^2 e_x$ in these lifts.
+Consequently
+\begin{equation}\label{eq:common-height}
+  \mu_x\equiv-r_x\pmod8,\qquad \heightf_x=8e_x-r_x .
+\end{equation}
+Descent for the left sides is Theorem~\ref{thm:sw-index}. The
+first identity gives the grading in Definition~\ref{def:symplectic}.
+The second identifies the real function that will order the
+comparison matrix. It uses the action of a smooth lift, even if
+there is no holomorphic reference strip.
+
+\subsection{Orientation transport and gluing at irreducible ends}
+
+Write $o(D)$ for the two orientations of the determinant of a
+Fredholm operator. We use ordered gluing as in
+Definition~\ref{def:coherent} and Appendix~\ref{app:linear}.
+For the following comparison all end labels are free. The actual
+representatives, including the marked frames, agree at the joint.
+
+\begin{lemma}\label{lem:linearization-catenation}
+In Set-up~\ref{setup:linearization-configurations} the comparison
+of Lemma~\ref{lem:linearization-projection} respects ordered
+linear catenation of pairs $(\Xi,f)$ constant on the tails, with
+matching data at the joint.
+More precisely, let $A_i$ be the unweighted augmented instanton
+operators, $D_i$ the recorded strip operators, and use subscript
+$\#$ for their concatenations. The following square commutes on
+configurations, with the vertical arrows using continuation from
+weight zero on the instanton side.
+\[
+ \begin{array}{ccc}
+ o(A_1)\otimes o(A_2)&\xrightarrow{\ \mathrm{glue}\ }&o(A_\#)\\
+ \big\downarrow\vcenter{\rlap{$\scriptstyle\ \mathfrak c_1\otimes\mathfrak c_2$}}
+       &&\big\downarrow\vcenter{\rlap{$\scriptstyle\ \mathfrak c_\#$}}\\
+ o(D_1)\otimes o(D_2)&\xrightarrow{\ \mathrm{glue}\ }&o(D_\#).
+ \end{array}
+\]
+\end{lemma}
+
+\begin{proof}
+We pass to a weight in which outgoing zero modes are full fields.
+This allows gluing both sides of \eqref{s06:intertwining} by the
+same rotation.
+
+\emph{The gauge row.}
+First use the original positively weighted spaces and replace
+$Q$ by $Q_r=-w^{-2r}d_\Xi^*w^{2r}$, $1\ge r\ge0$.
+The shifts in the conjugated tube are $(-V',(2r-1)V')$.
+For the given connection Lemma~\ref{s06:neumann} gives an
+unweighted Neumann inverse by irreducibility at both ends. After
+conjugation, $-Q_r d_\Xi$ is an $O(\delta)$ perturbation of this
+unweighted operator from $H^2$ to $L^2$, uniformly in $r$.
+For small $\delta$ the inverse series and local regularity give
+all the orders in the lifting argument. Thus
+\eqref{s06:deformation} gives a homotopy of comparisons as $r$
+runs to zero. On the instanton determinant this agrees with
+transport from weight zero, since the conjugated tube operators
+are small perturbations of the unweighted one throughout the
+rectangle of exponents and $r$.
+
+\emph{Absorbing the output motion.}
+With $Q_0=-d_\Xi^*$ take weight $e^{-\delta s}$ on every full
+field. In this realization $v,q$ themselves are the variables,
+without separate columns. The input decay is unchanged.
+Conjugation shifts both $2D_u$ and $2\partial_{\bar z}$ by
+$+\delta$ at both ends. The tube shift is now $+\delta$ on
+both rows. Its constant models are invertible at zero weight by
+the spectral gap and the Fourier estimate of Lemma~\ref{s06:orders},
+and remain invertible for either sufficiently small shift. Patching
+the end inverses gives constant tube index as the output weight
+passes through zero. The marked diagonal is invertible in this
+realization by the frequencies $\pi n+\delta$. In the old one
+it is invertible by Lemma~\ref{s06:orders}. The compactness
+argument after eliminating $M$ applies in both, since the
+coefficients of the corrections vanish on constant tails. Thus
+the $E_\tau$ indices in the two realizations agree by triangularity
+at $\tau=0$ and homotopy. Inclusion of the stronger spaces
+identifies the tube and $E_\tau$ kernels and cokernels by
+injectivity on kernels, density on targets and index equality.
+For $q$ the retained parameter of a stronger field is determined
+by its limit.
+
+For the strip take a solution in the weaker space with source in
+the stronger target. On the right subtract the whole-line
+constant-model solution for the cutoff source in weight
+$e^{\delta s}$. The remaining homogeneous modes $e^{-\gamma s}$
+have $\gamma>-\delta$, hence $\gamma=0$ or $\gamma>\delta$.
+The latter series belongs to the stronger space one slice farther
+out. Indeed the extra exponential factor absorbs powers of the
+frequency and the smallest positive frequency exceeds $\delta$.
+The zero mode is in the common tangent to the two planes. This
+tangent is the orbit tangent by transversality downstairs, and
+freeness identifies it isomorphically with $\lieg$. Thus the
+constant determines a unique $q_+$ and subtraction of its cutoff
+leaves a stronger field. Conversely every recorded field gives
+a weaker full field. This proves kernel equality and injectivity
+on cokernels, hence bijectivity by density. For exponentially
+converging coefficients the same argument applies after straightening
+the planes if $2\delta$ is less than the decay rate, since the
+model error multiplied by a weaker field is in the stronger target.
+
+The inclusions commute with $\mathcal S,P$, now read on full
+fields, and work with common smooth compact columns. For the
+tube they realize continuation through zero. Indeed conjugate a
+stabilized kernel basis from the stronger space and the columns
+at each intermediate rate. The resulting frames are continuous
+by dominated convergence and remain bases by inclusion and index.
+
+We can use a common signed shift on long gluings. Starting with
+a possibly smaller rate for an individual glued configuration,
+vary the two signed rates separately inside the end gaps, keeping
+both conjugated marked shifts positive. On the zero mode the
+integrating factor with positive limiting coefficients gives
+the inverse by integration from the left. The other modes retain
+their gaps. The same end parametrices and compactness after
+elimination therefore give constant indices. For comparable
+weights inclusion and index identify the stabilized problems,
+and varying one end at a time suffices. In this way the passage
+to the common shift uses the scalar inverse only on each fixed
+configuration.
+
+\emph{The gluing square.}
+Use $m\ge3$ and the orders of the table throughout this step.
+Conjugate by $e^{-\delta s}$ and translate the two pieces to
+$-T_0,T_0$. Keep the differential row $M$ in
+\eqref{s06:deformation}. Choose the surface lifts and coordinates
+equal on the common model. Rotate both copies in every domain
+and target by \eqref{s06:rotation} over $|s|<T_0/2$, with a
+fixed angle profile in $s/T_0$. The first row receives both
+cores positively. The second gives a spare constant cylinder.
+That cylinder is invertible for the tube, the strip and the
+marked diagonal, hence also for $E_\tau$ because its corrections
+vanish there.
+
+Every row and projection is local in $s$. The surface operations
+and marked evaluation commute with rotation. The commutators of
+the differential rows are bounded by $C_m/T_0$ in the specified
+orders, since each term contains a derivative of the angle and
+an undifferentiated field before taking the target norm. In the
+marked row this costs only the order $m-2$ norm of $q$.
+After pullback the straight segments from the rotated sums to
+the joined operators plus spare are thus uniformly close to the
+fixed direct sums for $0\le\tau\le1$. They form a Fredholm
+rectangle, so transport of orientations along its two routes
+agrees.
+
+At $\tau=0$ the marked diagonal stays invertible by the inverse
+series along the segment. Forgetting it on enlarged kernels with
+zero last-row columns therefore commutes with gluing. At $\tau=1$
+the full-field projections agree after rotation at the two ends
+of the segment. The intertwining relation
+\eqref{s06:intertwining} holds at both ends and hence throughout
+by linearity. Choose the paired lists $C_{F_i},P_i C_{F_i}$
+from \eqref{s06:stabilized} supported on the two cores.
+Surjectivity and the isomorphism on enlarged kernels persist
+along the whole segment by openness in the pulled-back charts.
+Thus the two ends of the deformation give precisely the vertical
+maps in the square.
+
+\emph{Order and normalization.}
+Complete the stabilized surjections by compact integral tests on
+fields and linear tests on parameters giving coordinates on the
+kernels. Such functionals separate vectors. By the small-error
+inverse of Appendix~\ref{app:linear} the completed inverses
+stay bounded and the tests remain coordinates throughout the
+segment. In particular pregluing the kernel vectors by the first
+rotation row, then correcting with tests fixed, gives the same
+orientation as transport. The error before correction is
+$O(T_0^{-1})$ in the translated norms. This argument is uniform
+on compact parameter patches, with common enlargements on
+overlaps. For lists of lengths $n_1,n_2$ the ordered sum factor
+is $(-1)^{n_1\indop D_2}$ on both sides by index equality.
+We can take even lists, padding by zero columns, and then both
+signs are positive. Translation of a field to center $a_0$ before
+conjugation rescales its centered coordinates by
+$e^{-\delta a_0}>0$, also on parameters when translating their
+columns in centered coordinates.
+
+On the tube alone continue the common shift to zero on the
+entire gluing square for the two tube pieces and their sum.
+The constant free model stays invertible and the same norm
+bounds apply on this compact shift interval. At zero this gives
+ordered pregluing of kernels on matching constant tails as in
+\cite[(107), p.~859]{salamon2008}. For instance changing a
+cutoff farther out changes each of the finitely many preglued
+vectors by $o(1)$ since the fields have square integrable tails.
+For three pieces use disjoint transition bands with the same
+ordered tests. The inverse estimate then applies simultaneously
+and the sign in either bracketing has exponent
+$\sum_{i<j}n_i\indop D_j$. This proves associativity and the
+claimed compatibility.
+\end{proof}
+
+\subsubsection{The open orientation system}
+
+For irreducible ends use the unweighted augmented determinant on
+all smooth cylinder configurations with exponential limits, allowing
+the representatives to vary in their orbits. We need a continuous
+choice of orientations, equivariant under gauges with exponential
+limits, canonical at constants and multiplicative for ordered
+gluing. These are the properties of a coherent open system that
+we use from \cite[Definition~10.1]{salamon2008}.
+
+\begin{theorem}[Configuration orientations]\label{thm:sw-homology}
+On the product with the prescribed displaced traces, transverse
+reduced intersections and zero potential, coherent orientations
+with these properties exist.
+\end{theorem}
+
+\begin{proof}
+The existence result is \cite[Theorem~10.3]{salamon2008},
+restricted to the above properties. The slab is connected with
+nonempty boundary and $\calG(\Slab)$ is connected.
+Proposition~\ref{prop:traces} gives \textup{(L1--3)} with one
+mark per face. Every critical is nondegenerate and every nontrivial
+one irreducible. We use zero on a single interior tuple. Between
+chosen representatives of consecutive free labels one can choose
+connectors by joining the traces and extending with collars.
+There are finitely many labels. No connectors are needed for
+at most one free label.
+
+We detail the orientation and gauge identifications for this
+application. In \cite[p.~859]{salamon2008} the determinant is the
+kernel determinant times the dual cokernel determinant, with ordered
+pregluing on kernels at surjections and stabilization in general.
+Compare the covers in common even stabilizing lists by using the
+same enlarged kernels and dual parameter volumes. A further even
+enlargement compares two surjective problems, appending lifts and
+dual parameters in order. The common union thus identifies the
+covers continuously and naturally under gauges. On ordered pairs
+the exchange of the first dual list has positive sign. By the
+gluing argument in Lemma~\ref{lem:linearization-catenation}
+at weight zero this agrees with ordered pregluing, and the
+identification at a surjection is the identity. The tube part of
+that argument uses only irreducible limits, the fixed trace
+charts and the tube estimates, so applies also to configurations
+with unstable slices.
+
+\emph{Transport around a path closed by a gauge.}
+We give the detail concerning limiting central signs in the
+equivariance argument of \cite[Lemma~10.4]{salamon2008}.
+Consider a path $\Xi_\lambda$ with
+$\Xi_1=u^*\Xi_0$. First fix the limiting representatives along
+the path. Locally lift the conjugation of a pair of noncommuting
+holonomies and compare parallel transports. This gives smooth
+paths of spatial gauges starting at the identity, which extend
+independently by cutting off their path parameters on the two
+ends. The final gauge closing the new path now has central limits.
+Reparametrize the tails to constants by the same pullback on
+the path and on this gauge. For example compress the end beyond
+a distant slice using an increasing coordinate tending to infinity
+as the reciprocal of distance to the new cut, and extend by the
+limit. Exponential errors are flat at the cut, also after pullback
+of the longitudinal form. Moving the cut to infinity gives a
+homotopy, using a smaller exponential rate. These changes preserve
+the comparison of transport with gauge action by naturality.
+
+For an actual loop with fixed representatives, append a fixed
+return configuration and close the other constant joint to a
+circle. The rotation \eqref{s06:rotation} on the two half-tails
+in the proof of Theorem~\ref{thm:sw-index} gives the periodic
+operator and an invertible spare cylinder. The same small-error
+argument in families identifies orientation monodromies.
+The return factor is fixed. By
+\cite[Theorem~4.3(iii)]{salamon2008}, with \textup{(L1--2)},
+identity seam, zero potential, order one and exponent two, the
+periodic determinant is orientable. Hence actual loops have
+trivial monodromy. It follows that the sign comparing transport
+with a closing gauge is independent of the path between a fixed
+pair of configurations. It is unchanged on moving the initial
+configuration by a path and the final one by its gauge image.
+
+Multiply $u$ by a constant central sign to arrange input $1$.
+Write $u=v g$ with $v=1$ on both tails, and $g=1$ or
+\[
+                g(s)=\exp(\pi\mathbf i\,\chi(s)),
+\]
+where $\mathbf i$ is a unit imaginary quaternion and $\chi$
+runs from zero to one on an extra constant input interval.
+The latter $g$ preserves the relative class of every path of
+spatial traces. Indeed insert on that interval a path from the
+input to zero and back, with a pause at zero throughout the step.
+This is a homotopy by retracing, and $g$ now fixes every spatial
+trace, being central outside the pause. Since $u$ preserves the
+relative trace class of the given path, so does $v$.
+
+Restrict $v$ to one face. Its value loop at the mark contracts in
+$\SU$, so we may take a based gauge loop there. Its action on a
+trace path inserts its orbit loop at the start. To see this, deform
+the diagonal in the square of gauge and path parameters to the
+two successive edges. The inserted loop is null by equality of
+the relative classes. The orbit map of the based gauge group
+induces an isomorphism on $\pi_1$ by the fibration in
+Proposition~\ref{prop:traces}, since $\pi_1$ and $\pi_2$ of the
+quotient vanish. Thus $v$ contracts on this face relative to both
+ends, and hence on the slab by retraction. A gauge path acts by
+continuous conjugation in the determinant charts. It remains to
+compute the sign of $g$ with opposite central limits.
+
+Insert the same excursion on the whole slab, choosing a path of
+spatial connections to zero by collar extension and returning along
+its reverse. Take zero temporal component on the excursion.
+A path to the gauge image now has temporal form
+$\lambda g^{-1}dg$, $0\le\lambda\le1$, on the pause and is
+unchanged elsewhere. Isolate the excursion by ordered gluing at
+the irreducible input and close it periodically there. This
+gluing intertwines the endpoint identifications since the adjoint
+of $g$ is the identity on both tails. On the circle the adjoint
+identification is periodic. Contract the trip from zero out to
+the critical and back to zero, fixing the pause and its
+identification. Periodic Fredholmness and continuity preserve
+the sign. At the resulting zero spatial path, split $\lieg$ into
+the axis $\RR\mathbf i$ and its perpendicular plane. The axis
+has a constant real operator with identity identification.
+On the plane the operator and identification are complex linear
+for the complex structure of rotation about the axis. The trace
+domain respects this splitting and complex structure since its
+tangent at zero is invariant under constant conjugations. The
+axis sign is positive and complex stabilizations give the positive
+sign on the plane. This proves the required gauge compatibility
+for either choice of central limits.
+
+\emph{Catenation of the choices.}
+For clarity, with both representatives fixed the two trace paths
+classify configurations up to homotopy by collar extension and
+affine interpolation at fixed traces. On each face their differences
+are loops in the based gauge group as above, indexed by
+\[
+ \pi_1\calG_o(\Surf)=[S^1\wedge\Surf,S^3]_*=\ZZ
+\]
+by degree, since the domain has dimension three and $S^3$ is
+two-connected. With the boundary orientations the two degrees
+add in the cap integral. Slab gauge loops give exactly the
+pairs $(n,-n)$, by retraction and by extending constantly in
+the interval coordinate. Opposite central limits give no further
+identification by the excursion calculation. Thus modulo gauge
+the classes at fixed labels form a translate of the action periods
+$4\pi^2\ZZ$. In particular one period generator suffices.
+
+The loop calculation makes a choice of orientation at one
+configuration extend consistently over its class modulo gauge.
+Orient connectors from one free label to the others and take a
+lift of one period at the base. Use products, powers and inverse
+orientations, the latter defined by requiring the constant class
+to have its unit sign. Ordered gluing is associative and bijective
+in either orientation with the other fixed. The invertible constant
+model is a unit by the ordered tests. The class description therefore
+makes these choices multiplicative on all configurations. This
+recovers the stated part of the orientation construction. For
+the empty set of free labels the assertion is vacuous.
+\end{proof}
+
+\subsection{The signed count}
+
+\begin{lemma}[One period sign]\label{lem:period-sign}
+Suppose path classes between finitely many labels have associative
+concatenation and an additive index giving a bijection from the
+classes from $a$ to $b$ onto $m_b-m_a+8\ZZ$, where
+$m_x\in\{0,\ldots,7\}$. Let two sign rules on the
+same finite counts of index one have ratio given by a multiplicative
+sign on all path classes. Then the ratio on a contribution from
+$a$ to $b$ is
+\[
+               s_a^{-1}s_b\,\chi^{(m_a+1-m_b)/8}
+\]
+for label signs $s_a$ and one period sign $\chi$. If one count
+squares to zero, the two counts are conjugate by a graded linear
+isomorphism over $\QQ$, with relative degrees $-m_a$.
+\end{lemma}
+
+\begin{proof}
+The empty case is immediate. Otherwise take a base label $p$.
+The index-zero loops are identities, and each class has an inverse
+of opposite index, by uniqueness at each index. Choose
+$P_a\colon p\to a$ of index $m_a-m_p$ and write $s_a$ for its
+sign. Write $\chi$ for the sign of the index-eight loop at $p$.
+For any class $u$ of index $j$ from $a$ to $b$, the loop
+$P_a\#u\#P_b^{-1}$ has index $m_a+j-m_b$. Its sign is
+$\chi^{(m_a+j-m_b)/8}$ by multiplicativity. Solving for the
+sign of $u$ and taking $j=1$ gives the formula.
+
+Let $D^2=0$ for the first count, interchanging the two if necessary,
+and denote the second by $D'$. Put $T[a]=s_a[a]$. All blocks of
+$T^{-1}D'T$ agree with $D$ except possibly the one from
+$m=7$ to $m=0$, which equals $\chi D$ on that source. Write the source of that block as
+$\ker(D|_{m=7})\oplus V$ over $\QQ$. Let $L$ be multiplication
+by $\chi$ on $V$ and identity on this kernel and the other degrees.
+The preceding image is in the kernel. Hence
+\[
+          LD=D,\qquad (T^{-1}D'T)L=D,\qquad D'TL=TLD .
+\]
+Thus $TL$ is a graded isomorphism, in general noncanonical
+because of the choice of complement.
+\end{proof}
+
+\begin{theorem}[Signed comparison on the product]\label{thm:signed-open}
+For every regular displacement $H$ at the fixed product metric,
+$\Copen(H,0)$ has finite differential and square zero. It is
+chain isomorphic over $\QQ$, with the relative $\ZZ/8$ grading,
+to $\Cstrip$ of Definition~\ref{def:symplectic} for $\Jcut$ and
+for each sufficiently small $\Jrel$ of Theorem~\ref{thm:exclusion}.
+For any coherent open orientations and a framed strip rule, choose
+a base free label $p$ if there is one and take
+$m_a\in\{0,\ldots,7\}$ representing $r_a-r_p\bmod8$.
+The corresponding rigid signs from $a$ to $b$ have ratio
+\[
+             s_a^{-1}s_b\,\chi^{(m_a+1-m_b)/8}
+\]
+for label signs $s_a$ and a single sign $\chi$.
+\end{theorem}
+
+\begin{proof}
+Use the open orientations of Theorem~\ref{thm:sw-homology} and
+the strip orientations of Proposition~\ref{prop:strip-signs}.
+If there are no free labels both spaces are zero. Otherwise
+\eqref{eq:common-height} identifies their relative degrees with
+$-m_a$.
+
+\emph{The ratio on configurations.}
+For any smooth exponential strip with free ends take a connection
+lift as in Theorem~\ref{thm:families}. Compare the open orientation
+with the strip orientation by Lemma~\ref{lem:linearization-projection}
+and continuation from zero weight on the tube. Since the output
+is free the recorded strip domain identifies with the fixed-input
+domain with moving output. The sign $\epsilon$ is independent of
+the lift by the path connectedness in Theorem~\ref{thm:families}
+and gauge equivariance. Local lifts in parameters make it locally
+constant and it is invariant under common rotation.
+
+Make the strips constant on end collars using $1/|s|$, then take
+lifts constant there. Homotopies of strips on this compactification
+can be smoothed relative to the collars, first on the end orbits,
+then on the two faces and finally in the interior. At a free joint
+a unique rotation of the second strip matches its input to the
+first output. The resulting constant pairs of vertical flats
+and actual frames are identified by a unitary surface gauge by
+flat normalization. Apply it throughout the second piece. The
+joined pair satisfies the marked frame equation since both pairs
+are constant near the cuts. The square of
+Lemma~\ref{lem:linearization-catenation} gives
+$\epsilon(u_1\#u_2)=\epsilon(u_1)\epsilon(u_2)$.
+This holds on all classes, with no index restriction.
+By Proposition~\ref{prop:classes} the classes in $\Full$ from
+$a$ to $b$ have one member per additive index
+$\jstr\in r_b-r_a+8\ZZ$.
+
+\emph{The rigid signs.}
+For free ends $\jstr=\iad$. Theorems~\ref{thm:families}
+and~\ref{thm:linearization} give the correspondence at index one.
+Independently prescribed spatial changes of limiting representatives
+extend over the tube by connectedness of $\calG(\Slab)$. Between
+temporal ends an identifying gauge is independent of time there.
+At fixed irreducible representatives its limiting signs are central,
+both signs being allowed on each tail. Thus the quotient agrees
+with \cite[(62)]{salamon2008}. The constant central gauge acts
+trivially, as does the center on the projective frame. At a free
+end a parallel gauge on the whole tube is determined by its central
+value, so the effective stabilizer is trivial. On the
+strip a free input fixes exactly one common rotation. A translation
+fixing a nonconstant strip with limits must be zero. This gives
+one point of absolute weight one on each side. In the dimensions
+of Theorem~\ref{thm:ordinary} the strip has $\istr=4$, dimension
+three after translation and zero after the common rotation.
+
+In temporal gauge the positive vector is
+$\partial_s A=-*_{\Slab}F_A$. Its surface trace is tangent by
+differentiation and its normal component vanishes by face flatness.
+It is coclosed by Bianchi, also for the weighted divergence since
+it has no $ds$ component. Surjectivity persists from a sufficiently
+small positive weight to zero. For a compact smooth target first
+solve at the positive weight, then correct the changed divergence
+by the scalar inverse at the smaller weight, using
+Lemma~\ref{s06:neumann}. For $Q_r$ use the inverse in the proof of
+Lemma~\ref{lem:linearization-catenation}. The gauge correction
+preserves the curvature row at a solution. Closed range and
+density give surjectivity throughout. The vector thus orients the
+same kernel line continuously from the convention of
+\cite[(115), pp.~864--865]{salamon2008}. On changing to pullback
+end gauges the translation derivative changes by a decaying
+infinitesimal gauge. By Lemma~\ref{lem:linearization-projection}
+its projection is $u_s$, with $q=f^{-1}f_s$ and $q_+=0$.
+The orientation comparison is therefore the ratio of the actual
+rigid signs. Equivalently the moving strip kernel splits by input
+evaluation with the three right rotations first. Exchanging them
+with translation contributes $(-1)^3$, and converting to left
+conjugation contributes $(-1)^3$ again.
+
+\emph{Conjugating the counts.}
+Theorem~\ref{thm:ordinary} gives finiteness and square zero for
+the strip count. Apply Lemma~\ref{lem:period-sign} to the
+multiplicative $\epsilon$ with the classes just described.
+It gives the stated formula and a graded rational chain
+isomorphism, hence square zero for the open count. This step
+allows either value of the period sign. The signed correspondence
+was constructed for $\Jcut$. In the two ordinary quotient
+dimensions Theorems~\ref{thm:exclusion} and~\ref{thm:ordinary}
+give the same strips and linearizations for the specified
+$\Jrel$, with the same signs using the given framed rule. The open end throughout is $(\Slab,\Lb(H),0)$.
+\end{proof}

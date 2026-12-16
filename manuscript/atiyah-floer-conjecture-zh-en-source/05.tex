@@ -1,0 +1,1145 @@
+\section{The ordinary strip complex}\label{sec:06-counts}
+
+Fix the data of Set-up~\ref{setup:standing}, a strict radius $\theta$
+and a displacement $H$ regular in the sense of Definition~\ref{def:regular}.
+Write $J'$ for $\Jcut$ or one of the structures $\Jrel$ of
+Theorem~\ref{thm:exclusion}. We count solutions of
+\[
+ u_s+J'(u)u_t=0,\qquad u(s,l)\in L_l(H),\qquad
+ u(-\infty)\in\Orbit a,\quad u(+\infty)\in\Orbit b .
+\]
+Let $\mathcal M^j_{ab}$ consist of the nonconstant finite-area
+strips in $\Full$ of adjusted index $\jstr$, modulo translation.
+Write $m_a=\dim\Orbit a$ and
+$\mathcal Q^j_{ab}=\mathcal M^j_{ab}/\Rot$ for the quotient by
+simultaneous rotation. At a free input, fixing one point of $\Orbit a$
+realizes this quotient and leaves the output free. The collars in this
+fiber will determine the multiplicity and sign of each term in
+$\partial^2$.
+
+\subsection{Compactness with a fixed input}
+
+\begin{theorem}\label{thm:strip-collar}
+For free $a,b$ and $j=1,2$, the limits are exponential and
+$\mathcal M^j_{ab}$ has a compactification
+$\widehat{\mathcal M}^j_{ab}$ as a smooth $(j+2)$-dimensional
+manifold with boundary and free $\Rot$-action. Each end evaluation is
+an equivariant submersion on every stratum. The space
+$\mathcal M^1_{ab}$ is compact without boundary, and
+\[
+ \partial\widehat{\mathcal M}^2_{ab}
+   =\coprod_{c\ \mathrm{free}}
+       \mathcal M^1_{ac}\times_{\Orbit c}\mathcal M^1_{cb}.
+\]
+There is one collar per breaking. The quotient of each fiber product
+by the diagonal action is $\mathcal Q^1_{ac}\times\mathcal Q^1_{cb}$.
+\end{theorem}
+
+We first strengthen the small-area estimates to control the fields
+in the norms used for gluing. Write $A(u)$ for $\int_{\Band}u^*\Kform$.
+For a solution the area density is $|u_s|^2=|u_t|^2$ in the metric
+$\Kform(\cdot,J'\cdot)$.
+
+\begin{lemma}[Decay on a strip interval]\label{lem:counts-gap}
+For fixed $J'$ there are $\varepsilon_0,\rho>0$ with the following
+property. If a strip has area below $\varepsilon_0$ on
+$I\times[0,1]$ for an interval $I$, one can choose $x_I\in L_0\cap L_1$
+so that, at distance $d\ge3$ from the finite ends of $I$,
+\[
+ \operatorname{dist}(u(s,t),x_I)+|\nabla^k du(s,t)|
+        \le C_k e^{-\rho d},\qquad k\ge0 .
+\]
+The constants are independent of the length. On a half-line $x_I$
+is the limit, and for $I=\RR$ the strip is constant.
+Uniform approach to an orbit on an end already implies finite area there.
+\end{lemma}
+
+\begin{proof}
+On $|s-s_0|\le r\le1$ of sufficiently small area $E$ we claim
+\[
+             r\sup_t |du(s_0,t)|\le C\sqrt E .
+\]
+Maximize $(r-|s-s_0|)|u_s|$, with factors $\tau,N$ at the maximum.
+For $N>0$ the disk about that point of radius
+$\ell=\min(\tau/3,\varepsilon/N)$, truncated at a face if necessary,
+has $|u_s|\le 2N$ and image diameter $O(\varepsilon)$. Use a local
+complex frame real on the trace at that face. In this frame $z$
+representing $u_s$ satisfies
+$(\partial_s+\mathrm i\partial_t)z=O(|z|^2)$, by differentiation
+and $u_t=J'u_s$. Reflect by conjugation to the whole disk. Real
+trace cancels the distributional boundary term. The radial derivative
+of the circular mean is the mean of the right side multiplied by
+$e^{-\mathrm i\varphi}$ at polar angle $\varphi$, since the angular
+derivative integrates to zero. Averaging over radii with disk measure
+gives
+\[
+             N\le C\ell^{-1}\sqrt E+C\ell N^2 .
+\]
+Choose $\varepsilon$ small to absorb the last term.
+Then $\ell N\le C'\sqrt E<\varepsilon$ for small $E$, proving the claim.
+
+For fixed $r$ this bounds all derivatives of $du$ on smaller windows
+by $C_{k,r}\sqrt E$. Indeed for a localized field with real trace,
+reflection and integration by parts give
+$\|\nabla z\|_2=\|(\partial_s+\mathrm i\partial_t)z\|_2$ in the
+flat frame coordinates. Apply the estimate with cutoffs to
+longitudinal difference quotients and recover transverse derivatives
+from the equation. This bounds the local $H^{k+1}$ norm by the
+$L^2$ norm and the $H^k$ norm of the source, also for smooth bounded
+lower terms with bounded derivatives. For the quadratic source,
+derivatives of its coefficients involve $du=(u_s,J'u_s)$.
+The sup bound starts the iteration, $H^1\subset L^4$ controls two
+first derivatives in a product and $H^2$ is an algebra. At every
+order at least one factor retains the $O(\sqrt E)$ bound.
+
+One unit inside the interval all slices are short. By compactness
+they lie in a tube of a single clean component $C_0$. Use the
+primitive $\alpha$ from the proof of Lemma~\ref{lem:concentration}.
+In the simultaneous tubular chart the branches are subbundles
+meeting along the zero section. Radial contraction preserves both,
+so $d\alpha=\Kform$, $\alpha|_{TL_l}=0$, and
+$|\alpha|\le C\operatorname{dist}(\cdot,C_0)$.
+On each short joining path this distance is bounded by a constant
+times the length, by the transverse separation of the two subbundles
+in the normal bundle. Thus
+\[
+ a(s)=\int_0^1\alpha(u_t)\,dt,\qquad
+ a'(s)=\int_0^1|u_s|^2\,dt,\qquad |a(s)|\le C a'(s).
+\]
+At an infinite end $a$ tends to zero by monotonicity and integrability
+of $a'$. If only uniform approach to an orbit is given, boundedness
+of the primitive first gives $|a|\le C\sqrt{a'}$. On a right tail,
+$a>0$ anywhere would imply $(1/a)'\le-1/C^2$ thereafter, which is
+impossible. Hence $a$ increases to a finite limit, proving finite area.
+Use $-a(-s)$ on a left tail.
+
+Let $\Phi(r)$ denote the area remaining after trimming $r\ge1$ from
+each finite end. Subtraction of the end actions gives
+$\Phi\le-C\Phi'$, so $\Phi(r)\le\varepsilon_0 e^{-(r-1)/C}$.
+For the whole line both actions vanish and the strip is constant.
+The window estimates now give the derivative bounds with a common
+$\rho>0$. On a finite interval project a point of the midpoint slice
+to $C_0$. Its projection distance is controlled by the length of the
+slice. Integrating the derivative bounds from the midpoint towards
+either end gives the asserted estimate to this one point. On a tail,
+integrability of $|du|$ gives the limiting point and the same estimate.
+\end{proof}
+
+\begin{lemma}\label{lem:counts-extraction}
+For the ends and indices of Theorem~\ref{thm:strip-collar}, fixing
+the input point gives a smooth manifold of dimension $j-1$ after
+translation. Adjoining the indicated matching pairs for $j=2$ gives
+a compact metrizable space. Convergence to a pair is smooth convergence
+on recentered compact sets with the gap and tail bounds of
+Lemma~\ref{lem:counts-gap}.
+\end{lemma}
+
+\begin{proof}
+\emph{The rotation slice.}
+At a free input the orbit map $\Rot\to\Orbit a$ based at any point
+is a diffeomorphism. There is a unique rotation carrying the input
+to the prescribed point, and we apply it to the whole chain. At a
+solution let $P$ be the linearization with both limits moving and
+$P^-$ its restriction with the input fixed. Differentiating the
+action gives kernel vectors whose input values exhaust $T\Orbit a$.
+Subtracting such a vector from any variation gives
+\[
+ 0\longrightarrow\ker P^-\longrightarrow\ker P
+   \xrightarrow{\,d\mathrm{ev}_{-}\,} T_{u(-\infty)}\Orbit a
+   \longrightarrow0,\qquad
+ \operatorname{im} P^-=\operatorname{im} P .
+\]
+In particular the fixed-input index is $\istr-m_a=\jstr$.
+At a free joint the first output likewise determines a unique rotation
+of the second piece aligning its input. This proves the product
+identification on pairs, with smooth inverse in the orbit variables.
+
+\smallskip\noindent\emph{Extraction.}
+Lemma~\ref{lem:counts-gap} gives exponential limits. By
+Theorem~\ref{thm:exclusion} the strips are regular, solve the fixed
+$\Jcut$ equation and stay uniformly away from $\Divi$.
+Proposition~\ref{prop:classes} fixes the open class and area from
+$a,b,j$. Apply Lemma~\ref{lem:concentration} with the constant sequence
+of structures $\Jcut$, also for strips originally given for $\Jrel$.
+The limiting maps $v$ still miss $\Divi$. In \eqref{eq:strip-loss}
+the single original strip has no extra projections and division
+leaves each $v$ unchanged. Thus
+\[
+ 0\le L_\infty+\sum_v\Lambda_v(\Band)
+    =\frac{j-\sum_v\jstr(v)}8\in\ZZ .
+\]
+Each summand $\jstr(v)$ is nonnegative. For equal labels it is
+$8A(v)$, and otherwise the three rotations at a free end are
+independent of the decaying translation, so regularity gives
+$\istr(v)\ge4$. Hence the integer is at most $j/8<1$, and vanishes.
+
+The limit measures are now exactly the pullback areas, and no area
+remains outside enlarging windows. Each chosen center detects positive
+mass on a bounded window and thus a nonconstant strip. Atomlessness
+gives small areas on sufficiently small windows around each slice
+of a compact interval. The estimates in Lemma~\ref{lem:counts-gap}
+give smooth convergence there up to both faces. Outside sufficiently
+large fixed windows the total remaining area is small. On each gap
+and tail, therefore, the estimates of the lemma apply with $d$ the
+distance to the nearest center, changing the constants by a fixed
+factor. In particular the point chosen on a gap converges to both
+limiting end values by comparison at a fixed distance from either
+center and then letting that distance grow. Thus actual points match.
+The indices add, and each nonconstant piece costs at least one.
+A passage through $\Triv$ would cost at least one to enter and four
+to leave. This leaves one strip or two rigid strips at a free joint.
+
+\smallskip\noindent\emph{Topology.}
+Record a chain as a continuous map of $[0,1]^2$, with longitudinal
+coordinate on a piece $v$ given by
+\[
+  x(s)=\frac{1}{A_{\rm tot}}
+       \left(\sum_{w\text{ before }v} A(w)+
+              \int_{(-\infty,s]\times[0,1]}v^*\Kform\right).
+\]
+A constant slice of a holomorphic strip forces constancy by interior
+uniqueness, so the constant slices of the record detect exactly the
+ends and joints. Elsewhere
+$dx/ds=\int_0^1|v_t|^2\,dt/A_{\rm tot}>0$
+is determined by the recorded slice. This recovers $s$ up to
+translation on each piece and gives an injection. Use the uniform
+metric on the records.
+
+On each recentered core the cumulative fractions converge pointwise
+by exact mass convergence, including all earlier contributions.
+Monotonicity and subdivision against the continuous limiting fraction
+give uniform convergence on compact intervals. The inverses converge
+on compact subintervals of the corresponding open range. Near the
+endpoints of those ranges, the estimates on the gaps and tails
+give uniformly small diameter after enlarging the core intervals.
+Hence the whole records converge uniformly. For sequences of pairs
+extract on each rigid piece, which cannot break further, and use
+matching of the limiting evaluations. There are only finitely many
+intermediate labels by compactness and cleanness. This proves
+compactness in the stated metric. Conversely, every subsequence of a
+convergent sequence admits the extraction just described, with the
+same limiting chain by injectivity.
+
+\smallskip\noindent\emph{Smooth charts on the unbroken part.}
+Use $H^4_\delta\to H^3_\delta$ with the output rotation adjoined,
+$2\delta<\rho$ and $\delta$ small as in
+Lemma~\ref{lem:regular-index}. Use $t$-dependent exponential charts
+making $L_l$ totally geodesic at $t=l$, by tubular reflection.
+Local regularity sums on overlapping unit windows of bounded
+multiplicity since the weight varies by a bounded factor there.
+The preceding range equality and Lemma~\ref{lem:regular-index}
+give surjectivity and kernel dimension $j$. Integrals of smooth
+functions of $(s,t,u)$ compactly supported in the strip interior
+detect all nonzero kernel fields by localization. Choose $j$ of
+them giving coordinates by the implicit function theorem.
+Translation acts smoothly on the solution manifold since on these
+integrals it shifts smooth test functions. A test with positive
+translation derivative fixes a local slice.
+
+For convergence to an unbroken strip the exponential estimates
+after subtraction of the end values give convergence in these
+charts upon recentering. Conversely chart convergence gives area
+and record convergence by the same tail control. Identifying shifts
+between representatives approaching the same nonconstant strip stay
+bounded by tail decay. A limiting shift is a period, necessarily zero
+by finite area. This gives local uniqueness in the slice, and the
+quotient dimension is $j-1$. In particular $\mathcal Q^1_{ab}$ is
+compact discrete, hence finite.
+\end{proof}
+
+\subsection{A collar at a free orbit}
+
+Fix the input, match two rigid strips $u_1,u_2$ over
+$x\in\Orbit c$, and choose representatives. Choose a compactly
+supported integral test $P_i$ on each piece as above, subtracting
+its value there and normalizing $dP_i(u_i)\partial_s u_i=1$.
+Put the centers at $c_1=-T$, $c_2=T$ and write
+\[
+ P_{i,T}(w)=P_i(w(c_i+\cdot,\cdot)),\qquad
+ d_T(s)=\min(|s+T|,|s-T|),\qquad w_T=e^{\delta d_T}.
+\]
+Use $\|\cdot\|_{k,T}$ for the norm weighting each derivative through
+order $k$ by $w_T$ in $L^2$. Take $2\delta$ smaller than the decay
+rate $\rho$ of both pieces and of the gap estimate, and below all
+nonzero absolute end frequencies in Lemma~\ref{lem:regular-index}.
+In the simultaneous tubular chart at $x$ cut the facing tails to
+$x$ on $|s|\le1$, leaving them unchanged for $|s|\ge2$. This gives
+a smooth map $v_*$ of the concatenated class with exact boundary
+conditions. We work throughout in the common $\Jcut$ region,
+which contains a neighborhood of both compactified images by
+Theorem~\ref{thm:exclusion}.
+
+There are three common tangents at the joint. We keep a middle
+rotation $p$ to record their value, and fix the corresponding mean
+of the remaining field at the midpoint. In detail, use coordinates
+\[
+ \begin{aligned}
+ w&=\exp^t_{v_*}(\xi)\cdot\exp_{\Rot}(\chi p+\psi q),
+       &\Pi_x\int_0^1\xi(0,t)\,dt&=0,\\
+ p,q&\in\lieg, &\|(\xi,p,q)\|_{k,T}&=\|\xi\|_{k,T}+|p|+|q| .
+ \end{aligned}
+\]
+Here $\xi$ has tangent traces and $\Pi_x$ is orthogonal projection
+onto $T_x\Orbit c$ in $T_x\Target$. The middle cutoff $\chi$ rises
+from zero to one just after the first test support and falls to zero
+just before the second. The output cutoff $\psi$ rises from zero to
+one just after the second test. All transitions have fixed profiles
+at bounded distances from the respective centers.
+The output determines $q$ near zero. After undoing the rotations,
+the mean constraint determines $p$ by the implicit function theorem,
+since its derivative in $p$ at the reference map is
+$p\mapsto-p^\#(x)$, the negative infinitesimal orbit isomorphism.
+Both inversions use fixed neighborhoods of the limiting points,
+independent of $T$.
+
+Let $\mathcal F_T$ be the strip equation together with the two tests
+in this chart at order four. In the target undo rotation and use Kähler parallel
+transport back to $v_*$. The first row of $D\mathcal F_T(0)$ is
+\[
+ (\nabla_s+\Jcut\nabla_t)\xi
+              +\chi' p^\#(v_*)+\psi' q^\#(v_*).
+\]
+Indeed the constant part of a rotation cancels by equivariance.
+The two scalar rows are the differentials of the centered tests.
+These formulas extend the linear operator to order one.
+
+\begin{lemma}\label{lem:counts-inverse}
+For all sufficiently large $T$, $D\mathcal F_T(0)$ is invertible
+from order $k$ to order $k-1$ with the displayed constraint,
+parameters and tests, for $k=1,4$. Its inverse has norm bounded
+independently of $T$.
+\end{lemma}
+
+\begin{proof}
+For fixed $T$ the weights are equivalent to the usual end weights.
+The Fredholm index with fixed input and moving output is two by
+Lemma~\ref{lem:regular-index} and Proposition~\ref{prop:classes}.
+The output column is already included in this index. Replacing
+the image of a cutoff rotation by the cutoff derivative term is a
+finite-rank change, also at $v_*$. Adding the middle column,
+imposing the mean constraint and adjoining the two
+tests gives index $2+3-3-2=0$. The mean is continuous also in order
+one by the trace theorem, and interior bumps at the midpoint realize
+every projection.
+
+Suppose there are order-one inputs of norm one with image tending
+to zero as $T\to\infty$. Pass to convergent parameters and recenter
+at each core to take weak local $H^1$ and strong local $L^2$ limits.
+Exhaustion gives remainders in $H^1_\delta$ on each piece. Restoring
+the cutoff rotations gives two kernel fields with matching middle
+value $\lim p^\#(x)$, since on the solutions constant rotation fields
+are in the kernel. The first has fixed input, so is a translation
+by rigidity. Its test vanishes, forcing it to vanish and $p\to0$ by
+freeness at $x$. Now the second has fixed input, so its test forces
+it to vanish and $q\to0$. Local estimates with cutoffs upgrade the
+convergence to strong $H^1$ on all fixed core windows.
+
+Cut $\xi$ to zero on large fixed windows containing all cutoff
+transitions and retain it on the remaining gap and tails, up to
+a unit transition at each cut. On each such region identify the
+bundle with the limiting complex space by complex transport, corrected
+on disjoint face collars by complexifying the changes of real trace
+bases. Use the identity on the constant midpoint strip. The operator
+then differs from the constant one by a zeroth order term
+$O(e^{-\rho d_T})$. In unitary coordinates the two planes split
+into lines $\RR,e^{\mathrm i\alpha_l}\RR$, by diagonalizing the
+product of their conjugations in a basis real for the first.
+Reflection after removal of the angles gives the real modes of
+$\Jcut\partial_t$ with frequencies $\lambda=\pi k-\alpha_l$,
+$k\in\ZZ$. For $\lambda\ne0$ apply
+\[
+ \|f'+\lambda f\|_2^2=\|f'\|_2^2+\lambda^2\|f\|_2^2
+\]
+on the line to the weighted cutoff mode extended by zero.
+The logarithmic derivative of $w_T$ has absolute value at most
+$\delta$ almost everywhere and is absorbed by the gap. Summing
+controls both derivatives on the nonzero modes.
+
+The zero modes are the constant common tangents. Each middle
+coefficient $b$ has $b(0)=0$ by the exact projection in these
+coordinates. Since $w_T=e^{\delta(T-|s|)}$ between the cores,
+\[
+ w_T(s)|b(s)|\le
+   \int_{\min(0,s)}^{\max(0,s)}
+          e^{-\delta|s-r|}w_T(r)|b'(r)|\,dr .
+\]
+On an exterior tail integrate from its infinite end. On each
+half-interval the convolution norm on $L^2$ is at most $1/\delta$.
+Thus the equation controls the whole weighted order-one norm.
+Choose the fixed windows large enough to absorb the coefficient
+errors. The commutators of the cutoffs tend to zero by core
+convergence. This contradicts normalization and proves the
+uniform bound, hence invertibility by index zero.
+
+For the higher estimate use longitudinal difference quotients
+and the equation on overlapping unit boxes, as in
+Lemma~\ref{lem:counts-gap}. The coefficients and trace charts
+have uniformly bounded derivatives, the weight is comparable to
+a constant on each box and the two column derivatives are supported
+near the cores. Summing yields
+\[
+ \|\xi\|_{4,T}\le C\big(
+   \|(\nabla_s+\Jcut\nabla_t)\xi+\chi'p^\#+\psi'q^\#\|_{3,T}
+          +\|\xi\|_{1,T}+|p|+|q|\big).
+\]
+Only the undifferentiated zero modes required a mean constraint.
+This estimate upgrades the order-one inverse.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:strip-collar}]
+It remains to construct the collars and extend the evaluations.
+
+\smallskip\noindent\emph{The nonlinear equation.}
+Write $z=(\xi,p,q)$ and $\kappa=\rho-\delta>0$.
+The error of the reference map is supported on $1\le|s|\le2$
+and is $O(e^{-\rho T})$ through order three.
+The tests vanish exactly, so $\|\mathcal F_T(0)\|\le Ce^{-\kappa T}$
+in the weighted target. On a fixed small order-four ball the
+derivatives of every positive order of $\mathcal F_T$ are uniformly
+bounded. To see this, undo the rotation in the equation first.
+The terms involving $p,q$ then contain derivatives of the cutoffs
+and stay within bounded distances of the cores. All other differentiated
+terms in the strip row contain a field variation or its first
+derivative. On unit boxes use the algebra estimate for $H^3$,
+put the weight on one such factor and sum the squared bounds with
+bounded overlap. The tests involve only fixed compact windows.
+In particular for $A_T=D\mathcal F_T(0)$ and $N_T(z)=
+\mathcal F_T(z)-\mathcal F_T(0)-A_Tz$ we have
+\[
+ \|N_T(z)-N_T(z')\|\le
+ C(\|z\|_{4,T}+\|z'\|_{4,T})\|z-z'\|_{4,T}.
+\]
+By Lemma~\ref{lem:counts-inverse} the map
+$z\mapsto-A_T^{-1}(\mathcal F_T(0)+N_T(z))$
+contracts a fixed smaller ball into itself for large $T$.
+The unique solution there has $\|z_T\|_{4,T}\le C'e^{-\kappa T}$,
+and $D\mathcal F_T(z_T)$ remains uniformly invertible.
+Denote the resulting strip by $v_T$. The chart gives finite area
+and the specified input and output orbits. The local estimates and
+Lemma~\ref{lem:counts-gap} give smoothness and exponential limits.
+Scaling $z_T$ to zero gives a homotopy through configurations
+in $\Full$, so $v_T$ represents the concatenation. It converges
+to the given pair in the topology of Lemma~\ref{lem:counts-extraction}.
+
+\smallskip\noindent\emph{Exhaustion and uniqueness of the length.}
+For any sequence approaching this pair, shift the two extracted
+centers by amounts tending to zero to annul the two tests.
+Such shifts exist uniquely near zero since the derivatives tend
+locally to those on the limiting pieces and equal one there at
+zero. Translate the whole strip to make the adjusted centers
+$-T,T$. The output determines $q\to0$. By the gap estimate there
+is a point $y\in\Orbit c$ tending to $x$ such that the distance
+on the middle gap to $y$ is $O(e^{-\rho d_T})$. The small rotation
+taking $x$ to $y$ solves the mean equation up to $O(e^{-\rho T})$,
+by applying the estimate at the midpoint. The inverse in the
+rotation variable is uniformly bounded there. Hence the recovered
+middle rotation differs from this rotation by $O(e^{-\rho T})$.
+
+After undoing the rotations we now have convergence to zero of
+$\xi$ on every fixed pair of core windows and
+$|\nabla^k\xi|\le C e^{-\rho d_T}$ for $0\le k\le4$ outside
+large such windows. In order zero this uses the estimate on the
+recovered rotation and the exact output adjustment. For positive
+orders it follows from the derivative estimates on both maps.
+Consequently
+\[
+      \|\xi\|_{4,T;\,d_T>L}\le C e^{-\kappa L}
+\]
+by integration on at most four half-intervals. The whole sequence
+therefore enters the uniqueness ball. This proves exhaustion.
+
+If two lengths tending to infinity represented the same strips
+modulo translation, the two ordered pairs of centers would have to
+align within bounded distances. Otherwise a nonconstant core would
+lie entirely in a region of vanishing derivatives in the other
+description. Each limiting difference is then a period of the
+corresponding representative, hence zero. Strict monotonicity of
+the recentered tests for small shifts forces both differences to
+vanish. This gives injectivity for all sufficiently large lengths.
+
+\smallskip\noindent\emph{The collar coordinate.}
+At finite $T$ the implicit function theorem with the two tests
+varying in a fixed chart gives smooth dependence on $T$. Put
+$a_i=dP_{i,T}(v_T)\partial_s v_T$. Then $a_i\to1$ and
+differentiating the two zero test values gives
+\begin{equation}\label{eq:counts-tests}
+ (dP_{1,T},dP_{2,T})(\partial_s v_T,\partial_T v_T)
+       =\begin{pmatrix}a_1&a_1\\a_2&-a_2\end{pmatrix}.
+\end{equation}
+Indeed the derivative from moving the center in test $i$ is
+$c_i'(T)a_i$. Thus $T$ is a local quotient coordinate. The map
+from a small closed interval of $1/T$, taking zero to the pair,
+is a continuous injection from a compact space, hence an embedding.
+By exhaustion its image contains a neighborhood of that pair.
+There are only finitely many pairs by Lemma~\ref{lem:counts-extraction},
+so we may use disjoint collars.
+
+\smallskip\noindent\emph{Evaluation at the boundary.}
+To control derivatives as $T\to\infty$, pull $v_{T+h}$ back by
+$s\mapsto s+h b_0(s)$ with $b_0=\pm1$ for $\pm s\ge2$ and
+$b_0=0$ on $[-1,1]$. This fixes both tests at their $T$ positions
+and gives the pulled-back equation
+\[
+       w_s+\Jcut(w)w_t+h b_0'\Jcut(w)w_t=0 .
+\]
+In the chart at length $T$ the coefficient of $h$ has uniformly
+bounded derivatives as above and norm $O(e^{-\kappa T})$ at
+$v_T$ by its support. The implicit solution in this fixed chart
+is the pullback. Indeed undoing the change of variable is continuous
+at each finite $T$ in the weighted chart by smooth approximation,
+so uniqueness with the shifted tests applies. Uniform inversion
+shows that the first $h$-derivative at zero is $O(e^{-\kappa T})$.
+Every higher differentiated forcing term contains a lower positive
+derivative, giving the same bound inductively, with constants
+depending on the order. Reparametrization preserves the output.
+The output error and all its positive $T$-derivatives thus decay
+exponentially. Since $\partial_{1/T}=-T^2\partial_T$, the error
+extends smoothly and flatly at $1/T=0$.
+
+Restoring $\Orbit a$ by simultaneous rotation gives the product
+of this compactified input fiber with the incoming orbit, hence
+dimension $j+2$. Rotation alone maps onto either evaluation tangent
+separately, also on the boundary. This proves the theorem.
+\end{proof}
+
+\subsection{Determinants and the boundary sign}
+
+For the comparison with the open cylinder we need determinants on
+configurations, including strips which do not solve the equation.
+At free ends take $P_u=\nabla_s+\Jcut\nabla_t$ on a smooth strip
+with exponential limits, using the Kähler connection. Fix the
+input point in the domain of variations and allow the output point
+to move. Concretely, use full fields
+\[
+      v=v_0+\lambda q_+^\#(u),\qquad
+      v_0\in H^1_\delta,\quad v_0|_{t=l}\in TL_l,
+      \quad q_+\in\lieg ,
+\]
+where $\lambda$ cuts from zero to one along the strip. Restricting
+the domain by the $m_a$ input conditions gives index $\jstr$
+on every configuration. At a $\Jcut$-holomorphic strip the Kähler
+connection gives the actual linearization, and subtraction of
+infinitesimal rotations preserves its range as in
+Lemma~\ref{lem:counts-extraction}. This applies also to every strip
+counted for $\Jrel$ by Theorem~\ref{thm:exclusion}. A change of
+cutoff is a shear in these coordinates.
+
+\begin{definition}\label{def:coherent}
+A \emph{coherent orientation} for free ends is a continuous,
+rotation-invariant orientation of these determinants on strip
+configurations, normalized on constant invertible models and
+multiplicative for ordered linear gluing. We use the charts $j_F$
+of Appendix~\ref{app:linear} with factor $(-1)^{nh}$ for $n$ added
+columns and cokernel dimension $h$. For ordered extensions place
+the old stabilized kernel before the new lifts. For two operators
+$P_1,P_2$ take both stabilized kernels and both lists in piece order with
+multiplier $(-1)^{n_1\indop P_2}$.
+
+A \emph{framed rule} uses the oriented boundary frames transported
+from left-invariant frames on $\SU^g$ with a common Lie algebra
+basis. In the equivalent model with shift $+\delta$ at both ends
+and no moving column, require the rule on all abstract strip
+operators with these constant end models, framed totally real traces
+and Cauchy--Riemann principal part. It is natural under framed
+isomorphisms respecting the end identifications, invariant under
+homotopy of frames relative to the ends and extended to exponential
+tails by continuity.
+\end{definition}
+
+\begin{lemma}\label{lem:counts-shift}
+Inclusion of full fields into the spaces with weight $e^{-\delta s}$
+identifies the determinants, also in families with locally uniform
+exponential estimates. In the conjugated problem ordered gluing at
+a matching free point is given by the ordered tests on the two
+cores. It is associative and commutes with transport of orientations.
+\end{lemma}
+
+\begin{proof}
+\emph{The output modes.}
+Take $2\delta$ below the coefficient decay rate and all nonzero
+absolute end frequencies. Conjugation by $e^{-\delta s}$ adds
+$+\delta$ at both ends. On a constant end the real modes in
+Lemma~\ref{lem:counts-inverse} give the whole-line inverse of
+$\partial_s+\lambda_0\pm\delta$ on each frequency $\lambda_0$,
+of $L^2$ norm at most $|\lambda_0\pm\delta|^{-1}$ by one-sided
+integration. The equation and the gap bound the full order-one
+norm after summation. These end inverses give parametrices also for
+the abstract operators in Definition~\ref{def:coherent}. On compact
+patches use complex frames real along the relevant trace and the
+whole-strip inverse for two standard real planes with shift $+\delta$.
+Patch by cutoffs supported inside the trivializations. On both
+compositions the errors from cutoff derivatives, localized lower
+terms and decaying end coefficients are compact by local Rellich
+compactness and truncation.
+
+On the left the two weights agree. On the right let $v$ in weight
+$e^{-\delta s}$ satisfy $P_uv=f$ with $f$ in weight $e^{\delta s}$.
+In the end frames the coefficient errors applied to $v$ also lie
+in this stronger weight by the choice of $\delta$. Cut off the
+field to the right and solve for its constant-model source on the
+line in weight $e^{\delta s}$ by the inverse above. After subtraction,
+on the right the homogeneous modes $e^{-\lambda_0 s}$ have either
+$\lambda_0=0$ or $\lambda_0>\delta$. The latter sum belongs to the
+stronger space one slice farther out by the gap and square
+summability. The constants form exactly the tangent of the clean
+orbit. For each constant there is a unique $q_+$ with that limiting
+infinitesimal action, and the difference from $q_+^\#(u)$ decays
+exponentially in these coordinates.
+This proves equality of kernels and injectivity on cokernels.
+Density of the stronger target gives surjectivity on the
+finite-dimensional cokernel. The argument works with any common
+smooth compact columns. In the charts $j_F$ it identifies the
+stabilized kernels and the parameter lists, so also the orientation
+covers, continuously. The same argument for smaller rates identifies
+the choices of $\delta$ within the gaps.
+
+\smallskip\noindent\emph{The ordered product.}
+First take matching constant tails. In the conjugated problems
+stabilize by smooth compact columns and choose compact integral
+tests on the fields and linear tests on the parameters giving
+coordinates on the stabilized kernels. These functionals separate
+vectors, and adjoining the coordinates makes each stabilized
+operator invertible. Translate the pieces to $-T,T$. On the common
+constant region rotate both domain and target sums by
+\[
+ (v,w)\longmapsto
+ (\cos\gamma\,v+\sin\gamma\,w,-\sin\gamma\,v+\cos\gamma\,w)
+\]
+from $\gamma=0$ to $\pi/2$ across $|s|<T/2$, with
+$|\gamma'|\le C/T$. The first copy receives both cores positively,
+and the second becomes the constant middle strip with invertible
+shifted operator. The sole operator error is the derivative of the
+rotation. All columns and tests stay on the cores. Thus after
+pullback the straight interpolation to the joined operator plus
+this constant summand satisfies the small-error inverse estimate
+of Appendix~\ref{app:linear}. The completed inverses are uniformly
+bounded and the ordered tests remain coordinates throughout. This
+identifies the glued kernel by cutting and correcting with tests
+fixed. Translation by $c$ in the signed weight only rescales
+centered fields and corresponding column parameters by the positive
+factor $e^{-\delta c}$.
+
+The chart and product conventions of Definition~\ref{def:coherent}
+make this independent of enlargement. In particular a new first
+lift crosses the second stabilized kernel and its parameter crosses
+the second list, of combined parity $\indop P_2$. The estimate is
+uniform on compact parameter patches, so it respects transport.
+Three pieces use disjoint transition bands and the same ordered
+tests in either bracketing. Invertible constant models give the units.
+Exponential tails can first be cut to constants by interpolation
+in the end charts. These changes are small in $H^1\to L^2$ norm
+after matching trace frames, and interpolation of the cutoffs
+gives the same orientation transport.
+\end{proof}
+
+\begin{proposition}\label{prop:strip-signs}
+For the given regular data there are coherent framed rules. Both boundary
+tangent bundles admit equivariant spin structures after adjoining the
+same real representation, zero for even genus and the adjoint
+representation for odd genus. For a rigid orbit let $\epsilon$ compare
+positive translation with the orientation after fixing the input point.
+The quotient boundary sign at a pair is $-\epsilon_1\epsilon_2$.
+Two framed rules differ on every configuration from $a$ to $b$
+with free ends by $s_a^{-1}s_b$ for fixed label signs $s_a$.
+In particular their ratio on the period-eight class is one.
+\end{proposition}
+
+\begin{proof}
+\emph{Spin lifts.}
+In the frames of Definition~\ref{def:coherent} conjugation on handlebody
+generators and Proposition~\ref{prop:lift} give the action
+$\rho(h)=(\operatorname{Ad}_{h^{-1}})^{\oplus g}$ on both sides.
+A full plane rotation lifts to $-1$ by the spin half-angle formula.
+Thus the generator of $\pi_1\Rot$ lifts under $\rho$ with endpoint
+$(-1)^g$, obstructing equivariance at $\Triv$ for odd genus.
+With the stated addition the number of copies is even. The lift from
+identity then exists and respects composition by uniqueness on
+$\Rot\times\Rot$, giving the action on the product spin bundles.
+
+\smallskip\noindent\emph{Closing the ends.}
+Work in the shifted model of Lemma~\ref{lem:counts-shift}.
+First take both ends to be $P_*=\partial_s+\mathrm i\partial_t+\delta$
+with standard real traces in $\CC^{3g}$ and their standard frames.
+Transport the complexified lower frame vertically by a complex connection
+trivial on the tails. In this trivialization the upper frame gives
+a path in $\mathrm{GL}(3g,\CC)$ equal to the identity on the tails.
+Its determinant winding $m$ classifies these problems up to deformation
+and framed isomorphism, and the orientation cover has trivial monodromy
+on each component.
+
+Indeed, the connections and the lower terms with given tails vary in
+affine spaces. The vertical trivialization also works for a family
+over a circle with any closing framed isomorphism, by taking the
+connection on the family. Retract the frame matrices to unitary ones.
+In each successive block of size $k\ge2$ the first column, for the
+whole family, misses a point of $S^{2k-1}$ after smooth approximation
+relative to the ends, since the parameter cylinder has dimension two.
+Contract to the standard column by stereographic projection and lift
+the contraction by transport of unitary frames, fixed on the ends.
+The remaining phase lifts from zero on the left to $2\pi m$ on the
+right, also over the parameter circle since it is constant on the
+left. Linear interpolation of the lift to a fixed such path deforms
+the family to a constant one. This proves both assertions.
+
+Gluing adds windings. Give winding zero the orientation transported
+from the invertible unit, choose either orientation in winding one
+and take integer powers. The products have inverses since multiplying
+by a fixed choice is a bijection of the two possible signs, and
+associativity gives cancellation on either side.
+
+For a representative $x$ of each free orbit, join the two
+complexified boundary frames by a path of complex bases $\beta_x(t)$.
+For right translation $R_h$ extend by
+$\beta_{xh}=dR_h\,\beta_x\rho(h)^{-1}$, so both endpoint bases are
+the prescribed ones. In these coordinates the shifted end operator is
+\[
+                  P_x=P_*+\mathrm i\beta_x^{-1}\partial_t\beta_x .
+\]
+Use affine interpolation of the lower terms to form caps
+$A_x:P_*\to P_x$ and $B_x:P_x\to P_*$, constant outside a compact
+interval. Orient $A_x$ arbitrarily and orient $B_x$ so that
+$B_x\# A_x$ contracts affinely to the oriented unit at $P_x$.
+The other order gives the unit at $P_*$ by associativity and
+cancellation. Extend the cap orientations by conjugation by
+$\rho(h)$ on each free orbit.
+
+For $F:x\to y$ take the unique orientation giving the chosen
+winding orientation on $A_x\# F\# B_y$. The inner caps cancel
+in products, proving multiplicativity and unit normalization.
+The family argument gives naturality and homotopy invariance of the
+framed construction. On exponential ends transport back from
+constant tails by Lemma~\ref{lem:counts-shift}. Translations and
+rotations preserve the rule by continuity along paths of conjugate
+operators, since the corresponding groups are connected.
+For $\Jrel$ the map $(1-\Jrel\Jcut)/2$ intertwines the symbols and
+is the identity near the traces. It is invertible since a kernel
+vector would have $\Jcut v=-\Jrel v$, contrary to compatibility for
+$v\ne0$. After identification the lower terms interpolate affinely.
+
+The additional spin factor for odd $g$ can be taken with traces
+$\lieg,-\mathrm i\lieg$ in $\lieg\otimes\CC$. In bases
+$e^{-\mathrm i\pi t/2}$ times a fixed real basis, the caps interpolate
+shifts between $\delta$ and $\delta+\pi/2$. For $0<\delta<\pi/2$
+every frequency $\pi k$ plus the varying shift stays away from
+zero with fixed sign. Integrating from $-\infty$ for positive
+coefficients and from $+\infty$ for negative ones gives
+invertibility with the same mode estimates. Projection off this
+invertible summand preserves the ordered tests and the glued
+orientation.
+
+\smallskip\noindent\emph{The period and the labels.}
+For abstract loops at a free point $x$ the same classification
+applies in $\beta_x$ coordinates, with the end lower term fixed.
+The ratio of two rules is multiplicative and therefore has the form
+$\lambda_0^m$ for a sign $\lambda_0$. If the two systems of boundary
+frames differ, first use the constant change at $x$ on each face to
+compare rules on abstract loops. On actual loops the varying
+change is homotopic to this constant change relative to the ends,
+since the two boundary loops bound in the simply connected $L_l$.
+
+For such an actual loop identify the constant ends and cap the two
+boundary circles in the $L_l$. The real frames on the caps give
+complex tangent frames there. In the vertical trivialization the
+lower determinant is constant and the upper determinant has winding
+$m$ in increasing $s$. The top boundary runs in decreasing $s$,
+so the resulting sphere has tangent Chern number $-m$.
+It is even by Proposition~\ref{prop:periods}. The ratio on every
+actual loop is therefore one. This is where the extension in
+Definition~\ref{def:coherent} enters.
+
+If free labels occur, join a base free point to each free point by
+smooth configurations using the reversed and forward references
+of Proposition~\ref{prop:classes} and paths in the orbits. Cut the
+references to constants and use $\Triv$ on a compact middle interval
+of this single configuration. Appending a common return at the
+free endpoint proves independence of path for the ratio. A path
+in one orbit, independent of $t$, contracts with its endpoint moving
+and hence has ratio one. Thus the ratios
+from the base give signs $s_a$ on labels. Multiplication gives
+$s_a^{-1}s_b$ on any configuration from $a$ to $b$.
+
+\smallskip\noindent\emph{The outward sign.}
+For the solution $v_T$ in \eqref{eq:counts-tests}, compare the
+ordered tests with those on the two rigid strips. On each piece
+the shifted operator completed by its conjugated test is invertible,
+with kernel orientation measured by $\epsilon_i$ on the test
+coordinate. Cut to constant tails beyond radius $\ell$. To compare
+operators for nearby maps, use complex transport corrected along
+the faces by the complexification of changes of tangent bases.
+Differentiating these identifications bounds the change of the
+shifted operator in $H^1\to L^2$ and of the centered tests by
+$C$ times the uniform $C^1$ change of the maps. Hence the completed
+inverses stay uniformly bounded, with signs unchanged, for large
+$\ell$. Lemma~\ref{lem:counts-shift} gives the product sign
+$\epsilon_1\epsilon_2$ in the ordered test coordinates on the join
+for sufficiently large $T>2\ell+4$.
+
+The joined map and $v_T$ differ in $C^1$ by
+$O(e^{-\rho\ell}+e^{-(\rho-\delta)T})$ by the construction of
+Theorem~\ref{thm:strip-collar}. Interpolate the maps by short paths
+respecting the traces and end orbits, using the simultaneous tubular
+charts on the tails. The norm estimate and the uniform completed
+inverse preserve the sign to $v_T$. In undoing the weight a test
+centered at $c_i$ is rescaled by the positive factor
+$e^{-\delta c_i}$ to give the centered conjugated test.
+The determinant in \eqref{eq:counts-tests} is $-2a_1a_2\to-2$.
+Positive translation comes first in the input fiber, and increasing
+$T$ points outward since $1/T$ decreases. Thus the boundary
+orientation on the quotient gives $-\epsilon_1\epsilon_2$.
+\end{proof}
+
+\subsection{The differential and the ordinary prescription}
+
+\begin{definition}\label{def:symplectic}
+For the given regular displacement and a framed rule let
+$\Cstrip(H,J')$ have one copy of $\QQ$ for each free label.
+With $r_a$ as in Proposition~\ref{prop:classes}, set
+\[
+ |[a]|\equiv-r_a\pmod8,\qquad
+ \partial[a]=\sum_{b\ \mathrm{free}}\ \sum_{\substack{\beta:a\to b
+                  \\ d_D(\beta)=0,\ \jstr(\beta)=1}}
+                 n_{ab}(\beta)[b].
+\]
+Here $d_D(\beta)=\Divi\cdot\beta$ and $n_{ab}(\beta)$ is the sum of
+the signs $\epsilon$ in Proposition~\ref{prop:strip-signs} over
+the points of $\mathcal Q^1_{ab}$ in class $\beta$. We suppress the
+data when fixed.
+\end{definition}
+
+\begin{theorem}\label{thm:ordinary}
+For every such $H,J'$ the differential is finite, has degree $-1$
+and squares to zero, also with integral coefficients. The complex
+over $\QQ$ realizes the ordinary count of
+\cite[(5.11)--(5.13), Remark~5.8]{daemi2017} class by class, with
+the effective cut specified below, the negative end as input and dimension
+taken on the rotation quotient. In quotient dimensions zero and
+one the unmarked stable spaces have precisely the strata of
+Theorem~\ref{thm:strip-collar}. Each rigid point has absolute
+weight one. For common displaced loci and the same framed rule,
+the counts are unchanged under the allowed modifications near
+$\Divi$ and changes of strict radius.
+\end{theorem}
+
+\begin{proof}
+\emph{Identification of the cut.}
+We describe the pair in \cite[(2.1)--(2.5), (5.3)]{daemi2017}.
+Use the trivial lift of the trivial adjoint bundle. The based gauges
+have fiber $\SU$ and are the identity in a neighborhood of the
+marking. With angular coordinate $s_{\rm ang}=\varphi/(2\pi)$
+of period one, extend the collar connection over the punctured
+disk by
+\[
+        \mathrm i T\,d\varphi=\xi\,ds_{\rm ang},\qquad
+        \xi=2\pi\mathrm i T,\qquad Q(\xi)=r .
+\]
+Base transports on the ray of angle zero in this germ. Radial
+transport identifies the tuples for smaller germs. The word for
+increasing angle is $\exp(-\xi)$, which recovers the residue
+by the principal logarithm since $r\le\theta<1/2$.
+Conversely the periodic collar frame of Theorem~\ref{thm:cut}
+gives fixed-collar representatives of these $\SU$ tuples.
+Comparing transports for the same tuple gives a gauge equal to the
+identity on the common germ. This identifies the smooth charts,
+and the collar contributes zero to the wedge pairing.
+
+On the cutting collar put $w=x+\mathrm i y=z/\sqrt{2\pi}$, with $z$
+as in Definition~\ref{def:cut}. For the pairing $c_0(-\trc)$,
+$c_0>0$, use the simultaneous normalization
+\[
+ \begin{aligned}
+    f&=r+|w|^2/2,\quad f=\theta, &
+    \Omega_{c_0}&=c_0\Omega-2\pi c_0\,dx\wedge dy,\\
+    (A,w)&\longmapsto
+       \big(\exp(\mathrm i\tau T/(2r))\cdot A,e^{\mathrm i\tau}w\big),
+       & H_{\rm circ}&=2\pi c_0 f .
+ \end{aligned}
+\]
+The dot here denotes left conjugation, inverse to right frame
+change. By \eqref{eq:cut-moment} the contraction on the first
+factor is $2\pi c_0\,dr$. On the second,
+$\iota_{-y\partial_x+x\partial_y}(-dx\wedge dy)=d(|w|^2/2)$.
+Thus $\iota_{X_{H_{\rm circ}}}\Omega_{c_0}=dH_{\rm circ}$.
+The circle fixes $T$ and has primitive period $2\pi$. Indeed the positive-radius tuple has
+centralizer $\{\pm I\}$ and the generator first exponentiates to
+$-I$ at $2\pi$.
+
+The negative Killing pairing has $c_0=4$. Indeed for
+$E=\operatorname{diag}(\mathrm i,-\mathrm i)$ the adjoint eigenvalues
+are $0,\pm2\mathrm i$, so $\trc((\operatorname{ad}E)^2)=-8=4\trc(E^2)$.
+Thus in this pairing the plane form in the $w$ coordinate is
+$-8\pi\,dx\wedge dy$ and the circle Hamiltonian is $8\pi f$.
+For the negative standard plane and Hamiltonian $f$ in that same
+coordinate take $c_0=1/(2\pi)$. This scales the form together with
+the level equation.
+
+Glue the interior by the section $w=\sqrt{2(\theta-r)}$ on the
+overlap. Only the positive-radius collar uses the circle. The inverse
+of Theorem~\ref{thm:cut} followed by the germ and plane changes gives
+an equivariant diffeomorphism of pairs $F_\theta$ from
+$(\Target,\Divi)$ to this cut with its divisor. Indeed the frame
+in the reverse construction on the collar is
+\[
+     \left[\Pi_++\frac{\bar w}{\sqrt{2(\theta+r)}}\Pi_-\right],
+\]
+with ratio $\sqrt{(\theta-r)/(\theta+r)}$ on the section and kernel
+the negative eigenline at $w=0$. The phase cancels the relative row
+phase under the circle. Since $d\Re z\wedge d\Im z=2\pi\,dx\wedge dy$,
+the product form pulls back to $c_0$ times the product form of
+Definition~\ref{def:cut}. Thus the resulting cut form satisfies
+\[
+       F_\theta^*\omega_{\rm cut}=4\pi^2c_0\Kform .
+\]
+The residue $\xi$ descends as the conjugation moment in the stated
+pairing by \eqref{eq:cut-moment}. Theorem~\ref{thm:cut} transports
+the Kähler structure and the smooth complex divisor to this pair.
+The zero reduction has form $c_0\omega$ on the free stratum.
+
+\smallskip\noindent\emph{The displaced loci.}
+At zero residue the parallel disk frames identify the two original
+loci with the extending representations of
+\cite[Proposition~2.6]{daemi2017}. For the quotient $q$, tubular
+retraction $p$ and invariant cutoff $\chi$ of Proposition~\ref{prop:lift}
+use the lifts
+\[
+      \widehat H_{l,c_0}
+        = c_0\chi\cdot\big(H_l^{\rm ham}\circ q\circ p\big)
+\]
+extended by zero. These are the
+Hamiltonians for $\Kform$ multiplied by $4\pi^2c_0$, the same
+factor as the form. Their vector fields are therefore unchanged.
+Invariance preserves the zero level, where the flows project
+to the prescribed reduced flows. They carry full orbits to full
+orbits and fix the nonfree locus. Thus the compactly supported
+isotopies in the complement realize precisely $F_\theta L_l(H)$,
+with the clean intersection of
+\cite[Lemma~5.1, (5.5)]{daemi2017} and exceptional label $\Triv$.
+
+Each $L_l$ is spin and simply connected since it is diffeomorphic to
+$\SU^g$. Also $w_2(T\Target)=c_1(T\Target)\bmod 2$ vanishes by
+simple connectivity and the even Chern periods of
+Proposition~\ref{prop:periods}. The same proposition gives minimal
+Maslov number eight and $\Kform$-area $\mu/8$ in $\Full$.
+The equality holds on relative homology as well, since
+$H_1(L_l)=H_2(L_l)=0$ and the Maslov index on closed classes is
+twice the tangent Chern number. This gives the relative conditions
+of \cite[Definitions~4.1--4.2, (m.a)]{daemi2017}, with area scaled
+by $4\pi^2c_0$ on the cut. Capping both boundary loops of a loop
+in the path space by disks in the $L_l$ gives the same calculation
+when the total intersection is zero, as in
+\cite[Condition~2.3]{daemi2022c}. The caps add no area or intersection
+and their real frames extend the boundary trivializations.
+
+\smallskip\noindent\emph{Strips and their classes.}
+Transport $J'$ by $F_\theta$. Then $v=F_\theta\circ u$ satisfies
+$v_s+(F_\theta)_*J'\,v_t=0$ and has the corresponding boundary
+values. The ordered variables $(s,t)$ are the variables $(t,\tau)$
+of \cite[(3.2)]{daemi2017}. Use $a$ at $-\infty$ and $b$ at
+$+\infty$ as specified by the evaluation maps in
+\cite[(5.6)]{daemi2017} and the pullback and integration in
+\cite[(3.5)--(3.6)]{daemi2017}. This uses $p=b,q=a$ in the
+limit display \cite[(3.3)]{daemi2017}. It also agrees with the
+order of the instanton count following \cite[(5.2)]{daemi2017}
+and with \cite[(2.1), (2.3), (3.81)]{daemi2022a}.
+Positive translation is pullback by $s\mapsto s+\tau$.
+
+At fixed end points use the bordisms of
+\cite[Definition~2.2]{daemi2022a} with continuous limits on the
+compactified product ends. Closing these ends gives equality of
+the relative homology classes in $H_2(V,L_0\cup L_1;\ZZ)$ for
+$V=\Full$ or $\Target$. Conversely straighten and cut the tails to
+constants. Put the two strips on opposite faces of a box, homotope
+the side paths relative to their ends in the simply connected $L_l$
+and use constant end faces. The resulting sphere represents the
+relative difference. As in Proposition~\ref{prop:classes},
+$H_2(L_0\cup L_1)$ embeds in the finite group $H_1(L_0\cap L_1)$,
+while $H_2(V)$ is free. Thus a relatively null sphere is absolutely
+null in homology. It bounds a map of the box by simple connectivity
+and $\pi_2(V)\simeq H_2(V)$. This gives the bordism. Moving either
+endpoint to a prescribed point of its label inserts a $t$-independent
+path in the intersection, of zero relative class even for a loop.
+Thus $F_\theta$ identifies the open classes and their concatenations
+without any extra choice of framing path.
+
+Write $d$ for the divisor intersection. The class with coordinates
+$(n,d)$ has
+\[
+ \jstr=r_b-r_a+8n+4d,\qquad A=e_b-e_a+n+\theta d
+\]
+by Proposition~\ref{prop:classes}. On a projected configuration
+the reference terms telescope. The expression $8A+(4-8\theta)d$
+contributes the Maslov index on each disk and twice the tangent
+Chern number on each sphere by Proposition~\ref{prop:periods}.
+Thus the index of the projected class is exactly $j_{\rm tot}$
+of Definition~\ref{def:relative}, and the open classes have
+$d_{\rm tot}=0$.
+
+\smallskip\noindent\emph{The dimension of the count.}
+For nonconstant strips write $D_{\rm tr}$ for the dimension
+denoted by $d(\beta)$ in \cite[Proposition~5.2(ii)]{daemi2017}
+and $D_{\rm ord}$ for the dimension of the barred space in
+\cite[Lemma~5.6, (5.11)]{daemi2017}. The first removes translation
+and the second also removes one common rotation. With a free end,
+\[
+     D_{\rm tr}=\istr-1=\jstr+m_a-1,\qquad
+     D_{\rm ord}=D_{\rm tr}-3 .
+\]
+These are expected dimensions. For a constant strip $\jstr=0$
+and all translations fix the map. The fixed-input constant model
+at a free point is invertible with unit orientation by
+Lemma~\ref{lem:counts-shift}. Unmarked stability excludes the
+bare constant strip.
+
+For open classes, $D_{\rm tr}$ is congruent modulo eight to $r_b-r_a+2$ at a free
+input and to $r_b-1$ at input $\Triv$, since $r_{\Triv}=0$.
+This gives \cite[(5.7)--(5.8)]{daemi2017} with residue $r_a$.
+For the two free ends of the ordinary complex the dimensions are
+\[
+\begin{array}{c|cccc}
+ & \text{both ends moving }(\istr)
+ & \text{input fixed }(\jstr)
+ & D_{\rm tr}&D_{\rm ord}\\ \hline
+ \text{rigid count} &4&1&3&0\\
+ \text{boundary calculation} &5&2&4&1
+\end{array}
+\]
+The first two columns retain translation. Fixing the input and
+then removing translation therefore gives exactly the barred
+dimension. We use $D_{\rm ord}=0$ for the dimension test in
+\cite[(5.11)--(5.13)]{daemi2017}.
+
+Matching at $c$ subtracts $m_c$ dimensions. Additivity of $\jstr$
+gives
+\[
+ D_{\rm tr}(\beta_1\#\beta_2)-1
+     =D_{\rm tr}(\beta_1)+D_{\rm tr}(\beta_2)-m_c .
+\]
+The right sides in \cite[Remark~5.3]{daemi2017} thus give the
+dimension of the face in \cite[(5.9)]{daemi2017}. The parent has
+the additional gluing parameter. More generally for $k$ surviving
+pieces with labels $a_0=a,\ldots,a_k=b$ and free exteriors the
+quotient dimension is
+\[
+ \sum_{h=1}^k(j_h+m_{a_{h-1}}-1)
+       -\sum_{h=1}^{k-1}m_{a_h}-3=j_{\rm tot}-k .
+\]
+Successive matching uses just the submersion to the next input
+orbit, supplied by equivariance. At a free joint one rotation
+aligns the representatives uniquely. At $\Triv$ the two pieces
+retain a relative rotation, giving
+$(j_1-1)+(j_2-4)+3\ge3$ for a pair with free exteriors by
+Theorem~\ref{thm:exclusion}. This accounts for the two types in
+\cite[Lemma~5.6]{daemi2017}.
+
+\smallskip\noindent\emph{Unmarked compactification.}
+We use the tree and marking conventions of the divisor theory,
+with actual point matching at clean ends. In the strip trees of
+\cite[Definitions~3.80, 3.94, 3.105, (3.107)--(3.108)]{daemi2022a}
+take zero original boundary markings as in
+\cite[(2.14)]{daemi2022c}. The extra point at a disk attachment
+is the node in \cite[(2.40)--(2.41), (2.53)]{daemi2022c}.
+Interior contacts match divisor components. A meromorphic normal
+section contributes its base class to $\Target$ and common scaling
+on a level preserves that projection
+\cite[Definitions~3.11--3.13, 3.105]{daemi2022a}.
+Forget the auxiliary stabilization points when testing stability,
+retaining level matching as in
+\cite[Definitions~8.16, 8.38, (8.39)]{daemi2022b}.
+
+These projected configurations satisfy Definition~\ref{def:relative}.
+Theorem~\ref{thm:exclusion} for $d_{\rm tot}=0$ and $j_{\rm tot}=1,2$
+leaves just the unbroken strips and the indicated free pairs.
+In particular the normal level equations have no remaining variables.
+For a relative tubular structure one may use $\Jrel$ with positive
+$\eta$. All surviving maps and linearizations agree with those
+for $\Jcut$ on the common region. Each pair occurs with one collar
+by Theorem~\ref{thm:strip-collar}.
+
+Here the convergence also has the unmarked stable map description
+of \cite[Definitions~4.8, 4.10, \S4.2.4]{daemi2022a}.
+In the half-plane coordinate $\zeta=e^{\pi(s+\mathrm i t)}$,
+the two recenterings at $-T,T$ are dilations of ratio $e^{2\pi T}$.
+Choose an auxiliary interior point on each core to stabilize the
+source. In these coordinates the points separate into the two
+components, the maps converge smoothly on compact substrips and
+the remaining neck has vanishing image diameter as the cores grow.
+Conversely, in coordinates on a limiting strip, the two distinguished
+directions correspond to $0,\infty$. In a comparison by real
+Möbius transformations the preimages of the two outer ends thus
+tend to $0,\infty$, including when an outer end approaches a node.
+The transformations have the form
+\[
+        \zeta\longmapsto
+        \lambda\frac{\zeta-o(1)}{1-o(1)\zeta},\qquad \lambda>0 .
+\]
+On compact substrips this is a translation by $\pi^{-1}\log\lambda$
+up to a smoothly vanishing error. Distinct successive components
+have separated scales and hence separated centers. Even comparison
+away from the auxiliary points detects every nonconstant core,
+since the gap estimate forces each nonconstant limit to be at
+bounded shift from an extracted center and equality of total areas
+precludes omissions. Forgetting the auxiliary points therefore gives
+the topology of Lemma~\ref{lem:counts-extraction}.
+
+\smallskip\noindent\emph{Signs and multiplicities.}
+Use the determinant order of Definition~\ref{def:coherent}.
+Write $o_\tau$ for positive translation and $o_Q$ for the orientation
+on the rotation quotient after translation. In the input fiber put
+$o_{\rm fix}=o_\tau o_Q$. Extend to moving input by the right
+frame orbit first. If $o_{G,R}$ and $o_{G,L}$ use right frame
+change and left conjugation respectively, then
+\[
+       o_{\rm all}=o_{G,R}\,o_{\rm fix}
+                  =o_\tau\,o_{G,L}\,o_Q .
+\]
+Moving translation past three rotations and inverting the frame
+action each contribute $(-1)^3$. Thus after translation we use
+left orbit followed by quotient. On each rigid orbit the two
+evaluations are equivariant isomorphisms of free transitive
+$\Rot$-spaces and preserve their left orbit orientations.
+
+The quotient boundary sign is $-\epsilon_1\epsilon_2$ by
+Proposition~\ref{prop:strip-signs}. Moving the outward normal
+past the orbit gives $+\epsilon_1\epsilon_2$ before division by
+rotations. This is the fiber product orientation for the matching
+map given on tangents by second input minus first output. Its
+kernel is the graph over the first orbit. Taking a graph basis
+before lifts in the second orbit gives a block triangular matrix
+with positive diagonal determinants.
+
+Use the smooth spaces as charts with zero obstruction bundles and
+one branch of weight one, the zero section. These charts are
+equivariant and restrict at the collar boundaries to the products
+just oriented. A conformal automorphism
+of a strip preserving its ordered ends is a translation. A nonconstant
+finite-area strip has no nonzero period, and a rotation fixing a
+translation class fixes the free input point. Thus there is no
+isotropy and each rigid point contributes its sign with weight one.
+Transporting the frames and the operators by $F_\theta$ preserves
+the ordered determinant construction. Consequently
+$[a]\mapsto[F_\theta\Orbit a]$ and $u\mapsto F_\theta\circ u$
+identify the signed count $n_{ab}(\beta)$ with
+\cite[(5.11)]{daemi2017} in class $F_{\theta *}\beta$.
+
+For each open class $\beta$ of $\jstr=2$, summing the oriented
+boundary of the compact quotient gives
+\[
+ 0=-\sum_{\substack{c\ \mathrm{free}\\\beta_1\#\beta_2=\beta}}
+                   n_{ac}(\beta_1)n_{cb}(\beta_2).
+\]
+There are finitely many labels, at most one open class per index
+and pair by Proposition~\ref{prop:classes}, and finitely many rigid
+points per class by Theorem~\ref{thm:strip-collar}. Thus
+$\partial^2=0$ over $\ZZ$. Since $\jstr\equiv r_b-r_a\pmod8$,
+the homological differential has degree $-1$. Over $\QQ$ this
+gives the ordinary complex in \cite[(5.12)--(5.13)]{daemi2017}.
+
+Finally, for fixed displaced loci the open complex model and
+$\Jcut$ are common to every strict radius by Theorem~\ref{thm:cut}
+and Proposition~\ref{prop:lift}. Every strip with exponential
+limits has compact image after adjoining the ends, so finite area
+and exponential convergence persist for each of these forms.
+Theorem~\ref{thm:exclusion} at each radius identifies the solutions
+and linearizations for the permitted structures with those in this
+common model. Varying the compatible connection terms preserves
+the framed rule by transport. This gives equality of the counts.
+\end{proof}

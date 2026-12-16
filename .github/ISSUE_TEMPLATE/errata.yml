@@ -1,0 +1,29 @@
+name: Typo / Citation / Expository Erratum
+description: Report a typographical error, cross-reference mismatch, translation discrepancy, or citation detail
+title: "[ERRATUM] "
+labels:
+  - erratum
+body:
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Manuscript edition
+      options:
+        - Chinese original (atiyah-floer-conjecture-zh.pdf / zh-source)
+        - English translation (atiyah-floer-conjecture-zh-en.pdf / zh-en-source)
+        - Both editions
+        - Citation review notes (atiyah-floer-conjecture-citation-review.html)
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Page / Section / Line
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Current text and suggested correction
+    validations:
+      required: true

@@ -1,0 +1,2344 @@
+\section{Finite perturbations, compactness and the signed comparison}\label{sec:14-regularity}
+
+Fix the regular displacement $H$, the product data and the filling
+$h$ of Construction~\ref{constr:cobordism}. On the closed
+cylinder we use $h+q$, on the incoming product of $\Cob$ we use
+$h+\beta q+p_s$, and on the open cylinder we keep zero interior
+potential and the prescribed displaced boundary. Fix $\beta$ and
+a nonempty bounded open window as in Definition~\ref{def:comparison},
+leaving a product band after both additions cease. Fix $0<c<1$.
+
+We choose a single stationary $q$ for all closed ends
+(Theorem~\ref{thm:stationary}). We then keep $q$ fixed and use
+the window to obtain regular comparison spaces
+(Theorem~\ref{thm:window}). At each step we prove compactness
+modulo gauge and, on cylinders, translation for the solutions
+where surjectivity fails at the current equation. A finite
+list of tests chosen there will work also at nearby coefficients.
+For the resulting data a separate compactness and gluing argument
+counts the ends of the one-dimensional spaces. Their signs and the
+real action formula give the isomorphism of
+Theorem~\ref{thm:triangular}.
+
+\subsection{Stationary perturbations and spatial tests}
+
+Theorem~\ref{thm:linearization} gives the required regularity on
+$\Slab$. For the stationary choice consider the following more
+general closed problem. Let $M$ be an integral homology sphere with
+a metric and a finite sum of separated terms having finitely many
+nondegenerate critical classes, of which only $\Triv$ is reducible.
+By a \emph{small} finite addition we mean that we may prescribe
+an arbitrarily small positive bound on
+$\sum_f(\|f\|_\infty+b(\tau_f))$ over the individual terms, using
+the spatial norms following Definition~\ref{def:comparison}. For the new
+tests we can prescribe a common oriented initial disk germ in $M$.
+The size of the given potential is unrestricted.
+
+\begin{theorem}[Finite stationary perturbations]\label{thm:finite-cylinder}
+For each $B>0$ there is a small finite addition of separated terms
+with the prescribed initial germ, supported away from all conjugate
+critical holonomy graphs. Scaling the addition from zero to one
+preserves the critical classes and their germs. For the resulting
+potential every smooth finite-energy trajectory has exponential
+limits. For energies at most $B$ the operator $\asdl_{\Xi,w}$ is
+onto in every Hilbert order $m\ge1$ at all pairs of ends, including
+$\Triv,\Triv$. One interval of small positive rates works throughout
+this range.
+\end{theorem}
+
+A stationary test must isolate a short arc of a trajectory on
+which it detects an obstruction. We first
+describe the spatial information available to such tests.
+
+\begin{lemma}[Holonomy tests with a fixed disk]\label{lem:regularity-tests}
+For $M$ as above prescribe the germ along $\{0\}\times\mathbb D$
+of an oriented embedding $(-a,a)\times\mathbb D\to\operatorname{int} M$,
+$a>0$. Let $A$ be a smooth irreducible connection, $K$ a compact
+set of smooth gauge classes missing $[A]$, and $V$ a finite-dimensional
+space of $L^2$ one-forms smooth in the interior with $V\cap d_A H^1=0$.
+Then some tuple with this germ has holonomies at the disk center
+containing a noncommuting pair at $A$, separating $[A]$ from $K$ and
+with differential injective on $V$ modulo conjugation. Separated terms
+avoiding all conjugate holonomy graphs of $K$ have differentials spanning $V^*$.
+\end{lemma}
+
+\begin{proof}
+We recover transports with the prescribed germ and then select a
+finite list.
+
+\emph{Recovery of transports.}
+The interior minus the disk is connected by detours past its rim.
+Join the positive half of the chart axis to its returning negative
+half in this complement. Compare this loop with the same loop after inserting
+any loop in the complement at the positive arc's endpoint.
+Both are limits of allowed cores. Smooth corners on shrinking intervals
+with velocity convergence in $L^1$, which preserves convergence of
+transport and first variations by the ODE. Perturb off a shorter
+fixed arc to embeddings. Indeed bump variations of velocity, then of
+one evaluation at separated pairs, give codimension three for zeros
+and coincidences with one and two source variables respectively.
+Compactness suffices for finitely many bumps since local injectivity
+of immersions persists. Thicken by oriented normal frames agreeing
+with the prescribed chart near the marking in a metric Euclidean
+there. Widen the thin tube to full radius only within that chart,
+on a time interval so short that the remote tube misses the enlargement
+by compactness and disk avoidance. The condition on a tuple permits
+its individual tori to overlap. Finitely many such extensions agree
+on a common neighborhood of the initial disk.
+
+Let $T_0$ be the initial transport and $T_1$ the return.
+For transport $S$ around the inserted loop we have
+\[
+            (T_1T_0)^{-1}T_1ST_0=T_0^{-1}ST_0 .
+\]
+Thus a common intertwiner for all cores extends by transport to a
+gauge on the complement. The same identity can be differentiated.
+If $\delta_b T=Tc-cT$ on every core for $c\in\lieg$, the expression
+\[
+                     \xi=(Tc-\delta_b T)T^{-1}
+\]
+for transport $T$ along the initial arc followed by any path
+in the complement is independent of that path. Differentiating
+at the moving endpoint gives $d_A\xi=b$. The reference loop
+matches the two values at the marking. Tangential transport gives
+matching on the disk and normal transport gives smooth extension
+through its rim. The same extension works for the intertwiner.
+Thus on our closed $M$ the primitive is smooth, in particular in
+$H^1$.
+
+\emph{Finite separation.}
+Commuting core transports would give a noncentral stabilizer. Include
+a noncommuting pair, then finitely many tests on $V\oplus\lieg$
+with joint kernel zero by decreasing dimension, using
+$(b,c)\mapsto\delta_b T-Tc+cT$. Compactness of
+conjugators gives finite separation from each class in $K$, then
+compactness of $K$ gives simultaneous separation. Lift cutoff linear
+coordinates on a transverse disk to the free $\Rot$-orbit invariantly.
+The support of the cutoff can be taken in the noncommuting locus.
+Shrink it and the support of a probability density around the disk
+center so that the product of the two supports misses every forbidden
+graph, by compactness. The averaged derivatives approximate the
+coordinate covectors on $V$, hence still span $V^*$.
+\end{proof}
+
+\begin{lemma}[Interior propagation]\label{lem:propagation}
+In temporal gauge on a closed product, two solutions with the
+same time-dependent potentials agreeing on a slice agree on their
+common interval. This also holds on a compact section with boundary
+when the potentials are supported away from the boundary. The
+homogeneous equation adjoint to the first row has the same uniqueness
+for zero slice data. In a connected unperturbed interior a
+covariantly closed form of either duality vanishing on an open set
+vanishes everywhere. A parallel adjoint germ of an unperturbed
+anti-self-dual connection continues along paths up to homotopy.
+\end{lemma}
+
+\begin{proof}
+First take a closed section or suppose the difference, respectively
+the adjoint, vanishes in a boundary collar. A difference or the
+spatial component $z$ of an adjoint satisfies
+$z'=Dz+r$, $D=\pm *d_A$ symmetric on the indicated fields,
+$\|r\|_2\le C\|z\|_2$ locally in time. Use the mean connection
+for a difference. For the potential use the full spatial $L^2$
+bound following Definition~\ref{def:comparison}, integrated
+along the segment, or the adjoint bound. This estimate
+requires the entire sampling system. Even for a varying metric the
+explicit derivatives of the norm squared and of
+$(z,Dz)=\pm\int\langle z\wedge d_Az\rangle$ cost $C\|z\|^2$.
+On a nonzero interval let $u=(z,Dz)/\|z\|^2$. Then
+\[
+ (\log\|z\|)'=u+O(1),\qquad
+ u'\ge -C'(1+|u|).
+\]
+Indeed the contribution from differentiating $z$ is
+$(2\|(D-u)z\|^2+2((D-u)z,r))/\|z\|^2$. Complete the square.
+Integrating the inequality on the positive intervals of $u$
+bounds its positive part backwards on every bounded subinterval,
+up to the initial endpoint. Integration of the logarithmic
+derivative then excludes a finite initial zero. Reverse time for
+a terminal zero.
+
+In radial gauge and logarithmic radius $t$ rescale conformally to
+$dt^2+g_t$. For the form $dt\wedge z\pm *_t z$ closedness gives
+$z'=\pm *_t d_A z-(*_t)^{-1}(\partial_t *_t)z$. Use the preceding
+argument from smaller spheres on compact annuli. Overlapping normal
+balls propagate vanishing. A parallel section near the center is
+constant in radial gauge. Its constant rotations preserve the
+connection near the center and hence on the whole ball by the
+difference argument on spheres. Differentiating extends the section.
+Uniqueness and subdivision of a homotopy into such balls give path
+continuation up to homotopy.
+
+It remains to justify the collar proviso. In the unperturbed open
+collar, agreement on a slice implies agreement of every time jet by
+$\dot A=-*F_A$. Splice the two temporal solutions on that slice.
+This gives a smooth anti-self-dual connection in the open collar.
+Compare it with either original connection starting on the side
+where they agree. In a normal ball centered in a region of agreement
+choose radial gauges with the same central frame. They agree near
+the center and give identical connections on the ball by uniqueness
+on spheres. The resulting intertwiner of the original temporal
+connections is time independent, hence identity along vertical
+segments meeting that smaller region. Iterate along any compact
+vertical segment, using product balls of a common small radius
+inside the open collar. This proves equality on a neighborhood
+of the segment and hence throughout the collar. For the adjoint,
+vanishing slice data likewise give zero jets by the evolution
+equation. Extend by zero on one side and apply interior propagation
+to the covariantly closed self-dual field. This proves the required
+vanishing in the collar. The full-section calculation now has
+zero boundary term.
+\end{proof}
+
+\subsection{Extraction on sampling regions and on collars}
+
+In the extraction argument the metric, embeddings, faces and
+displaced trace conditions are fixed. Only functions on the given
+finite systems of tori may vary. We detect local concentration
+on interior balls and on products of a half-disk with a whole
+boundary surface. A loop through an interior exceptional point can
+affect the equation away from that point at the same time.
+
+\begin{lemma}[Local extraction]\label{lem:regularity-extraction}
+Take a bounded-energy sequence of smooth solutions on the closed
+cylinder, the open or auxiliary cylinders of
+Construction~\ref{constr:cobordism}, or $\Cob$ with the sampling
+regions of that construction and Definition~\ref{def:comparison}.
+Suppose the functions converge smoothly on those systems,
+locally in time on exhausting intervals.
+After passage to a subsequence and gauge, there is a smooth
+finite-energy limiting solution. Convergence is strong in
+$W^{1,6}_{\rm loc}$ off finitely many interior points and boundary
+surface slices of energy mass bounded below by a positive constant.
+It is smooth there except possibly at times when a sampled circle
+meets an exceptional point. Integrals of the explicit time
+derivatives of the potentials converge on compact time intervals.
+The assertions hold also on exhausting product intervals.
+\end{lemma}
+
+\begin{proof}
+Each transport is unitary. The formula following
+Definition~\ref{def:cylinder} gives uniform pointwise bounds for
+the spatial forcing and hence for $F_\Xi^+$ on compact time
+intervals. On an interior ball
+of radius $r$ this gives
+\[
+          \|F_\Xi\|_2\le (2E_{\rm ball})^{1/2}+Cr^2 .
+\]
+On the faces the equation is unperturbed. The estimates below use
+only these bounds and the sampling geometry, so they also apply
+while the criticals are being varied.
+
+\emph{Small curvature in an interior ball.}
+On a ball rescaled to unit size, small $\|F\|_2$ gives a Euclidean
+Coulomb gauge with normal zero and $\|A\|_{H^1}+\|A\|_4\le C\|F\|_2$.
+Indeed continue by dilation from the center. Small $\|A\|_{H^1}$
+makes the gauge derivative on mean-zero logarithms a coercive
+perturbation of the Neumann Laplacian by $H^1\subset L^4$.
+Here one prescribes divergence and normal trace with their integral
+compatibility, and tests against mean-zero functions. At a
+smooth center the interior equation has scalar Laplacian principal
+part and the boundary equation is Neumann, since $A(n)=0$.
+Scalar regularity applied successively to the lower order terms
+gives the inverse in higher orders. This gives openness by
+the inverse theorem in high order. For a Coulomb form with zero
+normal component, integration by parts yields $\|A\|_{H^1}\le C\|dA\|_2$
+(the sphere term is nonnegative and no nonzero constant is tangential).
+Absorb $C\|A\|_4^2$ to improve the small bound. For closedness along
+this smooth family control curvature derivatives successively by
+$du=uA-A_{\rm old}u$. In the higher $d,d^*$ estimates absorb
+$C\|A\|_4\|\nabla^j A\|_4$ into $H^{j+1}$ for $j=1,2$, with
+$\|\nabla A\|_4^2$ bounded at the second stage. The $H^3$ algebra
+estimate then gives all orders and smooth subsequential closure.
+This last argument uses bounds on the single smooth family of
+dilations. Only the small first-order estimate is needed uniformly
+for the sequence.
+
+\emph{A gain that also holds for weak limits.}
+In the small Euclidean Coulomb gauge the self-dual equation gives
+a local $W^{1,6}$ estimate, starting from a weak $H^1$ form.
+Indeed put $a=\chi A$ with a cutoff and use Euclidean self-dual
+coordinates for the target. With $P=(d^+_{\rm eucl},d^*_{\rm eucl})$
+one has
+\[
+           Pa=f+R\nabla a+B(A,a),
+       \qquad |B(A,a)|\le C|A||a|.
+\]
+Here $R$ is small in sup norm by the choice of ball, and $f$,
+consisting of the bounded self-dual forcing and the cutoff terms,
+is bounded in $L^2\cap L^3$ by $C(\|F^+\|_\infty+\|A\|_4)$
+in rescaled norms. The inverse of $P$ on $\RR^4$ maps $L^p$ into
+$\dot W^{1,p}$ for $p=2,3$ by the second Riesz transforms for
+its derivatives. The last two errors are absorbed at both
+exponents, since
+\[
+  \|B(A,a)\|_p\le C\|A\|_4\|a\|_{4p/(4-p)}.
+\]
+The two inverse series agree on the common data by termwise
+agreement and convergence in distributions. Uniqueness at $p=2$
+therefore gives $a\in L^{12}$. On a smaller cutoff the quadratic
+term belongs to $L^6$. Apply the order-zero multipliers to the
+equation for the derivatives, now absorbing only $R\nabla a$ in
+both $L^2$ and $L^6$. This proves the claimed estimate. In particular
+the local $W^{1,6}$ norms tend to zero when the initial small
+curvature norm and the rescaled forcing tend to zero.
+
+\emph{Faces and extraction.}
+Take a weak limit of energy measures on compact tests. Off atoms
+of threshold mass the preceding interior estimates apply on small
+balls. On a face use the measure projected to the two collar
+coordinates. Away from its boundary atoms of threshold mass,
+Proposition~\ref{prop:half-disk} gives a local $L^3$ curvature
+bound on a smaller product. Apply \cite[Theorem~B]{wehrheim2005a}
+there at $p=3$. More precisely, take relatively open half-disks
+times the whole surface, with nested rounded compact deformation
+retracts and with the product extension of the face coordinates
+as in \cite[Definitions~1.1--1.2]{wehrheim2005a}. The metric is
+fixed, and Proposition~\ref{prop:traces} gives the invariant flat
+Banach Lagrangian for the fixed trace. This gives smooth local
+convergence up to the face. The energy bound leaves finitely many
+exceptions of both kinds.
+
+In the interior extract locally uniformly by Morrey, including the
+transition functions by their gauge equations. To recover the
+nonlocal forcing, omit the finitely many times when a sampling
+circle meets an interior exception. Subdivide every sampled loop
+in charts, inserting transition matrices in the transports.
+On compact sets of remaining times a finite number of subdivisions
+on neighborhoods of the disk parameters suffices. All systems
+overlapping in a product use the same time there. The transports
+and hence the forcing converge uniformly on these compact sets.
+By the initial pointwise bound this gives local $L^6$ convergence
+of the forcing across the omitted times and convergence in integral
+of the explicit time derivatives. In the latter assertion intervals
+of total length $a$ cost $O(a)$ uniformly.
+
+Subtracting the equations in Coulomb gauges gives strong local
+$W^{1,6}$ convergence by the interior elliptic estimate, since
+the quadratic terms converge locally uniformly. On good time
+intervals the $C^{0,\alpha}$ bounds give corresponding transport
+bounds by the integral equation. Interior elliptic estimates and
+iteration on smaller intervals give smooth convergence, using
+whole systems each time. The gauge equation gives the corresponding
+bounds on overlaps.
+
+\emph{Interior removal.}
+Around an interior exception choose annuli $r<|x|<2r$, $r\downarrow0$,
+and a diagonal subsequence with curvature norm tending to zero on the
+doubled annuli and small outside them in a fixed small ball. Indeed
+the limiting curvature is square integrable, and strong convergence
+on each closed punctured annulus permits this choice by first
+choosing the radii and then the sequence indices. At these scales apply the small ball bounds
+to a fixed good cover of the rescaled unit annulus. Both curvature
+norms and rescaled forcing tend to zero, so the local forms tend
+to zero in $W^{1,6}$ on smaller balls. Transitions tend in $C^1$ to constants,
+trivializable by simple connectivity. In fact the gauge
+equation gives convergence to these constants in $W^{2,6}$ on
+smaller overlaps, by differentiating once using the small
+$W^{1,6}$ forms. After constant rotations average frames by a
+partition of unity and normalize as unit quaternions. In each
+chart this changes the frame by a map tending to identity in
+$W^{2,6}$, hence the connection form is still small in $W^{1,6}$.
+Extend the frame outwards by radial clamping and cut the
+connection matrix to zero inwards across the annulus. Declare the result to be
+a connection on a fresh trivial ball. This uses only the frame on the
+annulus, of arbitrary degree. The curvature stays small in $L^2$
+since cutoff errors are $o(1)$ after rescaling. Take a weak $H^1$
+Coulomb limit on the ball. On each compact subball away from
+the point the cut is eventually absent, so the interior
+$W^{1,6}$ bound holds on smaller subballs. The transition equation
+to the previous gauges gives limiting identifications there.
+Thus the limit has bounded self-dual curvature almost everywhere,
+by identification on the punctured ball. The weak estimate now
+gives $W^{1,6}$ through the point.
+Restore all interior points this way before bootstrapping on
+sampling slabs. In the restored gauges the transports are defined
+on every loop and the full equation holds almost everywhere,
+since it holds off the exceptional times. The preceding H\"older
+and elliptic argument now gives a smooth solution there as well.
+
+\emph{Boundary removal and gauges.}
+At an exceptional face slice the limit is a smooth finite-energy
+solution on a punctured product half-disk with the fixed displaced
+trace. The filling tori miss this collar. Apply
+Theorem~\ref{thm:removal}, namely
+\cite[Theorem~1.5]{wehrheim2005b} with the extension of
+\cite[Definition~4.1, Theorem~6.1]{mrowka2010}. The weakly flat
+invariant Lagrangian at $p=3$ has compact, connected, simply
+connected based quotient $\SU^g$ by Proposition~\ref{prop:traces}.
+The limiting bundle is trivial by two-connectedness of $\SU$ and
+the three-dimensional homotopy type, using the retraction to the
+input on $\Cob$ in Proposition~\ref{prop:diagonal}. On compacta
+off the exceptions, average the nearby local bundle identifications
+with a partition of unity and normalize the resulting quaternionic
+maps. In limiting local frames the identifications agree up to
+errors tending to zero in the transition norms, so this gives
+single convergence gauges on an exhaustion. Lower semicontinuity
+on that exhaustion gives the asserted energy bound.
+\end{proof}
+
+\subsection{Decay on stationary intervals}
+
+In temporal gauge on a stationary cylinder with spatial perturbation
+$\tau$ write $x=\dot A=-*(F_A+\tau)$ and use the spatial Hessian
+$\mathcal H_A$ of Subsection~\ref{sec:13-limits}.
+Bianchi and gauge invariance give
+$(\partial_s+\mathcal H_A)(x,0)=0$ with tangent trace and normal
+zero by flatness on the boundary.
+
+\begin{lemma}[Decay away from marked slabs]\label{lem:regularity-decay}
+Take bounded-energy solutions on product intervals with stationary
+potentials converging smoothly on fixed tuples and with a common
+finite nondegenerate critical set modulo gauge including at the
+limit, on $M$ or the unperturbed open section $\Slab$.
+Alternatively use an auxiliary section with fixed filling potential
+and its own displaced trace condition.
+For small fixed $\epsilon>0$ mark finite endpoints and unit slabs of
+energy at least $\epsilon$ in a unit subdivision. Then for some
+$\lambda>0$, at sufficiently large distance $d$ from the marks,
+$|\nabla_\Xi^j x|\le C_j e^{-\lambda d}$ for all $j\ge0$.
+\end{lemma}
+
+The constants allow changes of stabilizer on auxiliary ends. They may depend
+on the fixed systems, the convergent family and the energy bound.
+\begin{proof}
+Here $e_i$, the modified energy of a unit slab, equals
+$\int_{[i,i+1]\times M}|x|^2$ in the corresponding section
+coordinates. We prove contraction on small windows by excluding
+zero modes.
+At a limiting critical $C$, $\mathcal H_C$ is self-adjoint with
+compact resolvent by the model argument of Theorem~\ref{thm:free-ends}.
+On fixed sections its kernel is purely scalar.
+
+\emph{Contraction.}
+For successive slab energies $e_i$ there are $l\in\ZZ_{>0}$ and $\eta>0$ such that
+on complete windows
+\[
+ \sum_{|i-j|\le l}e_i<\eta
+   \quad\Longrightarrow\quad e_j\le\tfrac12\max_{|i-j|\le l} e_i .
+\]
+Otherwise center expanding windows of vanishing energy at violating
+slabs. Lemma~\ref{lem:regularity-extraction} gives smooth local
+convergence to a constant $C$ in gauges made temporal by transport.
+By failure, $(x,0)/\sqrt{e_j}$ has unit-slab norms at most $\sqrt2$
+on these windows and central norm one. These pairs are locally bounded
+in $H^1$.
+Indeed on time cutoffs square $\partial_s+\mathcal H_C$ in norm,
+cancel the cross term by symmetry and use equivalence of the graph
+and $H^1$ norms by closedness. Transport domains and absorb the
+$o(1)$ operator error. Rellich gives a nonzero limit bounded on unit
+slabs. Each eigencomponent is a multiple of $e^{-\lambda' s}$
+at eigenvalue $\lambda'$, so only the kernel remains. The scalar
+component of the limit is zero, which excludes the fixed sections.
+
+\emph{Exclusion on a free section.}
+Let $\zeta$ be the resulting constant one-form at $C$.
+Only here might it fail to vanish, since $D_C\zeta=0$ admits true
+variations of a filling. Write $\mathcal Q(A)=F_A+\tau(A)$ and
+$D_C=d_C+d\tau(C)$. On the central unit slab write $A_n\to C$
+in the chosen temporal gauges. For each slice apply
+Lemma~\ref{prop:flat-end}. There are criticals $C'_n\to C$ of the
+same trace as $A_n$, and boundary-identity gauges $g_n\to1$, with
+\[
+ a_n=g_n^*A_n-C'_n,\qquad
+ \|a_n\|_{H^1}\le c\|\mathcal Q(A_n)\|_2,\qquad (a_n)_{\tan}=0 .
+\]
+All limits here are uniform on the fixed time slab by smooth local
+convergence and the local lift and Dirichlet construction.
+Replacing $D_{C'_n}$ by $D_C$ in \eqref{eq:relative-expansion}
+costs $o(\|a_n\|_{H^1})$. Stokes and Hessian symmetry give
+$\int\langle D_Ca_n\wedge\zeta\rangle=0$. Undoing $g_n$ costs at
+most $C\|g_n-1\|_\infty\|\mathcal Q(A_n)\|_2\|\zeta\|_2$ in this
+pairing. Thus for $x_n=-*\mathcal Q(A_n)$,
+\[
+ |(x_n,\zeta)|\le\epsilon_n\|x_n\|_2\|\zeta\|_2,\qquad
+                    \epsilon_n\longrightarrow0 .
+\]
+This also holds on a zero-velocity slice. Integrate and divide by
+$\sqrt{e_j}$ for the central slab. Cauchy--Schwarz bounds the
+right hand side by $\epsilon_n\|\zeta\|_2$, whereas convergence on
+the slab gives $\|\zeta\|_2^2=1$ on the left, a contradiction.
+
+\emph{Exponential estimate.}
+Choose $(2l+1)\epsilon<\eta$ and $3\epsilon$ below the extraction
+threshold. Iterating towards doubled energy within $l$ places gives
+exponential decay of $e_j$ by the total bound. With no marks all
+energies vanish. On middle slabs of unmarked triples translated
+extraction gives uniform smooth bounds in gauges. Interpolate $L^2$
+with $H^{2j+6}$ to $H^{j+3}\subset C^j$ and pass to covariant
+derivatives, losing a fixed factor in the rate independently of
+$j$. The contradiction argument applies along every convergent
+subsequence of coefficients. It gives common constants on compact
+coefficient families satisfying the same hypotheses.
+\end{proof}
+
+In temporal gauge integrate from a smoothly bounded slice, first
+bounding $A$, then converting each next covariant estimate to ordinary
+derivatives using the preceding bounds and integrating again. This
+gives actual exponential limits on infinite tails.
+
+\subsection{Keeping the criticals and controlling the action}
+
+Write $\mathcal J$ for the integral involving the explicit time
+dependence. The comparison energy uses all perturbations, whereas
+the action $\mathfrak a$ uses the original filling terms. The
+identity of Theorem~\ref{thm:action-index} reads
+\[
+  E-\mathfrak a=\mathcal J,\qquad
+  \mathcal J=\int (\partial_s\mathfrak q_s)(A(s))\,ds,\qquad
+  \mathfrak q_s=\beta(s)q+p_s .
+\]
+Only the displayed coefficients are differentiated. In particular
+the integral is over a compact time region even when $q$ persists
+to the negative end.
+
+\begin{lemma}[Two open conditions in a finite enlargement]
+\label{lem:solution-control}
+\leavevmode
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item On the closed section of Theorem~\ref{thm:finite-cylinder}
+denote the initial potential by $h$. Let $q$ be a finite sum of
+graph-avoiding additions as in Definition~\ref{def:comparison},
+using the criticals on this section. Suppose $h+tq$, $0\le t\le1$, has
+precisely the criticals and germs of $h$. This remains true on
+replacing $q$ by $q+\sum_j e_j f_j$ for every sufficiently small
+coefficient vector $e$ in a fixed finite list of graph-avoiding separated tests.
+\item In Definition~\ref{def:comparison} take critical preserving data.
+Fix the cutoff and a bounded window. Use a finite enlargement with
+the spatial tests, tori, densities and time profiles fixed, varying
+only coefficients.
+Fix $0<c<1$. If at the center of the family
+\begin{equation}\label{eq:strict-action}
+                        |\mathcal J|<cE
+\end{equation}
+for every positive-energy comparison with \emph{all} main labels,
+the inequality persists in a sufficiently small ball. This applies
+to changes of either $q$ or $p_s$, keeping the stationary criticals
+and germs fixed by \textup{(i)}. It holds in all indices, independently
+of trajectory regularity.
+\end{enumerate}
+Uniformity from a compact set of centers holds in one fixed finite
+presentation with common graph avoidance and uniformly bounded explicit
+derivatives supported in a common compact time interval.
+\end{lemma}
+
+\begin{proof}
+For (i), a sequence of new criticals would give constant trajectories
+for $h+t_nq+t_n\sum_j e_{nj}f_j$ with $e_n\to0$ and, on passing to
+a subsequence, $t_n\to t_*$. Their modified energy is zero. Ordinary
+curvature is bounded by the fixed forcing. Lemma~\ref{lem:regularity-extraction} gives
+smooth convergence on a central slab in gauges without concentration,
+to a critical of $h+t_*q$. Uniform convergence of transport on each
+compact sampling disk, with common conjugation allowed, puts the
+central slice eventually outside every new support. It was already
+critical for $h+t_nq$. The old criticals and their germs are unchanged
+since each test vanishes in a neighborhood there.
+
+For (ii) take a sequence violating the inequality at coefficients
+tending to the center, so $0<cE_n\le|\mathcal J_n|$. The common
+compact support and sup bound on the explicit derivatives bound
+$E_n$. Pass to $E_n\to e$ and extract on the unshifted $\Cob$
+by Lemma~\ref{lem:regularity-extraction}, including removal.
+Lemma~\ref{lem:regularity-decay} on the four stationary tails
+gives a limiting comparison with critical auxiliary limits and
+possibly different main labels. The sampling estimate in extraction
+gives $\mathcal J_n\to\mathcal J_*$ for this comparison. Hence
+\[
+                      E_*\le e,\qquad ce\le|\mathcal J_*|.
+\]
+If $E_*>0$, the hypothesis for the limiting labels gives the
+contradiction $|\mathcal J_*|<cE_*$.
+
+For $E_*=0$ the mixed curvature on the closed product vanishes.
+In temporal gauge the slice is constant, and on the band after
+the additions cease it is an $h$-critical. Thus all additions vanish
+on this whole product by graph avoidance. In particular
+$\mathcal J_*=0$, hence $e=0$. Now extraction gives smooth
+convergence throughout the compact derivative region. The support
+of every term in the fixed finite enlargement, including those of
+limiting coefficient zero, has positive distance from the compact
+conjugate critical graphs for its tuple. Consequently
+$\mathcal J_n=0$ exactly for large $n$, a contradiction. The same
+argument along a convergent subsequence of centers gives the
+uniform assertion.
+\end{proof}
+
+The zero-energy argument and Proposition~\ref{prop:diagonal}
+identify every such comparison with a matching diagonal. Conversely
+all these diagonals remain solutions with the original linearization
+since every added term vanishes on a neighborhood of the critical
+graphs. In particular \eqref{eq:strict-action} implies
+$\mathfrak a\ge(1-c)E$ on the entire solution space.
+
+\subsection{Detection and survival of obstructions}
+
+\subsubsection{Detecting an obstruction on the closed cylinder}
+
+At a solution, work first in Hilbert order one. The inverse of
+the decaying Neumann operator realizes any scalar target by a
+gradient, which the first row kills by gauge covariance. Thus
+an annihilator of the augmented operator, also with extra equation
+columns, has zero scalar entry. Its first component in unweighted
+pairing is a self-dual field $v$ with $w^{-1}v\in L^2$. It annihilates
+$L_\Xi$ on the full tangent-trace space of
+Theorem~\ref{thm:free-ends}(ii). Interior ellipticity of
+$d_\Xi^*$ on self-dual forms gives interior smoothness, first
+putting the adjoint holonomy term on the right in $L^2$ and then
+iterating on smaller slabs containing the whole systems.
+
+In temporal gauge on a stationary closed product write
+$v=ds\wedge y+*y$. Time-compact tests give
+\[
+  (-\partial_s+\mathcal H_A)(y,0)=0,\qquad d_A^*y=0 ,
+\]
+where the second equation comes from testing the $ds$ component.
+At a constant critical $C$ the coefficients in a spatial eigenbasis
+are multiples of $e^{\lambda s}$. The two-sided inverse weight at
+a rate below the nonzero spectral gap permits only kernel modes.
+These are purely scalar by nondegeneracy, so $v=0$. This proves
+surjectivity for constants, including the constant $\Triv$.
+
+\begin{lemma}[Stationary detection]\label{lem:stationary-detection}
+For the closed cylinders in Theorem~\ref{thm:finite-cylinder},
+at a nonconstant trajectory with any ends every nonzero
+first-row annihilator at a sufficiently small rate pairs nontrivially with some stationary
+test avoiding the critical graphs.
+\end{lemma}
+
+\begin{proof}
+Every slice is noncritical and the path of gauge classes is
+injective. Indeed Lemma~\ref{lem:propagation} identifies a
+trajectory meeting a critical with the constant through it.
+Equality after a spatial gauge and shift gives periodic speed,
+impossible at positive finite energy. Likewise any slice
+stabilizer fixes the whole trajectory and therefore both limits.
+An irreducible limit forces this stabilizer to be central. When both
+limits are trivial, make the first limit zero. A noncentral stabilizer
+is constant there and is conjugated to a constant by the gauge
+$g$ giving the second limit $g^*0$. Thus $g$ takes values in a
+coset of a circle and has zero degree. Equality of real
+Chern--Simons values with the potential contradicts positive energy.
+
+The velocity $x=\dot A$ is coclosed and is nonzero on every
+slice by uniqueness at a stationary point. Testing with $\chi x$,
+$\chi\in C^\infty_c(\RR)$, gives
+\[
+               \int\chi'(s)(y(s),x(s))_{L^2(M)}\,ds=0.
+\]
+The resulting constant pairing is integrable since $wx\in L^2$
+for rates below the velocity decay rate. It is therefore zero.
+At a slice with $y\ne0$ the forms $x,y$ are independent modulo
+gradients.
+
+Use Lemma~\ref{lem:regularity-tests} on their span. In the free
+quotient of the tuple at disk center, a coordinate with nonzero
+derivative on $x$ is strictly monotone on a short arc about the
+chosen slice. Straighten this embedded arc. There is a transverse
+coordinate $u$ vanishing on it with $du(y)>0$ on a smaller arc,
+where the notation includes the holonomy derivative.
+Enlarge the tuple to separate the chosen point from the compact
+complementary trajectory including its limits and all criticals.
+Pull back $u$ and take a nonnegative cutoff $\rho$, equal to one
+near the chosen point, supported in the free chart and meeting
+the path only on the arc of positivity. There
+\[
+                       d(\rho u)(y)=\rho\,du(y).
+\]
+The time integral is positive. For disk parameters close to the
+center, avoidance on the tails is uniform and the integral on a
+fixed compact time interval varies continuously. Averaging with
+a sufficiently small probability bump thus gives the required
+separated test with product support missing all the forbidden
+graphs.
+\end{proof}
+
+\subsubsection{Survival under concentration}
+
+We follow the obstruction of the equation before adding test
+columns. Its center can escape to infinity, and the curvature can
+concentrate even in the slab to which we translate it.
+
+Choose two rates $\delta,2\delta>0$ within the fixed-end gaps
+and below the decay rate of Lemma~\ref{lem:regularity-decay} for
+the energy bound under consideration. Take
+$w=e^{\delta\sigma_0}$ with $\sigma_0\ge0$ smooth and equal to
+$|s|$ on the tails. For a first-row annihilator at rate $\delta$ set
+\[
+ D(v)=\sup_s \|w^{-1}v\|_{L^2([s,s+1]\times M)} .
+\]
+A center $s_*$ is any start of a slab attaining at least $D(v)/2$.
+
+\begin{lemma}[Survival of a first-row obstruction]\label{lem:survival}
+Consider trajectories of bounded energy with smoothly converging
+stationary potentials on fixed tuples, common nondegenerate critical
+germs and no other criticals, including at the limit, in the setting
+of Theorem~\ref{thm:finite-cylinder}. Suppose each admits a nonzero
+first-row annihilator $v_n$ at rate $\delta$. After translating
+centers $s_n$ to zero, a subsequence converges as in
+Lemma~\ref{lem:regularity-extraction} to a nonconstant trajectory
+with a nonzero first-row annihilator at rate $2\delta$, even in
+the presence of concentration.
+\end{lemma}
+
+\begin{proof}
+In translated coordinates set $z_n(t)=v_n(t+s_n)/(w(s_n)D(v_n))$.
+This preserves the unweighted adjoint equation exactly. Since
+$w(t+s_n)/w(s_n)$ lies between $C^{-1}e^{-\delta|t|}$ and
+$Ce^{\delta|t|}$, we have
+\[
+ \|z_n\|_{L^2([0,1]\times M)}\ge c_0>0,\qquad
+ \|z_n\|_{L^2([j,j+1]\times M)}\le C'e^{\delta|j|}.
+\]
+Extract by Lemma~\ref{lem:regularity-extraction}.
+
+\emph{Retention of mass.}
+On each full slab $I\times M$ the unweighted adjoint equation
+and the spatial $L^2$ bound give
+$\|d_{\Xi_n}^*z_n\|_2\le C\|z_n\|_2$.
+For compactly supported self-dual $\varpi$ one has
+\[
+ \|\nabla_{\Xi_n}\varpi\|_2^2\le 2\|d_{\Xi_n}^*\varpi\|_2^2+
+ C\int (1+|F_{\Xi_n}^+|)|\varpi|^2 .
+\]
+In the integrated Hodge formula
+$\|d_{\Xi_n}\varpi\|_2=\|d_{\Xi_n}^*\varpi\|_2$ by self-duality.
+The bundle curvature acts by antisymmetrizing contraction of
+$F_{ki}$ with $\varpi_{kj}$ in the two free indices, with Lie
+bracket on the coefficients. Opposite-duality skew matrices commute,
+so the anti-self-dual part drops out. The remaining Riemannian
+coefficients are bounded. As $F^+$ is uniformly bounded, time
+cutoffs on a slightly larger slab bound $\nabla_{\Xi_n}z_n$
+in $L^2$ on the smaller one. Kato's inequality and Sobolev
+applied to the norm give a uniform local $L^4$ bound, and thus
+\[
+                    \int_{B_r}|z_n|^2\le Cr^2 .
+\]
+In convergence gauges off the finite exceptional set the $L^4$
+bound on the connection converts the covariant bound into ordinary
+$H^1$ bounds. Rellich gives strong $L^2$ convergence on compacta
+there. Choosing small balls about the exceptional points of the
+central slab leaves squared mass at least $c_0^2/2$ outside them.
+The limiting field $z$ is nonzero.
+
+\emph{The equation through the points.}
+For a compact test $a$ off the points let $U$ be a union of short time intervals
+covering the exceptional sampling times. Omit them only in the
+holonomy pairing. With $K_n$ the spatial derivative, the cost is
+\[
+ |\langle z_n,{\bf1}_U(K_n a)^+\rangle|
+ \le C\|z_n\|_{L^2(U\times M)}\|a\|_{L^2(U\times M)}=o_{|U|\to0}(1)
+\]
+uniformly on fixed compact times, also for the gauge-transferred
+tests. The differential term is tested on its whole support
+and passes to the limit by local convergence there. For the
+holonomy term pass to the limit on the remaining whole slabs
+by the transport formula, then restore the intervals. Point cutoffs cost
+$O(r^{-1})$ on radius-$r$ annuli in the smooth removal gauges,
+so their derivatives have $L^2$ norm $O(r)$, sufficient against
+the local $L^2$ limit and bounded tests. The deleted input to the
+holonomy term tends to zero in $L^2$ as well, hence so does its
+image by the full-slab bound. This gives the adjoint equation
+across the points.
+
+\emph{The new rate.}
+The growth estimate on integer slabs passes to the limit. Thus
+\[
+                \|w^{-2}z\|_2^2
+                   \le C\sum_{j\in\ZZ} e^{-2\delta|j|}<\infty .
+\]
+By density of compact tests the nonzero limit annihilates the
+first row at rate $2\delta$. In particular the limiting trajectory
+is nonconstant by the calculation at constants.
+\end{proof}
+
+\subsection{The finite-dimensional columns on the auxiliary ends}
+
+Before choosing a finite list we specify the topology for the
+operators. Record the actual smooth end representatives in temporal
+gauges near infinity, and $H^5_w$ remainders after subtraction of
+their cutoff limits. On $\Cob$ a moving tuple contributes $6g$
+columns to \eqref{eq:extended-operator}. Later we will also need
+the six columns recording changes of the auxiliary frames in the
+gauge equation. We give estimates for both in the same coordinates.
+
+\emph{Estimates on a full system of tori.}
+Use unit time slabs, including all the circles sampled at those
+times. In cut coordinates write $a$ for the angular coefficient
+and $\mathcal I$ for integration in angle from the initial disk.
+Transport $U$ satisfies $U+\mathcal I(aU)=1$. At a smooth background
+the inverse of $b\mapsto b+\mathcal I(ab)$ is
+\[
+                   f\longmapsto f-U\mathcal I(U^{-1}af),
+\]
+as follows by differentiating the integral. The primitive and
+the full angular integral preserve integer Sobolev orders by
+differentiation and Cauchy--Schwarz. In order $m\ge5$ the ordered
+series for transport is bounded in
+$L^\infty_{\vartheta}H^m_{\rm trans}$ by
+$C\exp(C\|a\|_{L^1_{\vartheta}H^m_{\rm trans}})$, using the
+algebra in the three transverse variables, including time.
+Differentiating $\partial_\vartheta U=-aU$ gives
+$\partial_\vartheta^j U$ bounded in
+$L^\infty_\vartheta H^{m-j}_{\rm trans}$ for $1\le j\le m$.
+Indeed $\partial_\vartheta^i a$ lies in
+$L^\infty_\vartheta H^{m-i-1}_{\rm trans}$ for $i<m$, and in
+each product the two available orders are at least $m-j$ with
+sum at least $m$. The inverse formula and the algebra inverse
+theorem give smooth dependence, also for the full holonomy on
+the disk by integrating $-aU$. Sum the contributions to the
+spatial two-form across the common initial germ using the
+conjugation identity following Definition~\ref{def:cylinder}.
+This proves uniform bounds on the first few derivatives of the
+nonlinear maps on bounded $H^5$ boxes. At smooth backgrounds the
+single-insertion formula gives operator bounds in lower orders
+as well, in particular norm continuity in order zero under
+uniform coefficient convergence on the whole system.
+
+\emph{Lifts and projections.}
+On one auxiliary tail write $\Upsilon=C(p)+b$, with $C(p)$
+the local critical section of Set-up~\ref{setup:free-ends},
+and $s_p(v)=dC_p(v)$. We use a lift $\sigma_\Upsilon v$
+tangent to the actual trace, with correction zero at $b=0$.
+For clarity, in the ambient chart of \eqref{eq:return-chart}
+let $\mathcal P(Z)$ be projection to the tangent at the graph
+point with the same first coordinate as $Z$, along the complementary
+chart direction. This is the differential of the graph parametrization
+composed with the first component of the inverse chart differential.
+In a collar with inward distance $t$, add to the surface part of
+$s_p(v)$ the field
+\[
+ \chi(t)\big(\mathcal P(C(p)|_\Surf+b_\Surf(r,t))-1\big)
+                                      s_p(v)|_\Surf ,
+\]
+where $\chi=1$ near zero. Here $b_\Surf(r,t)$ is the interior
+surface component. Only smooth limiting fields are extended
+constantly in $t$. Multiply the lift by the tail cutoff. These
+formulas extend the operators to a neighborhood of the trace
+constraint for taking differences.
+
+The chart acts smoothly on total $H^5$ collar boxes. In fact
+the linear tangent inverse of Lemma~\ref{lem:return-traces}
+controls the gauge potentials with their surface derivatives
+in $H^5$ and the finite coordinates in base $H^5$, by commuting
+base derivatives. The algebra inverse theorem there agrees with
+the slice-wise inverse by embedding in the two base variables
+and uniqueness on each surface. Thus the complementary constraint
+is smooth also in the quotient trace norm. Its derivative splits
+by lifting in that norm and keeping the surface components, leaving
+normal data unchanged. Uniformity follows on translated boxes in
+fixed end charts and on a finite cover of the remaining compact
+regions. At order one for smooth nearby traces, identify tangent
+domains by the projections of Theorem~\ref{thm:free-ends}. In
+particular, for nearby projections $P,P'$ the map
+$P'P+(1-P')(1-P)$ carries the old tangent to the new one and
+is close to identity. It extends to the collar using a cutoff.
+The $C^1$ bounds in the base and the surface operator bounds
+in orders zero and one control the resulting $H^1$ identifications.
+For smooth fields close in $H^5$ these bounds are continuous. In
+the chart the tangent blocks and their first base derivatives
+change by small amounts in the corresponding operator norms by
+multiplication, using $H^5$ control in four dimensions. Invert
+the two complementary blocks together to obtain the same control
+of the projections.
+
+\emph{Cancellation at a moving limit.}
+For an infinitesimal frame change $\zeta$ at the mark, conjugate
+the tuple by $\exp(t\zeta)$ and compare transports of the inverse
+flat fillings, prescribing this conjugator at the mark. The matching
+holonomies give path independence. Equivariance of $\mathcal T$
+and differentiation give a smooth gauge parameter $\xi_\zeta(p)$
+with
+\[
+       \xi_\zeta(p)(o)=\zeta,\qquad
+       d_{C(p)}\xi_\zeta(p)=s_p(\zeta^\#(p))
+\]
+where $\zeta^\#$ denotes the corresponding tuple variation.
+This construction includes the case $\zeta^\#(p)=0$.
+Use a cutoff extension on the full piece. On the far tail put
+\[
+ \begin{aligned}
+ X_\zeta(p,b)&=d_\Upsilon\xi_\zeta(p)
+                          -\sigma_\Upsilon\zeta^\#(p),\\
+ Y_v(p,b)&=L_\Upsilon\sigma_\Upsilon v\\
+          &=(L_\Upsilon-L_{C(p)})s_p(v)
+                      +L_\Upsilon(\sigma_\Upsilon v-s_p(v)).
+ \end{aligned}
+\]
+The last identity uses the stationary cylinder at $C(p)$ and
+\eqref{eq:filling-complex}. Both $X_\zeta(p,0)$ and $Y_v(p,0)$
+vanish for every $p$. For unit finite inputs in fixed local bases,
+on the far tail we obtain
+\begin{equation}\label{eq:08-columns}
+ \|\Delta X_\zeta\|_{H^5_w}+\|\Delta Y_v\|_{H^4_w}
+ \le C\big(\|b'-b\|_{H^5_w}+|p'-p|\,\|b\|_{H^5_w}\big),
+\end{equation}
+where $\Delta$ compares $(p',b')$ and $(p,b)$. First change the
+remainder. For the tuple change the derivative in $p$ vanishes
+at zero remainder, so integrate the mixed derivative along the
+remainder segment starting at zero. The box estimates just proved
+apply with the weight on that remainder or difference. Sum their
+squares using bounded weight ratios on unit slabs. Cutoff bands
+cost an additional $C|p'-p|$. These bounds give convergence of the
+images of the $6g$ equation columns, and, after divergence and
+normal trace of $X_\zeta$, of all six gauge columns. For instance,
+with smooth convergence on compact sets and remainder bounds
+$C_j e^{-\kappa r}$ in each order, the weighted norms of these
+images on the $i$-th slab are bounded by $C e^{-(\kappa-\eta)i}$
+for rate $0<\eta<\kappa$. Thus the required rate concerns the
+remainders on the tails. The tuple distances may tend to zero
+arbitrarily slowly with the neck length.
+
+\subsection{Finite choice on one level}\label{sec:one-level}
+
+We give the selection argument once. The two applications will
+establish its inputs separately, for an energy on the closed
+cylinder and for an index on $\Cob$. Throughout, call a solution
+\emph{singular} if \eqref{eq:extended-operator} fails to be onto
+before adjoining any perturbation columns. On a main cylinder $V=0$.
+On $\Cob$ include all $6g$ prescribed free directions. A parameter
+in the selection argument always multiplies an actual allowed test.
+
+At a level with finitely many possible end labels the two steps to
+check are as follows.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item At the current equation each nonzero annihilator is detected
+by some allowed direction.
+\item Every sequence of singular solutions of this level has a
+subsequence converging to a solution of the same level of the
+current equation, in gauges and, only for stationary trajectories,
+up to translation. This must hold both at the current coefficients
+and along coefficients tending to them in each fixed finite
+enlargement of the allowed type. Use smooth convergence of actual end representatives
+and weighted $H^5$ convergence after subtracting their respective
+cutoff limits. A common small rate at the center can be decreased
+for a new finite enlargement.
+\end{enumerate}
+In (b) the operators being tested for singularity include the
+chosen potentials in the equation but have no coefficient columns.
+This will let us locate the obstruction before comparing any
+pairings with the test functions.
+
+\paragraph{From individual tests to one list.}
+At the current equation let $\mathcal X$ be the space of representatives
+of \emph{all} solutions at this level with the chosen common
+positive rate. Choose it strictly below the common decay
+and spectral thresholds, so the convergence in (b) at the current
+coefficients holds at this rate. Keep it fixed while taking the
+cover. Write $\mathcal B_\Xi=\mathcal B_{\Xi,w}$ and put
+\[
+ U_F=\{\Xi\in\mathcal X:[\mathcal B_\Xi,J_F(\Xi)]
+                    \text{ is onto}\},\qquad
+ S=\mathcal X\setminus U_{\varnothing}.
+\]
+Here $J_F$ denotes the equation columns of a fixed finite list
+$F$, with scalar entries zero. Finite codimension and detection
+supply such a list at each point of $S$.
+
+Record smooth end representatives and weighted $H^5$ remainders.
+For each fixed list $U_F$ is open. On a cylinder the whole list
+vanishes on both tails in a neighborhood of the point because of
+the support margins at the critical graphs and uniform $C^0$
+control on unit slabs. Window columns have fixed compact time
+support. On $\Cob$ use the end charts of
+Theorem~\ref{thm:free-ends} and \eqref{eq:08-columns}. Smooth
+nearby end representatives can first be aligned with local sections
+by cutoff gauges, using conjugation and transport at the main ends
+and based transport after $\mathcal T^{-1}$ at the auxiliary ends.
+The trace and coefficient operators are continuous in the recorded
+topology, so the inverse on a kernel complement persists. At any
+one solution the added equation columns are smooth and compact in
+time. Thus the order and positive-rate comparisons of
+Theorem~\ref{thm:free-ends} apply to each list.
+
+Use the \emph{entire} sets $U_F$, which are saturated among these
+representatives. Indeed gauge transformations intertwine the
+equation and the perturbation columns. On a free end identify the
+tuple coordinates by conjugation at the mark. Two local lifts
+through the aligned critical differ by a smooth based gauge, obtained
+by comparing transports of the inverse flats. Their derivatives at
+infinity differ by $d_C\xi$. Subtract $d_\Xi$ of a cutoff extension
+of $\xi$ to leave a decaying change of variable in the first row.
+That row kills the gradient at a solution, and the decaying Neumann
+inverse resets the divergence and normal data. Gauges between
+representatives temporal on the tails are spatial there. More
+generally radial integration and the spatial gauge equation give
+the requisite weighted remainders. A fixed translation of a stationary
+trajectory preserves all its stationary columns under pullback
+and changes the weight to an equivalent one. Reset the gauge row
+as before for that translation.
+
+The recorded space is second countable by separability of smooth
+end data and weighted Sobolev remainders. Take a countable subcover
+$U_{F_j}\cap S$. If no finite subcover sufficed, choose a singular
+representative missed by the first $n$ sets. The convergence in (b)
+and openness of $U_{\varnothing}$ give a singular limit. Some
+$U_{F_j}$ contains the limit, hence the late transformed points,
+and by saturation also the original points. As enlarging a list preserves
+surjectivity, take the union of the finitely many lists, or the empty list if $S$ is empty.
+
+Fix all supports in this union and vary its coefficients. A failure with this list is a
+failure without perturbation columns. Choose a possibly smaller
+common rate for this particular enlargement. If such failures
+occurred arbitrarily near the current coefficients, (b) would
+give a limit where the fixed list suffices, also at the new
+rate by Theorem~\ref{thm:free-ends}(ii).
+Openness gives a contradiction. Applying (b) at a regular lower level with the
+empty list likewise shows that regularity there persists.
+
+\paragraph{Taking regular values.}
+Keep the limiting gauge directions and any stationary translation.
+At a solution in order five write the full derivative with
+coefficients $e$ as $(E_F,R)$ where
+\[
+ E_F(x,v,e)=L_\Xi(x+\sigma v)+J_F e,\qquad
+ R(x,v,e)=-d_\Xi^{*,w}x .
+\]
+Use the reference Coulomb condition to divide out decaying gauges.
+For any equation target $f$ solve the full system with target
+$(f,0)$. Thus $E_F|_{\ker R}$ maps onto the equation target.
+The scalar row splits by a decaying Neumann gradient, which the
+first row kills at a solution. The restricted derivative is
+Fredholm and its kernel is the kernel of the full pair. The
+implicit function theorem therefore gives a smooth finite-dimensional
+universal zero manifold in this slice.
+Smoothness here follows from the order-five algebra estimates,
+the split graph constraint and cancellation at the limiting
+criticals. This construction also applies when the full solution
+has an infinitesimal stabilizer, since a parallel decaying gauge
+parameter is zero.
+
+After shrinking the chart, surjectivity in this fixed slice
+persists by openness. Take regular values of the projection to this coefficient
+ball. At a zero over a regular value, subtract from a preimage in the equation row
+a tangent vector to the universal zeros with the same coefficient
+component. The resulting equation preimage has zero parameter
+component. In a chart centered at a different solution this first
+gives surjectivity on that chart's slice tangent, hence on the full
+space of variations with admissible traces. At the actual solution
+correct the normal component and divergence of the decaying
+part by its own Neumann inverse, leaving the equation unchanged.
+This recovers surjectivity of the full pair without perturbation
+columns. Record the coefficients, smooth end representatives and
+weighted remainders as before. Near each solution the local
+alignment of end representatives and the decaying gauge slice
+give a relatively open neighborhood of representatives covered
+up to gauge by that chart. Second countability gives a countable
+subcover, using a countable sequence of smaller rates if necessary.
+The finite-dimensional Sard theorem applied to the resulting
+smooth projections excludes a countable union of null sets in
+the same coefficient ball. In particular we can choose the new
+coefficients arbitrarily small.
+
+\subsection{The stationary choice for all ends}
+
+\begin{proof}[Proof of Theorem~\ref{thm:finite-cylinder}]
+\emph{Energy levels.}
+Start with no additions and keep the critical classes and germs of
+the given potential throughout scaling by
+Lemma~\ref{lem:solution-control}(i). Choose the common initial disk
+germ for the new tests independently of the fixed presentation.
+The original and new terms vanish near reducibles by the support
+condition and compactness of the disk.
+Lemma~\ref{lem:regularity-decay} gives exponential limits.
+For fixed ends the energies are differences of lifted perturbed
+Chern--Simons values modulo $4\pi^2$ by Stokes.
+Choose real lifts $c_a$ of the critical values and
+order the set
+\[
+ \big\{c_a-c_b+4\pi^2 n \ \big|\ a,b\text{ any labels},\
+              n\in\ZZ\big\}\cap(0,B].
+\]
+This list is finite and stays fixed since every addition vanishes
+at the criticals. The constants are regular by the calculation
+preceding Lemma~\ref{lem:stationary-detection}.
+
+\emph{Compactness at a failure of surjectivity.}
+Assume the strictly lower energies regular at the current equation.
+Take singular trajectories at the next energy $e$, at that equation
+or with coefficients tending to it in a fixed finite enlargement.
+Pass to fixed exterior labels. Shrink to a compact coefficient ball
+preserving the criticals. Choose $\delta,2\delta$ below the common
+gaps and decay threshold for this ball and energy bound, using
+Lemma~\ref{lem:regularity-decay}. By Theorem~\ref{thm:free-ends}(i)--(ii)
+a failure gives a first-row annihilator in order one at rate
+$\delta$. Lemma~\ref{lem:survival} gives a nonconstant limiting
+trajectory of energy $0<e'\le e$ obstructed at rate $2\delta$.
+Its labels can differ from the original ones. If $e'<e$, regularity
+at the limiting coefficients for \emph{all} lower levels and the
+rate comparison contradict this obstruction. Thus $e'=e$.
+
+Compact subsets of the limiting trajectory away from the
+exceptional points exhaust its energy. Thus there is arbitrarily
+little energy left outside their images, excluding both a
+concentration point and an escaping marked slab. Use gauges of convergence at two fixed cuts. Clamp the gauge on
+each side, then solve the longitudinal transport equation with
+a cutoff before the cut, starting at identity. This gives a
+temporal gauge on each complete remaining tail without joining
+two unrelated spatial gauges. The corrections have limits for each
+solution by exponential convergence. A spatial change on the whole
+cylinder may have arbitrary degree. All marks stay in a common bounded
+interval. Integrating the covariant velocity estimates from
+Lemma~\ref{lem:regularity-decay} first bounds the connection itself.
+At each next order convert covariant derivatives into ordinary ones
+using the preceding bounds and integrate again. This gives uniform
+exponential estimates of the same rate for the velocity in every
+order. The actual end representatives converge smoothly by first
+integrating to a large fixed time and then using the common tail
+bound. The labels agree by separation of the critical classes.
+After subtracting cutoff limits the remainders therefore converge
+in $H^5_w$ by square summation at the chosen rate below the
+common decay threshold.
+This proves (b) of Subsection~\ref{sec:one-level}. A singular sequence
+at a previously regular lower level is excluded by the same
+argument, since every possible surviving level is then regular.
+
+Lemma~\ref{lem:stationary-detection} gives (a), including the case
+of two trivial ends. Apply Subsection~\ref{sec:one-level}. Choose the
+list at the current equation, shrink the ball in this list first
+for the criticals, then for surjectivity with the list and
+persistence of the lower levels with the empty list. The regular
+value argument completes this step. The last ball may be further
+shrunk before taking a regular value to preserve any additional
+open condition already imposed on solutions at the current data.
+
+Choose coefficients as small as needed after each list is fixed.
+All individual bounds scale with their absolute values, so the
+finitely many steps respect the total tolerances. The common
+weight interval follows from the decay estimate, the finitely many
+limiting operators, and the order and rate comparisons of
+Theorem~\ref{thm:free-ends}.
+\end{proof}
+
+\begin{theorem}[One stationary choice]\label{thm:stationary}
+For the filling $h$ of the prescribed regular displacement, fix
+$\beta$ as in Definition~\ref{def:comparison} and $0<c<1$.
+For each finite integer $N\ge8$ there is one small finite $q$
+as in that definition such that $h+tq$ has the critical classes
+and germs of $h$ for $0\le t\le1$. All finite-energy closed
+trajectories for $h+q$ have exponential limits. At every pair
+of ends the operator $\asdl_{\Xi,w}$ is onto for all
+\[
+           k=\iad=\indop\asdl_{\Xi,w}-\Stab a-\Stab b\le N
+\]
+in every Hilbert order $m\ge1$ with one common interval of
+small positive rates. With $p_s=0$ the comparisons satisfy
+\eqref{eq:strict-action} for all main labels at positive energy,
+and $\|q\|_\infty\int|\beta'|<4\pi^2$.
+\end{theorem}
+
+\begin{proof}
+Propositions~\ref{prop:traces} and~\ref{prop:diagonal} give a finite
+nondegenerate critical set for $h$ with unique reducible $\Triv$.
+The index $k$ includes the subtraction of the two limiting gauge
+algebras in \eqref{eq:free-index}, even when some gauge parameters
+stabilize a solution. Before any regularity conclusion,
+Theorem~\ref{thm:action-index} gives on closed trajectories
+\[
+  2E/\pi^2=k+\Stab a-\heightf_a+\heightf_b
+                 \le N+3+\operatorname{osc}\heightf \qquad (k\le N).
+\]
+The heights come from the fixed zero-potential open problem.
+Apply Theorem~\ref{thm:finite-cylinder} on $\Closed$ with
+$B>\pi^2(N+3+\operatorname{osc}\heightf)/2$.
+
+Start with $q=p_s=0$, so $\mathcal J=0$. At each energy after
+fixing the finite list, first preserve the criticals throughout
+scaling. Next apply Lemma~\ref{lem:solution-control}(ii) with
+profiles $\beta f_j$ at scale one and $p_s=0$, keeping the stated
+sup norm bound as well, before taking a regular value. This uses
+the same $\beta$ at every step. All these are open conditions at
+the current coefficients. Finitely many choices give the assertion.
+
+In particular take $N=8$. For $\Triv$ at both ends the identities
+give $E=4\pi^2 n$ and $k=8n-3$, so this includes both the constant
+and the charge-one class. At charge one the index balance
+$5=-3+8$ allows a constant with an entire period lost.
+Lemma~\ref{lem:survival} would give a nonzero obstruction at
+that constant in a singular limit of this kind, which is impossible.
+\end{proof}
+
+The threshold in Section~\ref{sec:16-comparison} is on $k$
+at all ends. The additive index $k+\Stab a$ equals $k+3$ at a
+trivial input. The same stationary choice just made will enter
+both the closed count and the comparison.
+
+\subsection{Total loss and matching on the comparison}
+
+For the comparison we keep the stationary ends fixed while varying
+the window terms. The energy on either auxiliary end may a priori
+escape. The following argument computes the sum of all losses from
+the main labels alone.
+
+\begin{proposition}[Breaking in the comparison range]\label{prop:breaking}
+Fix regular main ends as in Definition~\ref{def:comparison}.
+Let the window terms converge smoothly on fixed finite systems
+in a common compact time interval. Assume \eqref{eq:strict-action}
+for all positive-energy comparisons with the same $c<1$, including
+at the limit. Take comparisons of index $m\le1$ with fixed main
+labels $a,b$, at least one irreducible. Assume that at the limiting
+equation all comparisons of strictly smaller index with at least
+one irreducible main label have nonnegative index.
+
+A subsequence converges modulo gauge to a comparison and possibly
+translated main cylinders, with no energy loss. The auxiliary
+limits converge as actual connections in the chosen gauges. A break
+requires $m=1$ and a single index-one cylinder. At an irreducible
+joint the comparison then has index zero. A trivial joint requires
+one trivial exterior label and the trivial diagonal as comparison.
+In particular two irreducible exterior labels allow only an
+irreducible joint. Convergence is smooth on compact sets of the
+pieces, with weighted convergence after alignment in the unbroken
+case and at an irreducible joint.
+\end{proposition}
+
+\begin{proof}
+\emph{The main levels.}
+The action is fixed by Theorem~\ref{thm:action-index}, so the
+bound on $\mathcal J$ bounds the energies. Extract on the unshifted
+$\Cob$ by Lemma~\ref{lem:regularity-extraction}, retaining the
+comparison even if constant on the ends. Mark the stationary main
+tails by Lemma~\ref{lem:regularity-decay}, including the compact
+core as a mark. The number of marks is bounded by the energy
+bound. After passage to a subsequence group the marks at bounded
+distance from each other so that distances between groups diverge.
+Absorb bounded groups into the core and extract a cylinder about
+each escaping group on a main end.
+
+Deep in each gap the slices approach the finite critical set
+modulo gauge. Otherwise translate to offending slices whose
+distances from all marks tend to infinity. Decay and local
+extraction give smooth convergence there to a stationary critical.
+Distinct classes have disjoint neighborhoods, since the equation
+for the derivative of an identifying gauge gives compactness of
+such gauges for smoothly convergent connections. By continuity
+there is just one label through the deep part of the gap. To
+identify it with the adjacent limits, go out a large fixed distance
+from each group, beyond the exceptional times, and use convergence
+there and exponential convergence of the limiting pieces.
+The same argument on the two exterior tails recovers $a,b$.
+
+\emph{A single loss identity.}
+Let the pieces be the comparison and the nonconstant main
+cylinders, ordered from input to output. A constant cylinder
+at a label $c'$ has index $-\Stab{c'}$ and its deletion cancels
+one joint contribution. Passing to a subsequence, put
+\[
+                       L=\lim_n E_n-\sum_i E_i .
+\]
+Exhaust disjoint compact subsets of the convergence regions on
+the pieces. This gives $L\ge0$, including all energy concentrated
+in the interior, in a collar or on a face slice, all escape down
+the auxiliary ends and any remainder in the gaps. A group that
+leaves only a constant and a concentration contributes its lost
+energy here as well. Only the core has an explicit derivative
+integral, and $\mathcal J_n\to\mathcal J_*$ there by
+Lemma~\ref{lem:regularity-extraction}, including at exceptional
+sampling times. Hence $L$ is also the difference of the actions.
+
+For each piece from $a_i$ to $b_i$ apply both identities of
+Theorem~\ref{thm:action-index} to $\iad_i+\Stab{a_i}$.
+The real height differences telescope to $\heightf_a-\heightf_b$
+and the degree differences to $\mu_a-\mu_b$ modulo eight. The
+sum of incoming stabilizer dimensions is $\Stab a$ plus the
+dimensions at the joints. Subtracting gives
+\begin{equation}\label{eq:regularity-loss}
+ m=\sum_i\iad_i+\sum_{\text{joints }c'}\Stab{c'}+2L/\pi^2,
+             \qquad 2L/\pi^2\in8\ZZ_{\ge0}.
+\end{equation}
+The multiple of eight applies to the total loss. On a stationary
+main cylinder one uses the same extraction after translating a
+marked group to the origin, omitting the comparison and all
+explicit derivative integrals. If all extracted levels are
+constant, the two labels agree and one can retain a single
+constant of index $-\Stab a$ in the formula.
+
+\emph{Costs of cylinders and joints.}
+Every nonconstant main cylinder with at least one irreducible
+end has index at least one. For indices through seven, regularity
+on the closed end and Theorem~\ref{thm:linearization} on the open
+end give this by the dimension formula. Indeed the infinitesimal
+stabilizer vanishes and translation is nonzero modulo gauge.
+The spatial velocity is coclosed with zero normal trace, so if
+it were a gradient on every slice it would vanish. For higher
+indices the bound is immediate. On a nonconstant cylinder with
+two trivial ends,
+\[
+             \iad+3=2E/\pi^2\in8\ZZ_{>0},
+\]
+so $\iad\ge5$. A trivial joint contributes a further three.
+
+\emph{Cases for the comparison core.}
+Suppose first that the core has an irreducible main limit.
+A break or a positive loss strictly lowers its index. Its index
+is then nonnegative by the hypothesis at the limiting equation.
+Thus \eqref{eq:regularity-loss} excludes positive loss, and a
+break requires $m=1$, a single index-one cylinder at an irreducible
+joint and a core of index zero. This conclusion also allows the
+opposite exterior label to be trivial.
+
+If both core labels are $\Triv$, then
+\[
+    \iad_{\rm core}+3=2\mathfrak a_{\rm core}/\pi^2
+                  \in 8\ZZ_{\ge0},
+   \qquad \mathfrak a_{\rm core}\ge (1-c)E_{\rm core}.
+\]
+Each side leading to an irreducible exterior label costs at least
+$3+1$ for the first joint and a cylinder. With two irreducible
+exteriors the total is at least $-3+6+2=5$. With just one it
+is at least $-3+3+1+2L/\pi^2$. At $m\le1$ this forces equality,
+$L=0$, exactly one index-one cylinder and core index $-3$.
+The core has zero action, hence zero energy, so is the trivial
+diagonal by Lemma~\ref{lem:solution-control} and
+Proposition~\ref{prop:diagonal}. Its three parallel functions
+from Lemma~\ref{lem:limits-diagonal} account for the infinitesimal
+rotations at the trivial joint. This mixed exterior case at
+index one lies outside the collar construction below.
+
+\emph{Convergence of representatives.}
+Energy equality excludes exceptional masses and leaves arbitrarily
+small energy outside large compact subsets of the pieces, including
+on auxiliary tails. In particular any escaping mark outside the
+retained pieces would leave its threshold energy unaccounted for.
+Thus all marks lie within bounded distance of the cuts or retained
+centers. From fixed cuts in gauges of core convergence
+use one temporal gauge along each whole remaining end, also through
+any translated piece. Extend the core gauge by clamping, then solve
+the transport equation with a cutoff before the cuts. These gauges
+have exponential limits for each solution. In this gauge the
+velocity has ordinary $C^j$ bounds $C_j e^{-\lambda d_n}$, with
+$d_n$ the distance to cuts or translated centers. Indeed the
+covariant bounds of Lemma~\ref{lem:regularity-decay} hold outside
+fixed neighborhoods of these sets and are bounded inside by smooth
+extraction without loss. Their integrals in time are uniformly
+bounded. Starting from the cut, integrate first at order zero and
+then convert one covariant derivative at a time using the preceding
+bounds on the spatial connection. This also bounds the fields on
+the translated piece. The transition to a separately extracted
+temporal gauge there is spatial and precompact by its derivative
+equation on one slice. Integration over $d_n\ge R$ costs
+$O_j(e^{-\lambda R})$, proving convergence of the actual limits and
+equality of the joint values in the resulting representatives.
+
+Apply the limiting spatial identification to the entire cylinder,
+whatever its degree. At an irreducible joint two such identifications
+differ by a central sign. For a norm estimate on the growing
+interval we now make a single gauge adjustment from its middle.
+
+\emph{The middle slice at an irreducible joint.}
+Use neck coordinates $[0,R_n]$ from a fixed edge on the core
+to a fixed edge of the translated piece. The middle slice tends
+smoothly to the matching value $C$ by the preceding integral
+estimate. The spatial Neumann gauge equation at $C$ is invertible
+by irreducibility. A gauge tending smoothly to identity puts the
+difference $b$ from $C$ on this slice in the Coulomb condition
+$d_C^* b=0$, $b(n)=0$. With $\tau$ the actual stationary term,
+\begin{equation}\label{eq:08-middle}
+ \|b\|_{H^1}\le C_0\|F_{C+b}+\tau(C+b)\|_2
+                   \le C_1 e^{-\lambda R_n/2}.
+\end{equation}
+For the first inequality normalize violations by their $H^1$
+norms. A weak limit has tangent trace on the open section, since
+$H^1$ restricts to $H^{1/2}\subset L^3$ on the surface, and
+the complementary trace of the normalized difference is
+$O(\|b\|_{H^1})$ by the $L^3$ graph of
+Proposition~\ref{prop:traces}. On the closed section the expansion
+uses the whole stationary holonomy derivative. Its remainder
+and the ordinary quadratic term are bounded in $L^2$ by
+$C\|b\|_{H^1}^2$ by the transport estimate following
+Definition~\ref{def:comparison}. Thus the limit belongs to
+the coclosed critical kernel and vanishes by nondegeneracy and
+the normal condition. Rellich gives strong $L^2$ convergence
+to zero, hence the holonomy derivative also tends to zero in
+$L^2$. The $d,d^*$ estimate with normal zero now contradicts
+normalization. The second inequality follows from the velocity
+bound at the middle.
+
+Keep this gauge constant in time up to fixed bands at the two
+edges and cut off its small logarithm there. Interpolation of
+\eqref{eq:08-middle} with the uniform higher bounds gives
+$O_j(e^{-\lambda R_n/4})$ in $C^j$ on the middle slice.
+Integrate the velocity from the middle. The difference from
+$C$ is bounded in $C^j$ by $C_j e^{-\lambda d_n/2}$ with
+$d_n$ distance to the nearer edge. The edge changes themselves
+are $o(1)$ in every smooth norm on fixed bands.
+
+\emph{Weighted convergence.}
+Align the fixed exterior representatives by small cutoff gauges
+as in Theorem~\ref{thm:free-ends}. For the auxiliary criticals
+use based transport after $\mathcal T^{-1}$ and return by
+equivariance of Theorem~\ref{thm:filling}. Thus we use the same
+gauge for the original connection as for its inverse transform.
+Subtract each representative's own cutoff limits on the exterior
+ends. Cut the two limiting joining tails smoothly to $C$ near
+the midpoint by adding $e^{-1/t}/(1-t)$ to elapsed distance
+on a unit interval $0<t<1$ and continuing constantly. This
+pullback preserves the trace condition, and exponential decay
+absorbs the derivatives at the cut.
+
+The errors tend smoothly to zero on fixed compact subsets of
+the pieces. In between, and on the remaining exterior tails,
+the weighted errors in $C^j$ are bounded by
+$C_j e^{-(\lambda/2-\delta)d_n}$ for smooth weights bounded
+by $C e^{\delta d_n}$ with bounded positive-order logarithmic
+derivatives, $0<\delta<\lambda/2$. Here on an exterior tail
+$d_n$ denotes distance from the corresponding piece. Integrating
+gives convergence in every fixed weighted $H^j$ order, including
+for weight one on the joining interval. This argument allows
+the two cuts to be at the thirds in place of the midpoint.
+In the unbroken case the exterior estimates alone give the same
+conclusion.
+\end{proof}
+
+\subsection{Linear joining at a main end}
+
+At a break between irreducibles two questions arise. For the
+finite choice we need surjectivity at every solution close to the
+pair. For counting ends we will need a unique solution at each
+large length after slicing. We give the common operator estimate
+first.
+
+Let $\Xi$ be a comparison configuration with irreducible
+main ends, and $T$ a cylinder configuration on the closed input
+or open output, also between irreducibles. Align the common limit
+to the same connection $\Gamma$. Use temporal representatives on joining tails.
+On $\Cob$ put
+\[
+             K=\lieg\oplus\lieg,\qquad
+             V=\bigoplus_{l=0,1}T_{\rho_l}\SU^g .
+\]
+On the cylinder put $K=V=0$. We also allow two consecutive
+main cylinder configurations between irreducibles on the same
+product with matching data at $\Gamma$, in which case $K=V=0$
+on both pieces. Take rate zero on the two joining tails and
+fix positive exterior rates below the thresholds of
+Theorem~\ref{thm:free-ends} and the decay rates. Use weights
+at least one, equal to one on the joining tails. In particular
+the auxiliary rates stay fixed as the neck grows.
+
+Besides $\mathcal B$ in \eqref{eq:extended-operator} we will
+use the gauge problems
+\[
+ \begin{aligned}
+  G_\Xi\xi_0&=\big(-d_\Xi^{*,w}d_\Xi\xi_0,(d_\Xi\xi_0)(n)\big),\\
+  \mathcal G_\Xi(\xi_0,\zeta)
+       &=\big(-d_\Xi^{*,w}x,x(n),\ell(d_\Xi\xi)\big),\\
+  \xi&=\xi_0+\xi_\zeta^{\rm cut},\qquad
+  x=d_\Xi\xi-\sigma_\Xi\zeta^\# .
+ \end{aligned}
+\]
+Here $\ell$ consists of compact integral tests with values in $K$,
+$\zeta\in K$, and $\xi_\zeta^{\rm cut}$ is the cutoff of the
+transported infinitesimal changes of frame used in
+\eqref{eq:08-columns}. The decaying field and gauge variables
+belong respectively to $H^m_w$ and $H^{m+1}_w$, the interior
+targets to $H^{m-1}_w$ and the normal target to
+$\operatorname{Tr} H^m_w$. On $T$ the two gauge problems coincide.
+
+\begin{lemma}[Completed operators at a cut pair]\label{lem:08-join}
+Use the actual stationary data on the joining product. Complete
+the first-order operators by smooth compact columns and kernel
+tests as needed, permitting functionals on the finite coordinates.
+For any of the resulting invertible problems on the two pieces,
+including $G$ and $\mathcal G$ when invertible, the corresponding
+cut join of length $L$ has uniformly bounded inverse as $L\to\infty$
+in orders $m=1,5$. The weights are inherited in the pieces'
+own coordinates and equal one on the neck. For $\mathcal G$
+the inverse block from the $\ell$ target to $K$ converges to
+the corresponding block on the comparison piece.
+\end{lemma}
+
+\begin{proof}
+Cut the joining tails to $\Gamma$ at distance $L/3$ from their
+cores by the smooth pullback in Proposition~\ref{prop:breaking}.
+Denote the join by $\Xi_L$ and its weight by $w_L$. The exterior
+weight at the translated cylinder is translated with it. In
+the notation of Theorem~\ref{thm:free-ends}(iii), exchange the
+tails in path order on the exact constant overlap. For a completed
+problem $P$ write $P_\Gamma$ for the corresponding operator
+on the extra unweighted constant line, with no finite coordinates.
+Using an angle from zero to $\pi/2$ with $j$-th derivative bounded
+by $C_j L^{-j}$, rotate the copies in source and target from the
+identity to $(x,y)\mapsto(y,-x)$. The first resulting copy contains
+both cores positively. With these identifications,
+\begin{equation}\label{eq:08-rotation}
+ \big\|R_{\rm out}^{-1}(P_L\oplus P_\Gamma)R_{\rm in}
+                    -(P_1\oplus P_2)\big\|\le C_m/L+o(1).
+\end{equation}
+Indeed, before rotation the cut changes coefficients by $o(1)$
+in smooth norms on unit slabs. The same is true of the trace
+identifications by the surface projections. The rotation respects
+the trace domains and commutes with the normal derivative.
+It commutes exactly with each spatial holonomy derivative, since
+the angle is constant on the entire sampling system at any one
+time and both copies carry the same perturbation. Only derivatives
+of the angle enter the commutators, leaving at most one derivative
+of the unknown for the scalar problem and none for the first-order
+problem. The same estimates on quotient trace norms follow by
+lifting. The finite variables, tests and columns stay on their
+own pieces, including the uncut auxiliary tails.
+
+On the extra line the spatial gap at $\Gamma$ gives the
+first-order inverse by Fourier transform in time on every
+eigenmode of the Hessian. For the scalar problem irreducibility
+gives the spatial Poincar\'e inequality. Integration in time
+gives coercivity, and Neumann regularity gives the inverse in
+the stated orders. The rotations and their inverses are uniformly bounded.
+Apply the inverse estimate of Appendix~\ref{app:linear} to
+\eqref{eq:08-rotation} and omit the extra line. In the scalar
+completion both rotations fix the $K$ coordinates and the extra
+line has none. The inverse difference identity gives an error
+$O(1/L)+o(1)$ also for the indicated block.
+\end{proof}
+
+\subsection{A window on the closed end}
+
+\begin{theorem}[Regularity on the comparison]\label{thm:window}
+Use $q$ chosen with $\beta$ and $c$ in Theorem~\ref{thm:stationary},
+including the strict integral bound there. For any nonempty bounded
+open window as in Definition~\ref{def:comparison} there are
+arbitrarily small finite sums $p_s$ of the specified type which retain
+\eqref{eq:strict-action} for \emph{all} positive-energy comparisons
+and satisfy $\int\sup_A|\partial_s(\beta q+p_s)(A)|\,ds<4\pi^2$.
+They make every comparison regular for $\iad\le0$ with at least one
+irreducible main end and for $\iad=1$ with both main ends irreducible.
+There are no negative-index comparisons with an irreducible main end.
+\end{theorem}
+
+\begin{proof}
+Start at $p_s=0$. Cutoffs for the new tests can be supported in
+a compact subinterval with nonempty interior in the prescribed
+window. All stationary equations and the intervening product band
+stay fixed. At each enlargement
+use Lemma~\ref{lem:solution-control}(ii) and keep the integral bound
+by smallness after fixing the profiles. By Theorem~\ref{thm:action-index},
+\[
+ \mathfrak a\ge(1-c)E,\qquad
+ \iad\ge-3-\operatorname{osc}\heightf,\qquad
+ E\le\frac{\pi^2(\iad+3+\operatorname{osc}\heightf)}{2(1-c)} .
+\]
+Increase the integer index through zero with at least one irreducible
+end, then treat index one between irreducibles. Only at the current
+equation assume regularity of all strictly lower required levels.
+Those levels with an irreducible end have nonnegative index at
+solutions by Corollary~\ref{thm:flat-slice}.
+
+\emph{Propagation from the closed product.}
+At positive energy with at least one irreducible main limit, every
+incoming slice is irreducible and noncritical for $h$. To see this, a
+parallel section on a slice gives constant-in-time rotations in
+temporal gauge. Apply Lemma~\ref{lem:propagation} to these rotations,
+or compare a critical slice with the constant solution. Graph avoidance
+makes the constant path through any $h$-critical a solution on the
+entire closed product, including the time-dependent part. Thus parallelism or
+stationarity propagates through the entire closed end.
+
+Cut the closed end after the extra terms have ceased, retaining
+an overlap. The remaining $\Core$ cylinder, surface products and
+thin collars inside $B_H$ missing the filling tori form a connected
+unperturbed region. Its fundamental group is generated on the overlap, since
+each truncated disk retracts to its attaching arc on the $\Core$
+side and each extra collar retracts to its face. The resulting
+product over $\Core$ is already represented at the input.
+Consequently parallel continuation by Lemma~\ref{lem:propagation}
+is single-valued there. In the stationary case curvature vanishes
+there by Bianchi and the same lemma. On each remaining handlebody
+cylinder use temporal gauge. Extend the section constantly from
+the overlap or compare with the constant initial restriction,
+which solves the stationary filling equation. In this gauge zero mixed curvature in the
+thin unperturbed collar makes the spatial connection there constant
+in time in the stationary alternative. A parallel section in the
+other alternative is constant in time there as well. Thus differences
+under the rotations or from the initial restriction vanish in the
+collar and initially. The potential on this cylinder samples
+only this handlebody. Apply Lemma~\ref{lem:propagation} on the
+whole handlebody section. In the first case differentiation
+of the rotations gives a global nonzero parallel section,
+excluded by the irreducible main limit. In the second case all
+modified curvature vanishes, contrary to positive energy.
+
+\emph{Seeing the obstruction.}
+A zero-energy solution is a regular diagonal in the range at issue
+by Lemma~\ref{lem:solution-control} and Corollary~\ref{thm:flat-slice}.
+At positive energy suppose a first-row annihilator $v$, written
+as $ds\wedge y+*y$ on the input, kills every window column. There,
+time-component tests give $y\perp d_AH^1$ on each slice. Pairing
+with the column for $\psi(s)f$ gives
+\[
+      0=\int\psi(s)\,df(A(s))y(s)\,ds .
+\]
+If $y$ were nonzero at a time in the interior of the chosen
+subinterval, Lemma~\ref{lem:regularity-tests} on its span, with
+the critical set excluded, would give $f$ for which this integrand
+has a definite nonzero sign on the support of a suitable time bump.
+Thus $y=0$ there. In temporal gauge
+$y'=*d_Ay+(*d\tau_s)^*y$ on the closed product for the full
+spatial perturbation $\tau_s$. Lemma~\ref{lem:propagation}
+first gives vanishing there, then in the unperturbed region where
+$d_\Xi v=0$, and finally on each
+handlebody cylinder using vanishing on its collar and the whole
+spatial system there.
+Thus no nonzero annihilator kills all the window columns, so
+their classes span the cokernel. This proves (a) of
+Subsection~\ref{sec:one-level}.
+
+\emph{Compactness of the singular solutions.}
+For (b) take a singular
+sequence at the current index, allowing coefficients to tend to the
+current ones in one fixed finite enlargement. First retain the strict
+bound as above. There are finitely many choices of the main labels.
+The hypotheses of Proposition~\ref{prop:breaking} hold by induction
+at the limiting equation. An unbroken limit gives the required
+weighted $H^5$ convergence, including the end representatives.
+A genuine break is possible here only at index one with two
+irreducible exteriors. In that case the comparison core has index
+zero, the main cylinder has index one, and both are already regular
+without adding any window columns.
+
+Lower the two joining rates to zero by
+Theorem~\ref{thm:free-ends}(ii). Complete the two surjective
+operators by compact integral kernel tests and finite-coordinate
+functionals. Lemma~\ref{lem:08-join} gives a uniformly bounded
+inverse for the completed cut join. The convergence in
+Proposition~\ref{prop:breaking} makes the completed operator
+on the actual solutions differ by $o(1)$ in order one. Indeed
+the decaying slots require uniform smallness on the main slabs,
+including the trace identifications, and convergence of the
+window coefficients on the compact input. On the auxiliary ends
+compare each coefficient first with its own limiting value.
+For the $6g$ columns \eqref{eq:08-columns} gives convergence in
+the weighted target, by compact convergence and the summable
+slab bounds there.
+
+The inverse series therefore gives invertibility with the tests.
+Forgetting the tests gives surjectivity. At each finite length the
+chosen weight is equivalent to the ordinary weight at the same
+exterior rates, so the first row has the same range. Reset the
+divergence and normal data by the decaying Neumann inverse for
+the desired weight. This contradicts singularity.
+
+Thus (b) holds. For a previously regular level the same argument
+with the empty list gives persistence. Choose the finite list
+at the current equation as in Subsection~\ref{sec:one-level}.
+After fixing the profiles, shrink for the two action bounds,
+persistence at lower levels and surjectivity with this list,
+and take a regular value. This finishes the finite induction.
+By Corollary~\ref{thm:flat-slice} the negative-index spaces
+in the stated range are empty.
+\end{proof}
+
+\subsection{The signed triangular map}\label{sec:15-triangle}
+
+Use the data of Theorem~\ref{thm:window} from now on. We orient
+the comparison spaces so that each irreducible diagonal counts
+positively, and use these orientations to orient the closed counts.
+The cylinders at the input and output require different signs when
+they occur in a boundary.
+
+\subsubsection{Transport from the open end}
+
+For irreducible main ends orient $K,V$ in
+\eqref{eq:frame-spaces} in the order $0,1$ of the auxiliary ends.
+Use the quaternionic basis for the Lie algebras and left translation
+in the generator coordinates of the inverse fillings. The open
+traces are exactly $\Lb(H)$ by Theorem~\ref{thm:filling}, with
+the original product metric. We keep the coherent open orientations
+used in Theorem~\ref{thm:signed-open}.
+
+\begin{proposition}[Transport of orientations]\label{prop:transport}
+For the data of Theorem~\ref{thm:window} and irreducible main limits
+any coherent open orientation system induces orientations on the
+closed cylinder and the comparison, compatibly with ordered
+determinant gluing at irreducibles. One can orient every matching diagonal positively.
+After the auxiliary holonomy parameters and rotations are included,
+these choices orient the regular comparison spaces continuously,
+including at jumps of auxiliary stabilizers.
+\end{proposition}
+
+\begin{proof}
+\emph{The open orientation cover.}
+Write $A_\Xi=\asdl_{\Xi,w}$ for the decaying operator and use
+$\mathcal B_\Xi$ for its enlargement by $V$. We work first
+with the orientation cover of $\detl A_\Xi$ over configurations.
+The initial open system is supplied by
+Theorem~\ref{thm:sw-homology}, using
+\cite[Definition~10.1, Theorem~10.3]{salamon2008}. Indeed $\Slab$
+is compact and connected with nonempty boundary,
+Proposition~\ref{prop:traces} gives \textup{(L1--3)} with based
+quotient $(S^3)^{2g}$, and zero potential is realized on one
+tuple. The criticals are nondegenerate, the nontrivial ones
+irreducible, and the finite list has connecting configurations
+by Proposition~\ref{prop:diagonal}. Choose representatives and
+oriented connectors between consecutive ones, with the empty
+case vacuous. We use continuity, gauge equivariance, the constant
+orientation and catenation.
+
+On the irreducible open ends continue the rates to zero. With
+the self-dual target identified by twice time contraction the
+rows at weight one are
+\[
+       (\nabla_s b+*d_A b-d_A\phi,\ \nabla_s\phi-d_A^* b)
+           \qquad\text{on } b+\phi\,ds ,
+\]
+as in \cite[(31)]{salamon2008}, with the same normal and
+tangent-trace conditions. To compare catenation with
+\cite[p.~859]{salamon2008}, flatten the joining tails after
+all time-dependent terms have ceased. At surjections, choose
+compact dual tests on the two kernels. The cut kernel vectors
+in path order have residual $o(1)$ and preserve the tests.
+The estimate \eqref{eq:08-rotation} corrects them with the
+tests fixed by $o(1)$, so the induced orientation is precisely
+ordered kernel gluing.
+
+At arbitrary configurations use the stabilized kernel charts of
+Appendix~\ref{app:linear}. Compact smooth equation columns suffice
+by density. For the reduction to surjections in
+\cite[p.~859]{salamon2008} identify orientations by the same
+stabilized kernel and dual parameter orientations, using even
+lists by appending a zero column when necessary. On enlargement
+between surjections one appends kernel lifts of the new parameters
+and the same parameters under the dual, so the identification
+is unchanged. Passing to the union compares any two lists.
+For lists of sizes $n_i$ the ordered product rule is
+$(-1)^{n_1\indop A_2}$, obtained by passing the extra lifts and
+parameters of the first list past the second kernel and list
+as in Definition~\ref{def:coherent}. It is positive for the even
+lists. This identifies the orientation covers with their
+catenation maps.
+
+\emph{Naturality on configurations.}
+For two pieces in path order write $A_{i,t}$ for a family of
+decaying operators and $A_{\#,t}$ for the joined ones, with
+stationary data agreeing at an irreducible joint. Write
+$\mathcal O(A)$ for orientations of $\detl A$ and $\mathsf P$
+for transport. In the following square the horizontal maps are
+ordered gluing, using the same large length along the path.
+\[
+\begin{array}{ccc}
+ \mathcal O(A_{1,0})\otimes\mathcal O(A_{2,0})
+   &\longrightarrow& \mathcal O(A_{\#,0})\\
+ \big\downarrow\vcenter{\rlap{$\scriptstyle\mathsf P_1\otimes\mathsf P_2$}}
+   &&\big\downarrow\vcenter{\rlap{$\scriptstyle\mathsf P_\#$}}\\
+ \mathcal O(A_{1,1})\otimes\mathcal O(A_{2,1})
+   &\longrightarrow& \mathcal O(A_{\#,1})
+\end{array}
+\]
+It commutes because \eqref{eq:08-rotation} keeps the same ordered
+tests as coordinates throughout the interpolation from the rotated
+sum to the joined operator with its extra invertible line. This
+works locally along the path and the charts agree by common
+enlargement. The same argument works for a gauge isomorphism,
+using the transported columns and tests. To identify the joint
+locally, lift the conjugation of two noncommuting holonomies and
+then compare parallel transports. The spatial identification acts
+on the entire cylinder and the only ambiguity is a central sign.
+For three pieces the rotations have disjoint supports and the
+reordering exponent is $\sum_{i<j}n_i\indop A_j$ in either order.
+This proves associativity with the same transports.
+
+\emph{Descent to the comparison and the closed cylinder.}
+Choose an orientation of the decaying determinant at each matching
+diagonal. Proposition~\ref{prop:diagonal} represents every
+comparison class by the input diagonal followed by an open path.
+Orient that product in order and transport along paths of
+configurations. Products of equal action give the same rule on
+the product locus, since their open factors are homotopic modulo
+gauge fixing the input representative, and its stabilizer acts
+trivially.
+
+For independence of the path, consider a loop closed by a gauge.
+Fix the input representative along the path. The closing gauge
+then restricts to a central sign there. Retraction to the input
+deforms it to that sign everywhere, allowing the output
+representative to move in its orbit. Appending the resulting
+gauge path realizes its determinant action by continuity. In
+the resulting loop contract the two loops of actual critical
+fillings to those of the input diagonal. Their spaces are simply
+connected by the inverse transform and the based flat fibration
+over $\SU^g$ in Proposition~\ref{prop:diagonal}. Prepend the
+reversed contraction segments to the lateral traces and push the
+varying traces into the open product as in the loop construction
+of that proposition. Affine interpolation at identical traces
+and limits deforms the loop to the fixed diagonal followed by a
+loop of open configurations. The commuting square and open coherence
+give trivial monodromy.
+
+Further open gluing respects the chosen orientations by
+associativity. Orient a closed path by requiring that appending
+its output diagonal give the comparison orientation. This is
+continuous and gauge equivariant by the same square. Factor
+any subsequent comparison through its input diagonal to see
+compatibility with closed gluing on the left. Applying this
+twice and cancelling the final diagonal proves multiplicativity
+on closed paths.
+
+\emph{From decaying determinants to the quotient.}
+Over the comparison configurations take
+\[
+             (\detl K)^*\otimes\detl A_\Xi\otimes\detl V .
+\]
+To see the effect of the $V$ factor, stabilize $A_\Xi$ by an
+ordered list $F$ and stabilize $\mathcal B_\Xi$ by the same
+list. For the resulting kernels $N_F$ there is an exact sequence
+\[
+       0\longrightarrow N_F(A_\Xi)\longrightarrow
+       N_F(\mathcal B_\Xi)\longrightarrow V\longrightarrow0.
+\]
+Lift $V$ last by the stabilized right inverse. Moving $V$ past
+the dual list costs $(-1)^{6g\dim F}=1$, also on enlargement.
+This gives $\detl A_\Xi\otimes\detl V\simeq\detl\mathcal B_\Xi$.
+When $\mathcal B_\Xi$ is onto one can take $V$ itself as the
+stabilization, with the same rule by the kernel chart. For gluing,
+truncate the weighted target images of the $V$ columns far out on
+the auxiliary tails. By finite dimensionality their operator error
+tends to zero, so the completed map stays invertible throughout
+this truncation and the ordered rule also applies to the actual
+columns.
+
+At a solution the scalar inverse of Theorem~\ref{thm:free-ends}
+gives the corrected infinitesimal frame action
+\[
+ I_\Xi\zeta=(d_\Xi\xi-\sigma_\Xi v,v)\in\ker\mathcal B_\Xi,
+                     \qquad v=\zeta^\# .
+\]
+Its kernel is the global parallel algebra, zero at an irreducible
+main limit. This is an injection even when some $\zeta^\#$ vanish.
+At regular points put $I_\Xi K$ first and then lifts of a basis
+of the quotient tangent. A change of lift adds a decaying shear
+after scalar correction. Section changes add based gauge derivatives
+as in Subsection~\ref{sec:one-level}, and fixed rotations preserve
+the two finite orientations. Under an invertible reparametrization
+by variable rotations with derivative $D:V\to K$, the determinants
+on the enlarged kernel and on the removed directions cancel by
+\[
+          \det(1+\pi_V I_\Xi D)=\det(1+D\pi_V I_\Xi),
+\]
+by block elimination, where $\pi_V$ is parameter projection.
+Thus the quotient orientations vary continuously through changes
+of auxiliary stabilizers. By Corollary~\ref{thm:flat-slice} the
+irreducible diagonals are isolated regular points. Reversing a
+decaying diagonal orientation reverses its isolated sign, so
+choose every diagonal positive before inducing the closed system.
+\end{proof}
+
+\subsubsection{One signed collar for each broken pair}
+
+\begin{theorem}[Compactification and boundary signs]\label{thm:comparison-collar}
+Use Theorem~\ref{thm:window} and the orientations of
+Proposition~\ref{prop:transport}. For irreducible labels $a,b$
+write $M_k(a,b)$ for the comparison space of index $k$ modulo gauge and
+$T_M(a,b)$ for the rigid cylinder space on $M$ modulo gauge and translation.
+Then $M_0$ and the rigid cylinder spaces are finite.
+The compactification of $M_1(a,b)$ is a compact oriented one-manifold
+with one end per pair in the disjoint union over irreducible $c$ of
+\[
+ T_{\Closed}(a,c)\times M_0(c,b)
+ \quad\sqcup\quad M_0(a,c)\times T_{\Slab}(c,b).
+\]
+The outward boundary sign is the product of the two signs on the
+first summand and its negative on the second.
+\end{theorem}
+
+\begin{proof}
+We first establish compactness for the zero-dimensional counts.
+For each pair in the displayed union we impose a gauge-invariant
+integral condition on the translated cylinder. Moving its support
+fixes the length parameter and determines the boundary orientation.
+
+\emph{Limits and finiteness.}
+Theorem~\ref{thm:window} and Corollary~\ref{thm:flat-slice}
+give smooth spaces in dimensions zero and one.
+The hypotheses of Proposition~\ref{prop:breaking} hold by
+Theorem~\ref{thm:window}. In particular each sequence in $M_0$
+has an unbroken subsequence converging in the slice, and for $M_1$
+the only possible broken limits are the displayed pairs. For an index-one main
+cylinder with two irreducible ends, use the stationary case of the
+extraction in Proposition~\ref{prop:breaking}, translating one group to the
+origin. There is a mark, since otherwise the contraction in
+Lemma~\ref{lem:regularity-decay} would force zero energy.
+On either cylinder Theorem~\ref{thm:action-index} gives
+\eqref{eq:regularity-loss}. Each nonconstant level costs at least
+one, a trivial joint three, a doubly trivial nonconstant at least
+five, and positive loss at least eight. With no nonconstant levels
+the two exterior labels coincide and index one is impossible.
+Hence there is one level with full energy. Its center stays
+a bounded distance from the chosen mark, since any mark escaping
+this level would carry away a fixed positive energy. Temporal alignment and
+the tail integration in Proposition~\ref{prop:breaking} give
+weighted convergence after translation and gauge. The parametrized space is regular
+of dimension one. Translation has nonzero derivative modulo gauge
+and defines a smooth curve in the slice by the higher order
+estimates. Hence each orbit is open
+and the quotient is discrete. Subsequence extraction proves
+finiteness.
+
+Weighted convergence here may use any sufficiently
+small positive rate. Passage to a smaller such rate is a local
+diffeomorphism on regular quotients by the kernel comparison in
+Theorem~\ref{thm:free-ends}(ii) and the inverse theorem.
+Restriction to compact truncations gives a continuous injection
+from the comparison interior into the product of the corresponding
+smooth gauge quotients for a countable exhaustion. These quotients
+are Hausdorff and second countable by openness of projection and
+closedness of the gauge relation. The equation
+$du=u\Xi'-\Xi u$ gives all derivative bounds for converging data.
+Diagonal extraction gives injectivity since an identifying gauge
+has exponential limits by radial integration. Conversely if
+restrictions converge to a point of the same index, every
+subsequence admits an unbroken extraction by uniqueness of the
+core and the index at a break. Aligned weighted convergence and
+slicing give convergence in the manifold topology. This proves
+the embedding, since the countable product is first countable.
+In particular the interior is Hausdorff and second countable,
+and $M_0$ is compact and discrete, hence finite.
+
+\emph{Representatives and the translation test.}
+Choose representatives of a broken pair, the comparison $\Xi$
+temporal on its tails and the cylinder $T$ temporal everywhere.
+Use $r$ increasing out of $\Cob$ and $u$ increasing in the
+same direction on the cylinder. Thus $u=-s$ at the closed input
+and $u=s$ at the open output. Match the limits at $r=+\infty$
+and $u=-\infty$ to $\Gamma$ by one spatial gauge on the entire
+cylinder, even for nonzero degree. The set of identifications
+is a torsor for $\{\pm1\}$, already the image of either piece's
+stabilizer. There is exactly one matching class.
+
+Use the fixed exterior rates and zero joining rates of
+Lemma~\ref{lem:08-join}. The decaying indices on $\Xi,T$ are
+$6-6g,1$. By regularity and Theorem~\ref{thm:free-ends}(ii)
+the operators after adjoining $V$ on $\Xi$ are onto. Their kernels
+have dimensions six and one. The first is precisely $I_\Xi K$,
+since the reduced index of $\Xi$ is zero. Choose six compact
+smooth interior integral tests $\ell$ on the total variation
+$x+\sigma_\Xi v$ with $\ell I_\Xi=1_K$. They exist since the
+total variation determines $v$ by its limits and then determines
+$x$, so interior tests separate the kernel.
+
+For a field $T'$ on the cylinder over $M$, where $M$ denotes
+$\Closed$ or $\Slab$ according to the break, set
+\[
+   f_{T'}(u)=\int_M|\iota_{\partial_u}F_{T'}|^2\dvol,\qquad
+   \mathfrak m(T')=\int_\RR\psi f_{T'},\qquad
+   \int_\RR\psi f_T'=1 .
+\]
+Such $\psi\in C_c^\infty(\RR)$ exists since $f_T$ decays and
+is nonzero somewhere. The differential $d\mathfrak m$ takes
+value one on the increasing-$u$ pullback of $T$, also after
+scalar correction by gauge invariance. It is a compact integral
+test on variations. Indeed in temporal gauge its value on
+$\alpha+\phi\,du$ is
+\[
+      2\int\psi(u)
+      \big(\partial_u T,\partial_u\alpha-d_T\phi\big)_{L^2(M)}\,du .
+\]
+Integration by parts has zero spatial boundary term since
+$\partial_u T$ has zero normal component on the open cylinder.
+Write $\mathfrak m_L$ for the test with profile $\psi(r-L)$
+on the corresponding end of $\Cob$.
+
+\emph{The fixed-length inverse.}
+Insert $T(r-L)$, cutting the two paths at the thirds as in
+Lemma~\ref{lem:08-join}. The cut pair carries the original
+time-dependent terms on the comparison core, and the inserted
+cylinder solves exactly the stationary problem on that product.
+For large $L$ the following three maps at $\Xi_L$ have uniformly
+bounded inverses in orders $m=1,5$,
+\[
+ \big(\mathcal B_{\Xi_L,w_L},\ell,d\mathfrak m_L\big),\qquad
+ \mathcal G_{\Xi_L},\qquad G_{\Xi_L}.
+\]
+The two tests in the first map act on the total variation. Indeed
+on the disconnected pair they complete the two surjections.
+For the scalar completion first solve the divergence and normal
+targets on the decaying gauges alone. The remaining test target
+is filled by the corrected frame changes since $\ell I_\Xi=1_K$.
+Now apply Lemma~\ref{lem:08-join} to these three invertible
+problems. In particular the inverse block from $\ell$ to $K$
+of the scalar completion at the cut pair tends to $1_K$.
+
+\emph{Solving with prescribed test value.}
+Use \eqref{eq:free-chart} at $\Xi_L$, writing
+$\Upsilon=(\Xi_L)_*(p)+x$ with $v=p-\rho$ and $x(n)=0$.
+Impose the exact surface graph constraint together with
+\begin{equation}\label{eq:08-test}
+ \begin{aligned}
+     \mathcal F(\Upsilon)&=0,&
+      -d_{\Xi_L}^{*,w_L}x&=0,\\
+     \ell(\Upsilon-\Xi_L)&=0,&
+      \mathfrak m_L(\Upsilon)&=\mathfrak m(T).
+ \end{aligned}
+\end{equation}
+The derivative on the tangent-trace domain is the first completed
+map. On the full space with normal condition, the complementary
+trace derivative splits uniformly. Lift the desired complement
+in quotient trace norm and project to surface components as in
+the proof of \eqref{eq:08-columns}. After this lift, solve for
+the remaining targets on the tangent domain. This gives a uniform
+inverse for the full derivative.
+
+We detail the uniform nonlinear estimates. On a small fixed ball
+in $H^5_{w_L}\oplus V$ use multiplication on unit boxes, putting
+the weight on one decaying factor and summing squares. Here
+$w_L\ge1$ with bounded ratios on boxes, including at the translated
+end. The other factors are bounded in the unweighted box norms.
+Use whole sampling slabs for the transport calculation preceding
+\eqref{eq:08-columns}. On the far auxiliary tails every curvature
+or complementary trace residual $P(p,b)$ at $C(p)+b$ satisfies
+\[
+             P(p,b)=\int_0^1 D_bP(p,tb)b\,dt .
+\]
+Indeed $P(p,0)=0$ for every tuple by the critical and trace
+identities of Theorem~\ref{thm:filling}. Pure tuple derivatives
+therefore still have a decaying factor. The fixed cutoff bands
+cost bounded constants. The translated curvature test has compact
+support in its own coordinates, so it obeys the same uniform
+second derivative estimate. This gives a bound $C$ independent
+of $L$ on the second derivative of the whole system.
+
+At the center only the curvature equation has an error. The two
+unit cutting bands have exponentially small errors in every
+fixed order, by the decay of both paths and the smooth flattening
+to the stationary solution. Thus the residual norm is
+$O(e^{-\kappa L})$ for some $\kappa>0$. If $C_{\rm inv}$ bounds the
+inverse derivative, take a fixed ball of radius $a$ with
+$C_{\rm inv}Ca<1/2$. The iteration subtracting the inverse center
+derivative applied to the residual maps this ball into itself
+for $L$ large and contracts by at most $1/2$. The unique zero
+$\widehat\Xi_L$ satisfies
+\begin{equation}\label{eq:08-error}
+                  |v|+\|x\|_{H^5_{w_L}}\le C'e^{-\kappa L}.
+\end{equation}
+Replacing the first target by $t\mathcal F(\Xi_L)$,
+$0\le t\le1$, yields a path back to $\Xi_L$ with the same bound.
+
+\emph{A gauge slice of uniform size.}
+For every sufficiently close representative with aligned limits,
+solve the reference divergence, normal and $\ell$ equations by
+gauge transformation. On the auxiliary ends prescribe the small
+rotation at each mark. Comparing inverse flat transports gives
+the corresponding gauge between the two local representatives
+for the conjugate tuples. Extend its small logarithm by cutoff
+and compose with a decaying $H^6_{w_L}$ exponential. Differentiate
+the transformed field after subtracting $(\Xi_L)_*(p')$ at its
+new limiting tuple $p'$. At the center this gives
+$d_{\Xi_L}\xi-\sigma_{\Xi_L}\zeta^\#$, while the test $\ell$ is
+on the total change. The derivative in the gauge variables is
+therefore $\mathcal G_{\Xi_L}$.
+
+For the gauge action the limiting difference vanishes for every
+initial tuple and every small frame change when the connection
+and gauge remainders are zero. Integrating in those remainders as
+above gives the same uniform product and trace bounds, with one
+extra derivative on the gauge. The inverse and contraction
+estimates thus give a representative satisfying the three gauge
+conditions within the ball of uniqueness, for a uniform smaller
+initial neighborhood. As $\mathfrak m_L$ is gauge invariant,
+all nearby solutions with the specified test value represent
+the class of $\widehat\Xi_L$. Between smooth solutions these
+gauges are smooth with exponential limits by the gauge equation.
+
+\emph{Smoothness of the family.}
+For nearby finite lengths the weights are equivalent and the
+trace ranges identify by projection. The smooth parameter
+inverse theorem gives smooth dependence on $L$ and on the
+target parameter $t$. Here translations of the smooth reference
+fields and cutoffs vary in every fixed order. The unknown fields
+are taken on the fixed manifold $\Cob$.
+
+For regularity on a face, pull back the entire system, including
+the reference, tests and right sides, by small longitudinal shifts
+cut off in the collar before reaching the tori. Identify the
+moving self-dual targets by projection. The resulting coefficients
+and graph maps have uniformly bounded shift derivatives and the
+center residual has exponentially small ones. The actual pullback
+of the increment is continuous in order five by density. It solves
+the pulled-back equations and hence agrees by uniqueness with the
+smooth implicit family. Differentiation and the uniform inverse
+bound give the estimate of \eqref{eq:08-error} for every fixed
+number of longitudinal derivatives on smaller collars.
+
+To gain spatial orders write $U_*=(\Xi_L)_*(p)$ and let
+$\alpha$ be the spatial component of $x$ in this collar.
+Flatness of the traces of $U_*+x$ and $\Xi_L$ gives
+\[
+ (d\alpha)_{\tan}=Q_{\tan},\qquad
+ Q=-(F^{\rm sp}_{U_*}-F^{\rm sp}_{\Xi_L})
+      -[U_*^{\rm sp}\wedge\alpha]-\alpha\wedge\alpha .
+\]
+The first difference has weighted norm $O_j(|v|)$ in every
+fixed order $j$, since the two limiting fields on this
+unperturbed collar are flat for every tuple. In the spatial
+estimate of Theorem~\ref{thm:free-ends} use Stokes to replace
+the extra boundary pairing with a test $\zeta$ by volume
+pairings of $Q,dQ$ with $d\zeta,\zeta$. At order $j\ge5$ the
+two coefficients have orders $j,j-1$ also after longitudinal
+differentiation, so the same estimate gains a spatial order.
+Interior elliptic estimates with the full-slab transport bounds
+give the gain elsewhere. Iterating gives smooth fields on the
+whole path with exponential limits. The endpoint has index
+one by additivity and this path of configurations.
+
+\emph{The actual operators and the rotation directions.}
+To orient the solution, use the operators at each field $\Upsilon$
+of the path, with its own divergence, tangent traces, extensions
+and tests $\ell,d\mathfrak m_L|_\Upsilon$. For the decaying
+variables uniform $C^1$ coefficient convergence on slabs and
+the projection identifications give a change $o(1)$ in order
+one, including in
+\[
+ G_\Upsilon:H^2_{w_L}\longrightarrow
+       L^2_{w_L}\oplus\operatorname{Tr} H^1_{w_L}.
+\]
+For the finite variables put $\Delta_L$ equal to the tuple
+distance plus the weighted $H^5$ distance of the remainders
+after their respective limits are subtracted. This is
+$O(e^{-\kappa L})$ by \eqref{eq:08-error} and the lift estimates.
+Equation~\eqref{eq:08-columns} gives $O(\Delta_L)$ changes
+of $Y_v$ in $L^2_{w_L}$ and of $X_\zeta$ in $H^1_{w_L}$ on
+unit finite inputs. Taking the actual divergence and normal trace
+of the latter yields the same bound for the gauge columns. The
+remaining test entries have fixed or translated compact support.
+Thus all three actual completed maps stay invertible. In particular
+the tests give continuous kernel coordinates along the path
+in the determinant charts of Appendix~\ref{app:linear}.
+
+For the scalar completion write
+\[
+            \mathcal G_\Upsilon=
+                 \begin{pmatrix}G&B\\ A&C\end{pmatrix}
+\]
+with first row divergence and normal trace, second row $\ell$
+on total gradients, and second column the six parameters in $K$.
+At the solution the decaying correction for zero top target is
+$-G^{-1}B\zeta$. The resulting total gradient is the field of
+$I_{\widehat\Xi_L}\zeta$. Consequently
+\[
+ \pi_K\mathcal G_{\widehat\Xi_L}^{-1}(0,\cdot)
+          =(C-AG^{-1}B)^{-1}
+          =(\ell I_{\widehat\Xi_L})^{-1}.
+\]
+On the disconnected pair the block is $1_K$. Lemma~\ref{lem:08-join}
+and the preceding estimates give
+\[
+ \left\|\pi_K\mathcal G_{\widehat\Xi_L}^{-1}(0,\cdot)-1_K\right\|
+                  \le C_0/L+o(1).
+\]
+In fact the inverse difference identity applies first to the
+rotated sum, with the $K$ entries fixed and no such variables on
+the cylinder or the extra line, and then to the change from
+$\Xi_L$ to $\widehat\Xi_L$. Hence $\ell I_{\widehat\Xi_L}\to1_K$,
+with positive determinant for large $L$. This calculation removes
+the two auxiliary rotations in full, including directions with
+$\zeta^\#=0$. Gauge invariance gives
+$d\mathfrak m_L(I_{\widehat\Xi_L}K)=0$. Thus the test
+$\mathfrak m_L$ is a local coordinate on the one-dimensional
+quotient.
+
+\emph{The length and its sign.}
+Along the family the value in \eqref{eq:08-test} is constant.
+Holding the field fixed for the partial derivative, we have
+\[
+ \begin{aligned}
+ 0&=\frac{d}{dL}\mathfrak m_L(\widehat\Xi_L)
+   =(\partial_L\mathfrak m_L)(\widehat\Xi_L)
+           +d\mathfrak m_L|_{\widehat\Xi_L}(\partial_L\widehat\Xi_L),\\
+ (\partial_L\mathfrak m_L)(\widehat\Xi_L)
+   &\longrightarrow -\int\psi' f_T=1 .
+ \end{aligned}
+\]
+The limit follows from translated convergence on the support of
+$\psi$. Thus increasing length has test derivative $-1+o(1)$,
+so it parametrizes a local open arc.
+
+The choices of rates preserve the orientations. On lowering the
+joining rates to zero the scalar inverse continuously corrects
+the cylinder translation and the six vectors $I_\Xi\zeta$ for
+a basis of $K$. They span the respective enlarged kernels all
+along the change by surjectivity and index constancy. At each
+finite length $w_L$ is equivalent to an ordinary exterior weight
+at the same rates. Along the interpolation of their logarithms
+the first-row range stays fixed. For any interpolated weight $w$,
+the Neumann form of $d_\Xi^{*,w}d_\Xi$ on decaying gauges is
+$\|d_\Xi\xi\|_{L^2_w}^2$. Coercivity persists by weight
+equivalence, so the scalar inverse exists throughout. The continuous scalar correction
+identifies the tangent representatives. This argument concerns
+one finite length at a time.
+
+Before quotient the orientation in the coordinates
+$(\ell,d\mathfrak m_L)$ is obtained by the ordered product
+in Proposition~\ref{prop:transport} and the rotation
+\eqref{eq:08-rotation}, then by transport to the actual solution.
+For a cylinder on the right the $6g$ parameters on $\Xi$ give
+the stabilization sign $(-1)^{6g\cdot1}=+1$. For a cylinder on
+the left its kernel passes the six frame coordinates with sign
+$(-1)^{1\cdot6}=+1$. Removing $I_{\widehat\Xi_L}K$ first costs
+positive sign by the block calculation.
+
+Positive translation on the cylinder is increasing-$s$ pullback.
+It tests as $-1$ at the closed input since $u=-s$, and as $+1$
+at the open output since $u=s$. Increasing $L$ points outwards
+in the coordinate $1/L$. Combining these signs with the negative
+test derivative of increasing length, the outward signs for rigid
+signs $\epsilon_T,\epsilon_\Xi$ are
+\[
+ \begin{array}{ll}
+  T_{\Closed}(a,c)\times M_0(c,b) & +\epsilon_T\epsilon_\Xi,\\
+  M_0(a,c)\times T_{\Slab}(c,b) & -\epsilon_\Xi\epsilon_T .
+ \end{array}
+\]
+
+\emph{Exhaustion and multiplicity one.}
+For a sequence with the given broken limit, take the temporal
+gauges and middle-slice adjustment of
+Proposition~\ref{prop:breaking}. The central ambiguity acts
+trivially. Choose the centers $L_n$ to obtain the fixed
+representative of the cylinder up to the spatial identification.
+At the fixed fields $\Upsilon_n$ of this sequence we have
+\[
+       \mathfrak m_{L_n+t}(\Upsilon_n)
+          \longrightarrow \int\psi(u-t) f_T(u)\,du
+\]
+in $C^1$ for $t$ near zero. The derivative at zero of the limit
+is one. A change $t_n=o(1)$ therefore imposes the prescribed
+test value. Translating the smooth model by this amount changes
+the remainders by $o(1)$ in order five, by exponential decay
+on its tails. The edge gauge corrections tend to zero on fixed
+bands, and weighted convergence in Proposition~\ref{prop:breaking}
+puts the representatives within the uniform slice neighborhood
+at the new lengths. Here the neck weight is one and the two cuts
+may be at the thirds. If a smaller exterior rate is required,
+repeat the uniqueness argument at that rate. The constructed
+solutions are small in the weaker norm and have the same test
+value. The gauge slice and uniqueness in \eqref{eq:08-test}
+prove coverage of every such sequence.
+
+Conversely \eqref{eq:08-error} and the cancellation in the
+curvature equation make the modified curvatures differ from those
+of the cut pieces by $o(1)$ in $L^2$. Thus the constructed family
+has precisely the given limit with no loss. If two lengths tending
+to infinity give the same class, their difference stays bounded.
+Otherwise the nonzero velocity window of one would have zero
+limiting velocity on the other by the tail and correction
+estimates. Any limiting difference is a period of the nonzero
+decaying function $f_T$, hence zero. At a fixed field of this
+family the test as a function of center is strictly increasing on
+a common small interval around its length by the same $C^1$
+convergence. Thus the lengths agree eventually, and each arc
+is embedded for all sufficiently large $L$.
+
+The arc escapes compact subsets of the interior by its core
+index. Any second broken limit has the same core and its
+positive-energy window stays at bounded distance on the same
+end, by absence of loss. Passing to the limit of the shift
+identifies the two cylinders modulo translation and gauge.
+By finiteness of the pairs the arcs can therefore be shortened
+to disjoint rays, closed in the interior when their finite
+endpoints are included. Attach one endpoint with coordinate
+$1/L$ to each ray. The resulting oriented one-manifold is
+Hausdorff by escape of the rays and second countable by the
+interior topology and the finite collars. Extraction and
+coverage give sequential compactness, hence compactness.
+\end{proof}
+
+\subsubsection{The real filtration and the chain isomorphism}
+
+\begin{theorem}[Signed triangular comparison]\label{thm:triangular}
+Use the stationary choice of Theorem~\ref{thm:stationary} through
+eight and the window choice of Theorem~\ref{thm:window} for the
+same $H,h,\beta,q$. Fix coherent open orientations and use the
+orientations of Proposition~\ref{prop:transport} with positive
+diagonals. On the rational vector space $\Cclosed(h+q)$ generated
+by the irreducible closed critical classes let $d_{\rm cl}$ count
+the signed rigid cylinders. Identify the generators with those of
+$\Copen(H,0)$ by restriction. The signed count $F$ of $M_0$ satisfies
+\[
+       d_{\rm op} F=F d_{\rm cl},\qquad F=1+N,\qquad
+              N_{ba}\ne0\ \Longrightarrow\ \heightf_b>\heightf_a .
+\]
+In particular $d_{\rm cl}^2=0$ and
+$F:\Cclosed(h+q)\to\Copen(H,0)$ is a rational chain isomorphism
+preserving the relative $\ZZ/8$ grading. The relatively graded
+chain isomorphism class is unchanged for any other coherent closed
+orientations with the same convention for ordered gluing.
+\end{theorem}
+
+\begin{proof}
+There is nothing to prove if there are no irreducible labels.
+Otherwise the counts are finite by Theorem~\ref{thm:comparison-collar}.
+With $\#$ denoting signed count, the boundary formula gives
+\[
+ \begin{aligned}
+ 0&=\sum_{c'\ {\rm irreducible}}
+   \left(\#T_{\Closed}(a,c')\,\#M_0(c',b)
+             -\#M_0(a,c')\,\#T_{\Slab}(c',b)\right)\\
+  &=(F d_{\rm cl}-d_{\rm op}F)_{ba}.
+ \end{aligned}
+\]
+Each cylinder uses positive translation and the gauge quotient.
+On the open side this is the count with one common rotation
+removed in Theorem~\ref{thm:signed-open}. The index congruence of
+Theorem~\ref{thm:action-index} gives degree zero for $F$ and
+degree $-1$ for each cylinder count.
+
+\emph{The diagonal and the inverse.}
+At index zero between irreducibles, Theorems~\ref{thm:action-index}
+and~\ref{thm:window} and \eqref{eq:common-height} give
+\[
+ (8e_b-r_b)-(8e_a-r_a)
+      =\heightf_b-\heightf_a
+      =2\mathfrak a/\pi^2\ge 2(1-c)E/\pi^2 .
+\]
+Equality of heights forces zero energy. Then the input is constant
+in temporal gauge and is $h$-critical on the band after the additions
+cease. The additions vanish on its entire image, with their
+linearizations. Proposition~\ref{prop:diagonal} and
+Corollary~\ref{thm:flat-slice} give exactly one regular matching
+diagonal for each label. It has sign $+1$ by
+Proposition~\ref{prop:transport}. In particular distinct labels
+of equal height have zero coefficient. Every nonzero entry of
+$N=F-1$ therefore strictly raises the height. If there are $d$
+distinct heights, a nonzero summand of an entry of $N^d$ would
+require $d+1$ strictly increasing heights. Hence
+\[
+             N^d=0,\qquad F^{-1}=\sum_{j=0}^{d-1}(-N)^j .
+\]
+Theorem~\ref{thm:ordinary} gives square zero on strips and
+Theorem~\ref{thm:signed-open} transports it to the open count.
+Thus the boundary relation and invertibility just proved give
+\[
+                       d_{\rm cl}^2=F^{-1}d_{\rm op}^2F=0 .
+\]
+
+\emph{Changing closed orientations.}
+Use the residues $0\le m_a\le7$ of Theorem~\ref{thm:signed-open},
+so $m_b-m_a\equiv\mu_a-\mu_b$ modulo eight. Closed configuration
+classes from $a$ to $b$ have one class per index in
+$m_b-m_a+8\ZZ$. Indeed fix the output by a spatial gauge. The
+input gauges are classified up to homotopy by degree, by collapsing
+the two-skeleton of a cell structure with one top cell.
+Connections with prescribed ends interpolate affinely and the
+stabilizers of the irreducible representatives have degree zero.
+Changing the input by $u$ changes the action by
+\[
+           \frac16\int_\Closed\trc((u^{-1}du)^3)=4\pi^2 n(u)
+\]
+with the degree convention of Proposition~\ref{prop:diagonal}.
+All degrees occur and a period changes the index by eight by
+Theorem~\ref{thm:action-index}. The index adds at irreducible
+joints.
+
+The ratio of two coherent orientations is constant on each class
+by continuity and equivariance, and multiplicative by ordered
+gluing. Lemma~\ref{lem:period-sign} therefore gives the ratio
+on a rigid contribution from $a$ to $b$ as
+\[
+                      s_a^{-1}s_b\,\chi^{(m_a+1-m_b)/8}
+\]
+for label signs $s_a$ and a single period sign $\chi$. After
+the label changes only the block from $m=7$ to $m=0$ can acquire
+the factor $\chi$. Multiply a rational complement of the kernel
+in the $m=7$ input by $\chi$, acting identically on its kernel
+and on the other degrees. This intertwines the two counts, since
+the preceding image lies in that kernel by square zero. The
+resulting isomorphism is noncanonical. The unit diagonal formula
+above uses the transported orientations.
+\end{proof}
